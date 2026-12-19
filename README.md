@@ -20,7 +20,7 @@ Save editor and ready-made saves for **Quarantine Zone: The Last Check** (Steam,
 | `index.html` | El editor completo en un solo archivo. Se abre con doble clic. |
 | `saves/chicago/` | Guardados de Chicago a un paso del final bueno y del final malo (SNAFU). |
 | `saves/miami/` | Guardados de Miami en el día 15 para el final verdadero y para Is It Over?. |
-| `guia/` | Guía de logros al 100% en español e inglés (Markdown y BBCode para Steam). |
+| `guia/` | Guía de logros al 100% en español e inglés (Markdown y BBCode para Steam). Publicada en Steam: [guía en español](https://steamcommunity.com/sharedfiles/filedetails/?id=3858617583). |
 | `src/` | Código fuente del editor por partes. |
 | `tools/gvas.js` | El mismo lector de guardados para usar desde Node.js. |
 
@@ -95,7 +95,7 @@ MIT, solo para el código fuente de este repositorio (ver `LICENSE`). Quarantine
 | `index.html` | The whole editor in a single file. Double-click to open it. |
 | `saves/chicago/` | Chicago saves one step away from the good ending and the bad ending (SNAFU). |
 | `saves/miami/` | Miami saves on day 15 for the true ending and for Is It Over?. |
-| `guia/` | 100% achievement guide in Spanish and English (Markdown and Steam BBCode). |
+| `guia/` | 100% achievement guide in Spanish and English (Markdown and Steam BBCode). Published on Steam: [Spanish guide](https://steamcommunity.com/sharedfiles/filedetails/?id=3858617583); English version coming soon. |
 | `src/` | The editor's source code, split into parts. |
 | `tools/gvas.js` | The same save reader, for use from Node.js. |
 

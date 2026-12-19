@@ -20,7 +20,7 @@ const L = {
     items: 'Objetos', adv: 'Valores avanzados', modsH: 'Mods registrados en la partida (solo lectura)', modsNone: 'Ninguno: el juego no registró mods en esta partida.', modsNote: 'Solo aparecen los mods que el juego registra con su propio sistema. Los que se inyectan por fuera, como trainers o mods de UE4SS, no suelen dejar rastro aquí.', modVer: 'versión', modSrc: 'origen',
     strip: 'Quitar la marca y la lista de mods al descargar', stripNote: 'La partida descargada ya no pedirá esos mods al cargarla. Si el mod cambió algo dentro de la partida, eso se queda.',
     verH: 'Versión con la que se guardó (solo lectura)', verText: (e, b, s) => `Unreal Engine ${e} (compilación ${b}) · formato de guardado ${s}`, verNote: 'El juego no guarda su propio número de versión o parche en la partida; esto es la versión del motor del ejecutable que la creó.',
-    oss: 'Código abierto (licencia MIT): github.com/soyemiso/QZTLC-SaveEditor', advItems: 'La barra UV se desbloquea sola en el día 11 de Miami. Cámbiala solo si sabes lo que haces.', saveH: 'Guardar', saveAs: 'Número de partida: Save',
+    oss: 'Código abierto (licencia MIT): github.com/soyemiso/QZTLC-SaveEditor', guide: 'Guía de logros al 100% en Steam', advItems: 'La barra UV se desbloquea sola en el día 11 de Miami. Cámbiala solo si sabes lo que haces.', saveH: 'Guardar', saveAs: 'Número de partida: Save',
     slotHelp: 'Elige el número con el que se guardará (desde 0). En tu carpeta, Save0 es la que aparece hasta arriba en el menú del juego. Si usas un número que ya existe, esa partida se reemplaza.',
     slotRec: (n) => `Recomendado: el siguiente, Save${n + 1}, para conservar tu original; o el mismo, Save${n}, para reemplazarlo.`,
     useNext: (n) => `Usar el siguiente (Save${n})`, useSame: (n) => `Usar el mismo (Save${n})`,
@@ -50,7 +50,7 @@ const L = {
     items: 'Items', adv: 'Advanced values', modsH: 'Mods recorded in the save (read only)', modsNone: 'None: the game recorded no mods in this save.', modsNote: 'Only mods the game registers through its own system show up here. Mods injected from outside, such as trainers or UE4SS mods, usually leave no trace.', modVer: 'version', modSrc: 'source',
     strip: 'Remove the mod flag and mod list when downloading', stripNote: 'The downloaded save will no longer ask for those mods when loading. Anything the mod changed inside the save stays.',
     verH: 'Version it was saved with (read only)', verText: (e, b, s) => `Unreal Engine ${e} (build ${b}) · save format ${s}`, verNote: 'The game does not store its own version or patch number in the save; this is the engine version of the executable that created it.',
-    oss: 'Open source (MIT license): github.com/soyemiso/QZTLC-SaveEditor', advItems: 'The UV stick unlocks on its own on Miami day 11. Only change it if you know what you are doing.', saveH: 'Save', saveAs: 'Save number: Save',
+    oss: 'Open source (MIT license): github.com/soyemiso/QZTLC-SaveEditor', guide: '100% achievement guide on Steam (Spanish)', advItems: 'The UV stick unlocks on its own on Miami day 11. Only change it if you know what you are doing.', saveH: 'Save', saveAs: 'Save number: Save',
     slotHelp: 'Choose the number it will be saved as (from 0). In your folder, Save0 is the one at the top of the game menu. If you use a number that already exists, that save is replaced.',
     slotRec: (n) => `Recommended: the next one, Save${n + 1}, to keep your original; or the same one, Save${n}, to replace it.`,
     useNext: (n) => `Use the next one (Save${n})`, useSame: (n) => `Use the same one (Save${n})`,
@@ -95,6 +95,7 @@ function applyLang() {
   $('t_drop').textContent = T.drop;
   $('t_drophelp').textContent = T.dropHelp;
   $('t_oss').textContent = T.oss;
+  $('t_guide').textContent = T.guide;
   document.querySelectorAll('.lang button').forEach((b) => { b.classList.toggle('on', b.dataset.lang === lang); b.setAttribute('aria-pressed', b.dataset.lang === lang); });
   if (lastErr) $('err').textContent = T.readErr + errText(lastErr);
   if (base) render();
