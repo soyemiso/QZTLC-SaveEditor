@@ -126,27 +126,27 @@ El calendario sale de la configuración de campaña guardada en el archivo. Fue 
 
 | Día | Herramienta nueva | Síntomas que se abren |
 | --- | --- | --- |
-| 1 | Escáner | 🔴 Marca de mordedura · 🟠 Herida abierta · 🟢 Temblores · 🟢 Várices · 🟠 Cicatrices profundas |
-| 2 | | 🟢 Rodillas valgas · 🔴 Postura encorvada |
-| 3 | Táser (sección Electrochoque) | 🟢 Hundimiento torácico · 🟠 Ataxia vestibular · 🔴 Reflejo neural agresivo |
-| 4 | Libreta de buscados | 🟢 Quemadura · 🟠 Dedos agarrotados · Buscado |
-| 5 | Martillo médico | 🟢 Reflejo ausente · 🔴 Reflejo cruzado · 🟠 Reflejo hiperagresivo |
-| 6 | | 🔴 Sonidos involuntarios |
-| 7 | Perro de asistencia | 🟢 Alerta depredadora · 🔴 Respuesta hostil |
-| 8 | | 🟠 Rascado compulsivo · 🟠 Agresividad · 🔴 Equipaje contaminado |
-| 9 | Rayos X | 🟠 Sanguijuelas · 🟢 Gusanos · 🔴 Lombrices contagiadas |
-| 11 | Barra UV (en pantalla: Luz ultravioleta) | 🟠 Hematomas subcutáneos · 🟢 Cicatriz quirúrgica · 🔴 Mordedura oculta |
-| 12 | | 🔴 Órganos putrefactos |
+| 1 | Escáner | 🔴 (C) Marca de mordedura · 🟠 (E/C) Herida abierta · 🟢 (E) Temblores · 🟢 (E) Várices · 🟠 (E/C) Cicatrices profundas |
+| 2 | | 🟢 (E) Rodillas valgas · 🔴 (C) Postura encorvada |
+| 3 | Táser (sección Electrochoque) | 🟢 (E) Hundimiento torácico · 🟠 (E/C) Ataxia vestibular · 🔴 (C) Reflejo neural agresivo |
+| 4 | Libreta de buscados | 🟢 (E) Quemadura · 🟠 (E/C) Dedos agarrotados · Buscado |
+| 5 | Martillo médico | 🟢 (E) Reflejo ausente · 🔴 (C) Reflejo cruzado · 🟠 (E/C) Reflejo hiperagresivo |
+| 6 | | 🔴 (C) Sonidos involuntarios |
+| 7 | Perro de asistencia | 🟢 (E) Alerta depredadora · 🔴 (C) Respuesta hostil |
+| 8 | | 🟠 (E/C) Rascado compulsivo · 🟠 (E/C) Agresividad · 🔴 (C) Equipaje contaminado |
+| 9 | Rayos X | 🟠 (E/C) Sanguijuelas · 🟢 (E) Gusanos · 🔴 (C) Lombrices contagiadas |
+| 11 | Barra UV (en pantalla: Luz ultravioleta) | 🟠 (E/C) Hematomas subcutáneos · 🟢 (E) Cicatriz quirúrgica · 🔴 (C) Mordedura oculta |
+| 12 | | 🔴 (C) Órganos putrefactos |
 
-🔴 contagiado · 🟠 enfermo o contagiado · 🟢 enfermo (no contagiado). Del día 12 al 15 no se abre nada nuevo.
+🔴 (C) contagiado · 🟠 (E/C) enfermo o contagiado · 🟢 (E) enfermo, no contagiado. La letra entre paréntesis indica lo mismo que el color, para quien no distinga bien los colores. Del día 12 al 15 no se abre nada nuevo.
 
 Los nombres son los de la pestaña **Síntomas** de la tableta en español, que los agrupa en Otros, Aspecto, Electrochoque, Objetos, Martillo, Perro, Rayos X y UV.
 
 **Parásitos en rayos X (día 9):**
 
-- 🔴 **Lombrices contagiadas:** criatura amarilla, gruesa y curvada. Contagiado.
-- 🟠 **Sanguijuelas:** criatura más corta y curvada. Enfermo o contagiado.
-- 🟢 **Gusanos:** delgados, alargados, rojo anaranjado. No limpian a la persona: revisa los demás síntomas.
+- 🔴 (C) **Lombrices contagiadas:** criatura amarilla, gruesa y curvada. Contagiado.
+- 🟠 (E/C) **Sanguijuelas:** criatura más corta y curvada. Enfermo o contagiado.
+- 🟢 (E) **Gusanos:** delgados, alargados, rojo anaranjado. No limpian a la persona: revisa los demás síntomas.
 
 Fuente de los parásitos: [quarantinezoneguide.com](https://quarantinezoneguide.com/quarantine-zone/miami-zero/parasite-worms-vs-infected-crawlers/).
 

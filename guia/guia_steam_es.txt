@@ -163,38 +163,38 @@ Si ya terminaste Chicago con el final bueno, puedes sacar Escándalo, es un esc�
 [b]Ojo con los mods:[/b] si jugaste con mods que agregan contenido, el guardado puede quedar marcado con bMadeWithMods y pedir esos mods al cargarlo. Si quitas solo la marca, la lista de mods requeridos (RequiredMods) se queda en el archivo. El [url=https://soyemiso.github.io/QZTLC-SaveEditor/]editor de partidas[/url] muestra esa lista en [b]Valores avanzados[/b] y puede quitar las dos cosas al descargar.
 
 ======================================================================
-SECCIÓN / SECTION 6  (2375 / 8000)
+SECCIÓN / SECTION 6  (2634 / 8000)
 TITLE: Miami DLC (Miami Zero): calendario de síntomas y herramientas
 ----------------------------------------------------------------------
-En Miami los síntomas no se investigan: el juego abre 29 síntomas en días fijos, junto con las herramientas nuevas. El laboratorio de órganos de Chicago no existe aquí. El centro de investigación de Schultz (en el mapa, *Research Center*) sirve solo para la fórmula del virus.
+En Miami los síntomas no se investigan: el juego abre 29 síntomas en días fijos, junto con las herramientas nuevas. El laboratorio de órganos de Chicago no existe aquí. El centro de investigación de Schultz (en el mapa, [i]Research Center[/i]) sirve solo para la fórmula del virus.
 
 El calendario sale de la configuración de campaña guardada en el archivo. Fue idéntico en dos partidas distintas.
 
 [table]
 [tr][th]Día[/th][th]Herramienta nueva[/th][th]Síntomas que se abren[/th][/tr]
-[tr][td]1[/td][td]Escáner[/td][td]🔴 Marca de mordedura · 🟠 Herida abierta · 🟢 Temblores · 🟢 Várices · 🟠 Cicatrices profundas[/td][/tr]
-[tr][td]2[/td][td][/td][td]🟢 Rodillas valgas · 🔴 Postura encorvada[/td][/tr]
-[tr][td]3[/td][td]Táser (sección Electrochoque)[/td][td]🟢 Hundimiento torácico · 🟠 Ataxia vestibular · 🔴 Reflejo neural agresivo[/td][/tr]
-[tr][td]4[/td][td]Libreta de buscados[/td][td]🟢 Quemadura · 🟠 Dedos agarrotados · Buscado[/td][/tr]
-[tr][td]5[/td][td]Martillo médico[/td][td]🟢 Reflejo ausente · 🔴 Reflejo cruzado · 🟠 Reflejo hiperagresivo[/td][/tr]
-[tr][td]6[/td][td][/td][td]🔴 Sonidos involuntarios[/td][/tr]
-[tr][td]7[/td][td]Perro de asistencia[/td][td]🟢 Alerta depredadora · 🔴 Respuesta hostil[/td][/tr]
-[tr][td]8[/td][td][/td][td]🟠 Rascado compulsivo · 🟠 Agresividad · 🔴 Equipaje contaminado[/td][/tr]
-[tr][td]9[/td][td]Rayos X[/td][td]🟠 Sanguijuelas · 🟢 Gusanos · 🔴 Lombrices contagiadas[/td][/tr]
-[tr][td]11[/td][td]Barra UV (en pantalla: Luz ultravioleta)[/td][td]🟠 Hematomas subcutáneos · 🟢 Cicatriz quirúrgica · 🔴 Mordedura oculta[/td][/tr]
-[tr][td]12[/td][td][/td][td]🔴 Órganos putrefactos[/td][/tr]
+[tr][td]1[/td][td]Escáner[/td][td]🔴 (C) Marca de mordedura · 🟠 (E/C) Herida abierta · 🟢 (E) Temblores · 🟢 (E) Várices · 🟠 (E/C) Cicatrices profundas[/td][/tr]
+[tr][td]2[/td][td][/td][td]🟢 (E) Rodillas valgas · 🔴 (C) Postura encorvada[/td][/tr]
+[tr][td]3[/td][td]Táser (sección Electrochoque)[/td][td]🟢 (E) Hundimiento torácico · 🟠 (E/C) Ataxia vestibular · 🔴 (C) Reflejo neural agresivo[/td][/tr]
+[tr][td]4[/td][td]Libreta de buscados[/td][td]🟢 (E) Quemadura · 🟠 (E/C) Dedos agarrotados · Buscado[/td][/tr]
+[tr][td]5[/td][td]Martillo médico[/td][td]🟢 (E) Reflejo ausente · 🔴 (C) Reflejo cruzado · 🟠 (E/C) Reflejo hiperagresivo[/td][/tr]
+[tr][td]6[/td][td][/td][td]🔴 (C) Sonidos involuntarios[/td][/tr]
+[tr][td]7[/td][td]Perro de asistencia[/td][td]🟢 (E) Alerta depredadora · 🔴 (C) Respuesta hostil[/td][/tr]
+[tr][td]8[/td][td][/td][td]🟠 (E/C) Rascado compulsivo · 🟠 (E/C) Agresividad · 🔴 (C) Equipaje contaminado[/td][/tr]
+[tr][td]9[/td][td]Rayos X[/td][td]🟠 (E/C) Sanguijuelas · 🟢 (E) Gusanos · 🔴 (C) Lombrices contagiadas[/td][/tr]
+[tr][td]11[/td][td]Barra UV (en pantalla: Luz ultravioleta)[/td][td]🟠 (E/C) Hematomas subcutáneos · 🟢 (E) Cicatriz quirúrgica · 🔴 (C) Mordedura oculta[/td][/tr]
+[tr][td]12[/td][td][/td][td]🔴 (C) Órganos putrefactos[/td][/tr]
 [/table]
 
-🔴 contagiado · 🟠 enfermo o contagiado · 🟢 enfermo (no contagiado). Del día 12 al 15 no se abre nada nuevo.
+🔴 (C) contagiado · 🟠 (E/C) enfermo o contagiado · 🟢 (E) enfermo, no contagiado. La letra entre paréntesis indica lo mismo que el color, para quien no distinga bien los colores. Del día 12 al 15 no se abre nada nuevo.
 
 Los nombres son los de la pestaña [b]Síntomas[/b] de la tableta en español, que los agrupa en Otros, Aspecto, Electrochoque, Objetos, Martillo, Perro, Rayos X y UV.
 
 [b]Parásitos en rayos X (día 9):[/b]
 
 [list]
-[*]🔴 [b]Lombrices contagiadas:[/b] criatura amarilla, gruesa y curvada. Contagiado.
-[*]🟠 [b]Sanguijuelas:[/b] criatura más corta y curvada. Enfermo o contagiado.
-[*]🟢 [b]Gusanos:[/b] delgados, alargados, rojo anaranjado. No limpian a la persona: revisa los demás síntomas.
+[*]🔴 (C) [b]Lombrices contagiadas:[/b] criatura amarilla, gruesa y curvada. Contagiado.
+[*]🟠 (E/C) [b]Sanguijuelas:[/b] criatura más corta y curvada. Enfermo o contagiado.
+[*]🟢 (E) [b]Gusanos:[/b] delgados, alargados, rojo anaranjado. No limpian a la persona: revisa los demás síntomas.
 [/list]
 
 Fuente de los parásitos: [url=https://quarantinezoneguide.com/quarantine-zone/miami-zero/parasite-worms-vs-infected-crawlers/]quarantinezoneguide.com[/url].
@@ -253,10 +253,10 @@ En lo que revisamos, el resultado de cada experimento dependió de su [b]número
 [b]Lo único que importa:[/b] no dejes pasar a ningún buscado. Cada uno es un experimento, y necesitas llegar al número 13 antes del día 15.
 
 ======================================================================
-SECCIÓN / SECTION 8  (2556 / 8000)
+SECCIÓN / SECTION 8  (2561 / 8000)
 TITLE: El barco: 11 compartimentos antes del día 15
 ----------------------------------------------------------------------
-El barco (así lo llama el juego; en el mapa sale como *Yacht*) tiene 11 compartimentos y todos deben estar reparados al terminar el día 15. Desde el día 2 mandas supervivientes sanos al barco; al final de cada día suman puntos de reparación al compartimento donde los asignaste.
+El barco (así lo llama el juego; en el mapa sale como [i]Yacht[/i]) tiene 11 compartimentos y todos deben estar reparados al terminar el día 15. Desde el día 2 mandas supervivientes sanos al barco; al final de cada día suman puntos de reparación al compartimento donde los asignaste.
 
 [table]
 [tr][th]Compartimento[/th][th]Puntos[/th][th]Nota[/th][/tr]
@@ -318,7 +318,7 @@ Cinco logros dependen de personas o escenas que salen una sola vez: Ciberpunk, N
 [/table]
 
 ======================================================================
-SECCIÓN / SECTION 10  (4565 / 8000)
+SECCIÓN / SECTION 10  (4570 / 8000)
 TITLE: Miami DLC (Miami Zero): los 15 logros (parte 2/2)
 ----------------------------------------------------------------------
 [table]
@@ -341,7 +341,7 @@ TITLE: Miami DLC (Miami Zero): los 15 logros (parte 2/2)
 
 [h2]Cómo sobrecargar el táser (Electromaníaco y Ciberpunk)[/h2]
 
-Mantén presionado el gatillo y suéltalo cuando el indicador llegue a la zona [b]roja[/b] (en inglés, *hold the trigger and release it in the red zone*). La zona verde es la inspección normal y no cuenta. La sobrecarga lastima al superviviente, así que practica con contagiados que vayan a liquidación, nunca con buscados ni con gente para el barco. Si mejoraste el táser, la zona verde es más grande y tendrás que mantener el gatillo más tiempo.
+Mantén presionado el gatillo y suéltalo cuando el indicador llegue a la zona [b]roja[/b] (en inglés, [i]hold the trigger and release it in the red zone[/i]). La zona verde es la inspección normal y no cuenta. La sobrecarga lastima al superviviente, así que practica con contagiados que vayan a liquidación, nunca con buscados ni con gente para el barco. Si mejoraste el táser, la zona verde es más grande y tendrás que mantener el gatillo más tiempo.
 
 [list]
 [*][b]Electromaníaco:[/b] según varias fuentes, el logro puede saltar desde la primera descarga sobrecargada o hasta que llegues a 10 supervivientes electrocutados así. A nosotros nos salió al llegar a 10. Ojo: la descripción en español del logro dice 20 veces, pero la inglesa dice 10, y con 10 nos funcionó.

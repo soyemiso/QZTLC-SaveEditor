@@ -161,7 +161,7 @@ If you already finished Chicago with the good ending, you can get SNAFU by editi
 [b]Mods warning:[/b] if you played with content mods, the save may be flagged with bMadeWithMods and ask for those mods when loading. If you remove only the flag, the list of required mods (RequiredMods) stays in the file. The [url=https://soyemiso.github.io/QZTLC-SaveEditor/]save editor[/url] shows that list under [b]Advanced values[/b] and can remove both when downloading.
 
 ======================================================================
-SECCIÓN / SECTION 6  (1983 / 8000)
+SECCIÓN / SECTION 6  (2227 / 8000)
 TITLE: Miami DLC (Miami Zero): symptom and tool schedule
 ----------------------------------------------------------------------
 In Miami you do not research symptoms: the game unlocks 29 symptoms on fixed days, together with new tools. Chicago's organ lab does not exist here. Schultz's Research Ward is only for the virus formula.
@@ -170,27 +170,27 @@ The schedule comes from the campaign config stored in the save file. It was iden
 
 [table]
 [tr][th]Day[/th][th]New tool[/th][th]Symptoms unlocked[/th][/tr]
-[tr][td]1[/td][td]Scanner[/td][td]🔴 Bite Mark · 🟠 Bleeding Wound · 🟢 Tremor · 🟢 Varicose Veins · 🟠 Deep Scars[/td][/tr]
-[tr][td]2[/td][td][/td][td]🟢 Knock Knees · 🔴 Bent Posture[/td][/tr]
-[tr][td]3[/td][td]Taser (Electroshock)[/td][td]🟢 Thoracic Collapse · 🟠 Vestibular Ataxia · 🔴 Aggressive Neural Reflex[/td][/tr]
-[tr][td]4[/td][td]Wanted notebook[/td][td]🟢 Burn Mark · 🟠 Cramp Fingers · "Wanted" mark[/td][/tr]
-[tr][td]5[/td][td]Hammer[/td][td]🟢 Absent Reflex · 🔴 Crossed Reflex · 🟠 Hit Aggression[/td][/tr]
-[tr][td]6[/td][td][/td][td]🔴 Involuntary Groaning[/td][/tr]
-[tr][td]7[/td][td]Dog[/td][td]🟢 Dog Predatory Alert · 🔴 Dog Hostile[/td][/tr]
-[tr][td]8[/td][td][/td][td]🟠 Compulsive Scratching · 🟠 Aggression · 🔴 Zombie Baggage[/td][/tr]
-[tr][td]9[/td][td]X-ray[/td][td]🟠 Parasite Leeches · 🟢 Parasite Worms · 🔴 Infected Crawlers[/td][/tr]
-[tr][td]11[/td][td]UV stick[/td][td]🟠 Subsurface Bruising · 🟢 Surgical Scar · 🔴 Concealed Bite Mark[/td][/tr]
-[tr][td]12[/td][td][/td][td]🔴 Rotten Organs[/td][/tr]
+[tr][td]1[/td][td]Scanner[/td][td]🔴 (I) Bite Mark · 🟠 (S/I) Bleeding Wound · 🟢 (S) Tremor · 🟢 (S) Varicose Veins · 🟠 (S/I) Deep Scars[/td][/tr]
+[tr][td]2[/td][td][/td][td]🟢 (S) Knock Knees · 🔴 (I) Bent Posture[/td][/tr]
+[tr][td]3[/td][td]Taser (Electroshock)[/td][td]🟢 (S) Thoracic Collapse · 🟠 (S/I) Vestibular Ataxia · 🔴 (I) Aggressive Neural Reflex[/td][/tr]
+[tr][td]4[/td][td]Wanted notebook[/td][td]🟢 (S) Burn Mark · 🟠 (S/I) Cramp Fingers · "Wanted" mark[/td][/tr]
+[tr][td]5[/td][td]Hammer[/td][td]🟢 (S) Absent Reflex · 🔴 (I) Crossed Reflex · 🟠 (S/I) Hit Aggression[/td][/tr]
+[tr][td]6[/td][td][/td][td]🔴 (I) Involuntary Groaning[/td][/tr]
+[tr][td]7[/td][td]Dog[/td][td]🟢 (S) Dog Predatory Alert · 🔴 (I) Dog Hostile[/td][/tr]
+[tr][td]8[/td][td][/td][td]🟠 (S/I) Compulsive Scratching · 🟠 (S/I) Aggression · 🔴 (I) Zombie Baggage[/td][/tr]
+[tr][td]9[/td][td]X-ray[/td][td]🟠 (S/I) Parasite Leeches · 🟢 (S) Parasite Worms · 🔴 (I) Infected Crawlers[/td][/tr]
+[tr][td]11[/td][td]UV stick[/td][td]🟠 (S/I) Subsurface Bruising · 🟢 (S) Surgical Scar · 🔴 (I) Concealed Bite Mark[/td][/tr]
+[tr][td]12[/td][td][/td][td]🔴 (I) Rotten Organs[/td][/tr]
 [/table]
 
-🔴 virus (infected) · 🟠 mixed (sick or infected) · 🟢 disease (not infected). Nothing new unlocks from day 12 to 15.
+🔴 (I) infected · 🟠 (S/I) sick or infected · 🟢 (S) sick, not infected. The letter in parentheses means the same as the color, for readers who have trouble telling colors apart. Nothing new unlocks from day 12 to 15.
 
 [b]X-ray parasites (day 9):[/b]
 
 [list]
-[*]🔴 [b]Infected Crawlers:[/b] thick, curved yellow creature. Infected.
-[*]🟠 [b]Parasite Leeches:[/b] shorter, curved creature. Sick or infected.
-[*]🟢 [b]Parasite Worms:[/b] thin, long, red-orange. They do not clear the survivor: check every other symptom.
+[*]🔴 (I) [b]Infected Crawlers:[/b] thick, curved yellow creature. Infected.
+[*]🟠 (S/I) [b]Parasite Leeches:[/b] shorter, curved creature. Sick or infected.
+[*]🟢 (S) [b]Parasite Worms:[/b] thin, long, red-orange. They do not clear the survivor: check every other symptom.
 [/list]
 
 Parasite source: [url=https://quarantinezoneguide.com/quarantine-zone/miami-zero/parasite-worms-vs-infected-crawlers/]quarantinezoneguide.com[/url].

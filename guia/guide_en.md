@@ -124,25 +124,25 @@ The schedule comes from the campaign config stored in the save file. It was iden
 
 | Day | New tool | Symptoms unlocked |
 | --- | --- | --- |
-| 1 | Scanner | 🔴 Bite Mark · 🟠 Bleeding Wound · 🟢 Tremor · 🟢 Varicose Veins · 🟠 Deep Scars |
-| 2 | | 🟢 Knock Knees · 🔴 Bent Posture |
-| 3 | Taser (Electroshock) | 🟢 Thoracic Collapse · 🟠 Vestibular Ataxia · 🔴 Aggressive Neural Reflex |
-| 4 | Wanted notebook | 🟢 Burn Mark · 🟠 Cramp Fingers · "Wanted" mark |
-| 5 | Hammer | 🟢 Absent Reflex · 🔴 Crossed Reflex · 🟠 Hit Aggression |
-| 6 | | 🔴 Involuntary Groaning |
-| 7 | Dog | 🟢 Dog Predatory Alert · 🔴 Dog Hostile |
-| 8 | | 🟠 Compulsive Scratching · 🟠 Aggression · 🔴 Zombie Baggage |
-| 9 | X-ray | 🟠 Parasite Leeches · 🟢 Parasite Worms · 🔴 Infected Crawlers |
-| 11 | UV stick | 🟠 Subsurface Bruising · 🟢 Surgical Scar · 🔴 Concealed Bite Mark |
-| 12 | | 🔴 Rotten Organs |
+| 1 | Scanner | 🔴 (I) Bite Mark · 🟠 (S/I) Bleeding Wound · 🟢 (S) Tremor · 🟢 (S) Varicose Veins · 🟠 (S/I) Deep Scars |
+| 2 | | 🟢 (S) Knock Knees · 🔴 (I) Bent Posture |
+| 3 | Taser (Electroshock) | 🟢 (S) Thoracic Collapse · 🟠 (S/I) Vestibular Ataxia · 🔴 (I) Aggressive Neural Reflex |
+| 4 | Wanted notebook | 🟢 (S) Burn Mark · 🟠 (S/I) Cramp Fingers · "Wanted" mark |
+| 5 | Hammer | 🟢 (S) Absent Reflex · 🔴 (I) Crossed Reflex · 🟠 (S/I) Hit Aggression |
+| 6 | | 🔴 (I) Involuntary Groaning |
+| 7 | Dog | 🟢 (S) Dog Predatory Alert · 🔴 (I) Dog Hostile |
+| 8 | | 🟠 (S/I) Compulsive Scratching · 🟠 (S/I) Aggression · 🔴 (I) Zombie Baggage |
+| 9 | X-ray | 🟠 (S/I) Parasite Leeches · 🟢 (S) Parasite Worms · 🔴 (I) Infected Crawlers |
+| 11 | UV stick | 🟠 (S/I) Subsurface Bruising · 🟢 (S) Surgical Scar · 🔴 (I) Concealed Bite Mark |
+| 12 | | 🔴 (I) Rotten Organs |
 
-🔴 virus (infected) · 🟠 mixed (sick or infected) · 🟢 disease (not infected). Nothing new unlocks from day 12 to 15.
+🔴 (I) infected · 🟠 (S/I) sick or infected · 🟢 (S) sick, not infected. The letter in parentheses means the same as the color, for readers who have trouble telling colors apart. Nothing new unlocks from day 12 to 15.
 
 **X-ray parasites (day 9):**
 
-- 🔴 **Infected Crawlers:** thick, curved yellow creature. Infected.
-- 🟠 **Parasite Leeches:** shorter, curved creature. Sick or infected.
-- 🟢 **Parasite Worms:** thin, long, red-orange. They do not clear the survivor: check every other symptom.
+- 🔴 (I) **Infected Crawlers:** thick, curved yellow creature. Infected.
+- 🟠 (S/I) **Parasite Leeches:** shorter, curved creature. Sick or infected.
+- 🟢 (S) **Parasite Worms:** thin, long, red-orange. They do not clear the survivor: check every other symptom.
 
 Parasite source: [quarantinezoneguide.com](https://quarantinezoneguide.com/quarantine-zone/miami-zero/parasite-worms-vs-infected-crawlers/).
 
