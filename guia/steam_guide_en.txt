@@ -1,0 +1,585 @@
+STEAM GUIDE BBCODE
+Guide title: Quarantine Zone: The Last Check, 100% achievement guide
+Each block is one Steam guide section: paste the TITLE into the section title field and the BODY into the text.
+Wherever you see >>> PASTE IMAGE HERE: path <<<, delete that text and insert the named image there. Paths are relative to the F:\qztemp folder
+(for example logros/ingles/chicago/Tooling Up.png). Upload the images to the Steam guide first, then use the insert image button at each spot.
+
+BASIC GUIDE INFORMATION (Steam's Basic Guide Information screen)
+Title: Quarantine Zone: The Last Check, 100% achievement guide
+Language: English
+Suggested categories: Achievements, Secrets, Walkthroughs
+Description:
+Complete guide to all 40 achievements in Quarantine Zone: The Last Check: the 25 from the Chicago campaign and the 15 from the Miami Zero DLC. It covers the fixed Research Ward sequence (the 7 mutagens always come from experiments 1, 3, 4, 6, 9, 11 and 13), the Miami symptom schedule, repairing the yacht, how to get both endings of each campaign without replaying, missable achievements, side quests, collectibles, and how to back up and edit your saves.
+
+======================================================================
+SECCIÓN / SECTION 1  (1558 / 8000)
+TITLE: Overview
+----------------------------------------------------------------------
+The game has 40 achievements: 25 in the Chicago campaign and 15 in the Miami DLC (Miami Zero). This guide collects what we verified while playing to 100% and reading the save files. It includes something we did not find in other guides: in the two Miami runs we checked, the 7 formula mutagens came from experiments 1, 3, 4, 6, 9, 11 and 13, no matter which drug or workbench was used. This is what we observed, not something confirmed by the developers: if yours come in a different order, leave a comment so we can compare.
+
+[b]Key findings[/b]
+
+[list]
+[*][b]SNAFU[/b] (Chicago bad ending) can be earned by editing a save: 3 evacuations set to Failed and the game on day 27.
+[*][b]Miami research:[/b] in the runs we checked, the order of mutagens and upgrades depended on the experiment number, not on the grid cell.
+[*][b]Miami symptoms:[/b] you do not research them in a lab; the game unlocks them on fixed days, together with new tools.
+[*][b]Yacht:[/b] only open, unfinished rooms gain points; a mechanic unclogs the head (Flush Hour quest).
+[*][b]Endings:[/b] a day 14 backup with the bridge unfinished gives both Miami endings from a single campaign.
+[*][b]Day 15 bug:[/b] kill Torres before you approach Schultz.
+[/list]
+
+[b]How it was verified:[/b] a Miami campaign played to 100% (saves from days 5, 12, 13, 14 and 15) compared with a complete save downloaded from gtrainers. Saves were read with the uesave editor.
+
+[b]Recommended order:[/b] Chicago first (25 achievements), then Miami (15). In Miami, back up your save at the start of every day.
+
+======================================================================
+SECCIÓN / SECTION 2  (3806 / 8000)
+TITLE: Achievement types: story, base game and DLC
+----------------------------------------------------------------------
+Of the 40 achievements, [b]25 belong to the base game[/b] (Chicago campaign) and [b]15 to the Miami DLC[/b] (Miami Zero). The 15 Miami ones can only be earned with the DLC installed, by playing its campaign.
+
+In the achievement tables, the [b]Type[/b] column shows how much effort each one takes:
+
+[list]
+[*][b]Story:[/b] unlocks just by progressing through the campaign.
+[*][b]Natural play:[/b] almost certain to pop without trying, because it is part of the daily job or builds up over time.
+[*][b]Go for it:[/b] needs a specific action you would not do by accident.
+[*][b]Missable:[/b] tied to a character, mission or moment that does not repeat in that run.
+[*][b]Special ending:[/b] depends on how you finish the campaign.
+[/list]
+
+[table]
+[tr][th]Type[/th][th]Base game (Chicago)[/th][th]Miami DLC (Miami Zero)[/th][/tr]
+[tr][td]Story[/td][td]Tooling Up, First Time, Huh?, Evacuator, Good Work, Son and Master Evacuator (these three, if you meet the evacuation quotas)[/td][td]First Shift, Is It Over? (any ending other than the true one)[/td][/tr]
+[tr][td]Natural play[/td][td]City Builder, Light My Fire, Finders Keepers, I Can Read, Jackpot!, Certified Next-Shouter, Watch Them Closely From Now On, Janitor[/td][td]Master Inspector, Self-Defense, Jack of All Trades[/td][/tr]
+[tr][td]Go for it[/td][td]Yeah! Science! B…aby!, Headhunter, Ain't That a Kick?, Safety First, Perfect Day, Can't Touch This, Rat Slayer, Under My Skin, Dinner Is Served, Brain Slam, Lights Out[/td][td]Science Demands Sacrifice, Accomplice, Electromaniac, EUREKA![/td][/tr]
+[tr][td]Missable[/td][td][/td][td]The Smell of Victory, No Second Chances, Cyberpunk, Firestarter, Strange Conversations[/td][/tr]
+[tr][td]Special ending[/td][td]SNAFU (bad ending)[/td][td]Secrets Revealed (true ending)[/td][/tr]
+[/table]
+
+In short: simply following the story gives you 7 achievements (5 from Chicago, 2 from Miami). Normal play adds another 11. The remaining 22 have to be pursued, and 5 of them, all in Miami, are missable.
+
+[h2]Achievements you can miss if you don't do them at the right time[/h2]
+
+[table]
+[tr][th]Missable achievement[/th][th]When to do it[/th][th]What happens if you miss it[/th][/tr]
+[tr][td]The Smell of Victory[/td][td]Miami, when the survivor in latex shows up[/td][td]They do not come back in that run[/td][/tr]
+[tr][td]No Second Chances[/td][td]Miami, around day 5, with the two unique prisoners[/td][td]If you let one through or eliminate one some other way, it is lost[/td][/tr]
+[tr][td]Cyberpunk[/td][td]Miami, when Raina Solano arrives (day 14 in our run)[/td][td]Shock her with the overcharged taser before sending her anywhere[/td][/tr]
+[tr][td]Firestarter[/td][td]Miami, during the Rat King quest[/td][td]Only possible during that quest[/td][/tr]
+[tr][td]Strange Conversations[/td][td]Miami, during the Rat King quest[/td][td]You must finish the whole conversation then[/td][/tr]
+[tr][td]EUREKA![/td][td]Miami, before day 15 ends[/td][td]Every wanted subject you let through is one experiment fewer; you need to reach 13[/td][/tr]
+[tr][td]Secrets Revealed and Is It Over?[/td][td]Miami, end of day 15[/td][td]Mutually exclusive in one run: use a day 14 backup[/td][/tr]
+[tr][td]Good Work, Son and SNAFU[/td][td]Chicago, end of the campaign[/td][td]Mutually exclusive in one run: use another run or the editor shortcut[/td][/tr]
+[tr][td]First Time, Huh? and First Shift[/td][td]Day 1 of each campaign[/td][td]They pop on their own when day 1 ends[/td][/tr]
+[tr][td]Lights Out[/td][td]Chicago, any day[/td][td]All 5 lights must be on the same day; if not, try again another day[/td][/tr]
+[/table]
+
+No Chicago achievement is lost for good: if you miss one, you can repeat it another day or in another run. In Miami, back up your save at the start of every day until you have the five missable ones.
+
+======================================================================
+SECCIÓN / SECTION 3  (2128 / 8000)
+TITLE: Base game (Chicago): the 25 achievements (part 1/3)
+----------------------------------------------------------------------
+Only three achievements depend on how the campaign ends: Good Work, Son, SNAFU and Master Evacuator. The rest come from normal play or can be retried on another day.
+
+[table]
+[tr][th][/th][th]#[/th][th]Achievement[/th][th]Type[/th][th]How to get it[/th][th]Watch out[/th][/tr]
+[tr][td]>>> PASTE ICON HERE: icono Tooling Up.png <<<[/td][td]1[/td][td]Tooling Up[/td][td]Story[/td][td]Get your first inspection tool[/td][td]Campaign only: Endless starts with every tool[/td][/tr]
+[tr][td]>>> PASTE ICON HERE: icono First Time Huh.png <<<[/td][td]2[/td][td]First Time, Huh?[/td][td]Story[/td][td]Finish day 1[/td][td]Day 1 only[/td][/tr]
+[tr][td]>>> PASTE ICON HERE: icono City Builder.png <<<[/td][td]3[/td][td]City Builder[/td][td]Natural play[/td][td]Pay for any survivors' block upgrade[/td][td][/td][/tr]
+[tr][td]>>> PASTE ICON HERE: icono Evacuator.png <<<[/td][td]4[/td][td]Evacuator[/td][td]Story[/td][td]Meet one evacuation quota[/td][td][/td][/tr]
+[tr][td]>>> PASTE ICON HERE: icono Light My Fire.png <<<[/td][td]5[/td][td]Light My Fire[/td][td]Natural play[/td][td]Purge the quarantine cell after a zombie appears[/td][td][/td][/tr]
+[tr][td]>>> PASTE ICON HERE: icono Finders Keepers.png <<<[/td][td]6[/td][td]Finders Keepers[/td][td]Natural play[/td][td]Confiscate contraband during a bag search[/td][td][/td][/tr]
+[tr][td]>>> PASTE ICON HERE: icono I Can Read.png <<<[/td][td]7[/td][td]I Can Read[/td][td]Natural play[/td][td]Complete a bulletin board task[/td][td][/td][/tr]
+[tr][td]>>> PASTE ICON HERE: icono Yeah Science Baby.png <<<[/td][td]8[/td][td]Yeah! Science! B…aby![/td][td]Go for it[/td][td]Identify a new symptom through lab organ analysis[/td][td]Needs a survivor with an unknown symptom[/td][/tr]
+[tr][td]>>> PASTE ICON HERE: icono Headhunter.png <<<[/td][td]9[/td][td]Headhunter[/td][td]Go for it[/td][td]Eliminate a bulletin board contract target[/td][td]Missed if you eliminate the wrong person[/td][/tr]
+[tr][td]>>> PASTE ICON HERE: icono Aint That a Kick.png <<<[/td][td]10[/td][td]Ain't That a Kick?[/td][td]Go for it[/td][td]Knock out a survivor with the medical hammer[/td][td][/td][/tr]
+[/table]
+
+======================================================================
+SECCIÓN / SECTION 4  (2088 / 8000)
+TITLE: Base game (Chicago): the 25 achievements (part 2/3)
+----------------------------------------------------------------------
+[table]
+[tr][th][/th][th]#[/th][th]Achievement[/th][th]Type[/th][th]How to get it[/th][th]Watch out[/th][/tr]
+[tr][td]>>> PASTE ICON HERE: icono Safety First.png <<<[/td][td]11[/td][td]Safety First[/td][td]Go for it[/td][td]Point a tool at a soldier or staff member[/td][td][/td][/tr]
+[tr][td]>>> PASTE ICON HERE: icono Perfect Day.png <<<[/td][td]12[/td][td]Perfect Day[/td][td]Go for it[/td][td]Judge every survivor correctly in one day[/td][td]One mistake ruins that day; early days are easiest[/td][/tr]
+[tr][td]>>> PASTE ICON HERE: icono Jackpot.png <<<[/td][td]13[/td][td]Jackpot![/td][td]Natural play[/td][td]Accumulate $50,000[/td][td]Cumulative[/td][/tr]
+[tr][td]>>> PASTE ICON HERE: icono Certified Next-Shouter.png <<<[/td][td]14[/td][td]Certified Next-Shouter[/td][td]Natural play[/td][td]Call in 100 survivors[/td][td]Cumulative[/td][/tr]
+[tr][td]>>> PASTE ICON HERE: icono Watch Them Closely From Now On.png <<<[/td][td]15[/td][td]Watch Them Closely From Now On[/td][td]Natural play[/td][td]Kill or liquidate a survivor who attacked you[/td][td]A guard kill also counts[/td][/tr]
+[tr][td]>>> PASTE ICON HERE: icono Cant Touch This.png <<<[/td][td]16[/td][td]Can't Touch This[/td][td]Go for it[/td][td]Confiscate a zombie body part from a bag[/td][td]Must be confiscated, not just used as evidence[/td][/tr]
+[tr][td]>>> PASTE ICON HERE: icono Janitor.png <<<[/td][td]17[/td][td]Janitor[/td][td]Natural play[/td][td]Kill a rat[/td][td][/td][/tr]
+[tr][td]>>> PASTE ICON HERE: icono Rat Slayer.png <<<[/td][td]18[/td][td]Rat Slayer[/td][td]Go for it[/td][td]Kill 30 rats[/td][td]Cumulative, even across playthroughs[/td][/tr]
+[tr][td]>>> PASTE ICON HERE: icono Under My Skin.png <<<[/td][td]19[/td][td]Under My Skin[/td][td]Go for it[/td][td]Confiscate internal contraband: X-ray, tag, lab removal, confiscate from the tray[/td][td]Several steps[/td][/tr]
+[tr][td]>>> PASTE ICON HERE: icono Dinner Is Served.png <<<[/td][td]20[/td][td]Dinner Is Served[/td][td]Go for it[/td][td]Deliver a corpse to the caged lab zombie[/td][td]Needs a body bag and the trolley[/td][/tr]
+[/table]
+
+======================================================================
+SECCIÓN / SECTION 5  (3934 / 8000)
+TITLE: Base game (Chicago): the 25 achievements (part 3/3)
+----------------------------------------------------------------------
+[table]
+[tr][th][/th][th]#[/th][th]Achievement[/th][th]Type[/th][th]How to get it[/th][th]Watch out[/th][/tr]
+[tr][td]>>> PASTE ICON HERE: icono Brain Slam.png <<<[/td][td]21[/td][td]Brain Slam[/td][td]Go for it[/td][td]Dunk an extracted brain through the survivors' block hoop[/td][td][/td][/tr]
+[tr][td]>>> PASTE ICON HERE: icono Lights Out.png <<<[/td][td]22[/td][td]Lights Out[/td][td]Go for it[/td][td]Shoot 5 ceiling lights in a single day[/td][td]Same day[/td][/tr]
+[tr][td]>>> PASTE ICON HERE: icono Good Work Son.png <<<[/td][td]23[/td][td]Good Work, Son[/td][td]Story[/td][td]Good ending[/td][td]Mutually exclusive with SNAFU[/td][/tr]
+[tr][td]>>> PASTE ICON HERE: icono Master Evacuator.png <<<[/td][td]24[/td][td]Master Evacuator[/td][td]Story[/td][td]Meet all 5 evacuation quotas in one run[/td][td][/td][/tr]
+[tr][td]>>> PASTE ICON HERE: icono SNAFU.png <<<[/td][td]25[/td][td]SNAFU[/td][td]Special ending[/td][td]Bad ending[/td][td]Mutually exclusive with Good Work, Son[/td][/tr]
+[/table]
+
+List source: [url=https://allthings.how/quarantine-zone-the-last-check-achievements-full-list-and-unlock-conditions/]allthings.how[/url].
+
+[h2]Ask Your Mom mission (no achievement)[/h2]
+
+An optional Chicago mission: you have to find 6 graffiti spread around the map, and the sixth only appears after the other five. It does not unlock any achievement. For the locations, see the guide [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3646579082]Graffiti Locations For "Ask Your Mom"[/url] by Sparkling Berry Juice.
+
+[h2]Chicago endings[/h2]
+
+[list]
+[*][b]Good Work, Son:[/b] meet at least 4 of the 5 quotas and handle the zombie cage (days 10, 15, 21 and 26). Meet all 5 and you also get [b]Master Evacuator[/b].
+[*][b]SNAFU:[/b] fail 3 or more evacuation quotas. Several players confirm 3 is enough.
+[*]The game decides the ending [b]before[/b] the day 26 evacuation, so you cannot change it on that day. Source: [url=https://www.quarantinezone.wiki/en/guides/endings/]Quarantine Zone Wiki[/url].
+[/list]
+
+[h2]SNAFU shortcut without replaying the campaign[/h2]
+
+If you already finished Chicago with the good ending, you can get SNAFU by editing a copy of your save. We tested it and it worked.
+
+[olist]
+[*]Close the game and back up %LOCALAPPDATA%\QZSim\Saved\SaveGames\<your Steam ID>. It holds Save0, Save1 and Save2 (no extension).
+[*]Copy your Chicago save and open it with an Unreal Engine save editor such as [url=https://github.com/trumank/uesave-rs]uesave[/url] or UE Save Editor.
+[*]Under EvacuationListResult → EvacuationsTargets, change [b]three[/b] values from EQzEvacuationResultStatus::Success to EQzEvacuationResultStatus::Failed.
+[*]If the save is already past the ending (day 28 or Endless), also set CurrentDay to [b]27[/b]. The game then evaluates the ending again when you load.
+[*]Put the copy in a free slot (for example Save2), load it and finish day 27.
+[/olist]
+
+[b]With the save editor:[/b] open your save in the [url=https://soyemiso.github.io/QZTLC-SaveEditor/]save editor[/url] (it runs in the browser, nothing to install), mark three evacuations as [b]Failed[/b], set the current day to 27 and download. Or use the ready-made chicago_final_malo_snafu_dia27 save from the [url=https://github.com/soyemiso/QZTLC-SaveEditor]editor repository[/url].
+
+[b]No-edit alternative:[/b] [url=https://gtrainers.com/load/categories/savegames/quarantine_zone_the_last_check_savegame_good_bad_endings/30-1-0-14876]gtrainers[/url] has ready saves on day 27, one per ending. Put them in a free slot so you keep your own game.
+
+[b]Mods warning:[/b] if you played with content mods, the save may be flagged with bMadeWithMods and ask for those mods when loading. If you remove only the flag, the list of required mods (RequiredMods) stays in the file. The [url=https://soyemiso.github.io/QZTLC-SaveEditor/]save editor[/url] shows that list under [b]Advanced values[/b] and can remove both when downloading.
+
+======================================================================
+SECCIÓN / SECTION 6  (1983 / 8000)
+TITLE: Miami DLC (Miami Zero): symptom and tool schedule
+----------------------------------------------------------------------
+In Miami you do not research symptoms: the game unlocks 29 symptoms on fixed days, together with new tools. Chicago's organ lab does not exist here. Schultz's Research Ward is only for the virus formula.
+
+The schedule comes from the campaign config stored in the save file. It was identical in two different campaigns.
+
+[table]
+[tr][th]Day[/th][th]New tool[/th][th]Symptoms unlocked[/th][/tr]
+[tr][td]1[/td][td]Scanner[/td][td]🔴 Bite Mark · 🟠 Bleeding Wound · 🟢 Tremor · 🟢 Varicose Veins · 🟠 Deep Scars[/td][/tr]
+[tr][td]2[/td][td][/td][td]🟢 Knock Knees · 🔴 Bent Posture[/td][/tr]
+[tr][td]3[/td][td]Taser (Electroshock)[/td][td]🟢 Thoracic Collapse · 🟠 Vestibular Ataxia · 🔴 Aggressive Neural Reflex[/td][/tr]
+[tr][td]4[/td][td]Wanted notebook[/td][td]🟢 Burn Mark · 🟠 Cramp Fingers · "Wanted" mark[/td][/tr]
+[tr][td]5[/td][td]Hammer[/td][td]🟢 Absent Reflex · 🔴 Crossed Reflex · 🟠 Hit Aggression[/td][/tr]
+[tr][td]6[/td][td][/td][td]🔴 Involuntary Groaning[/td][/tr]
+[tr][td]7[/td][td]Dog[/td][td]🟢 Dog Predatory Alert · 🔴 Dog Hostile[/td][/tr]
+[tr][td]8[/td][td][/td][td]🟠 Compulsive Scratching · 🟠 Aggression · 🔴 Zombie Baggage[/td][/tr]
+[tr][td]9[/td][td]X-ray[/td][td]🟠 Parasite Leeches · 🟢 Parasite Worms · 🔴 Infected Crawlers[/td][/tr]
+[tr][td]11[/td][td]UV stick[/td][td]🟠 Subsurface Bruising · 🟢 Surgical Scar · 🔴 Concealed Bite Mark[/td][/tr]
+[tr][td]12[/td][td][/td][td]🔴 Rotten Organs[/td][/tr]
+[/table]
+
+🔴 virus (infected) · 🟠 mixed (sick or infected) · 🟢 disease (not infected). Nothing new unlocks from day 12 to 15.
+
+[b]X-ray parasites (day 9):[/b]
+
+[list]
+[*]🔴 [b]Infected Crawlers:[/b] thick, curved yellow creature. Infected.
+[*]🟠 [b]Parasite Leeches:[/b] shorter, curved creature. Sick or infected.
+[*]🟢 [b]Parasite Worms:[/b] thin, long, red-orange. They do not clear the survivor: check every other symptom.
+[/list]
+
+Parasite source: [url=https://quarantinezoneguide.com/quarantine-zone/miami-zero/parasite-worms-vs-infected-crawlers/]quarantinezoneguide.com[/url].
+
+======================================================================
+SECCIÓN / SECTION 7  (3408 / 8000)
+TITLE: Research Ward: the fixed 15-experiment sequence
+----------------------------------------------------------------------
+[b]>>> PASTE IMAGE HERE: matriz_investigacion/matriz_completa.png <<<[/b]
+
+[b]>>> PASTE IMAGE HERE: matriz_investigacion/formula_completa.png <<<[/b]
+
+In what we checked, each experiment's result depended on its [b]number[/b], not on the drug or the workbench. Experiments 1, 3, 4, 6, 9, 11 and 13 gave the 7 mutagens; the others gave equipment upgrades. If the pattern holds, 13 test subjects get you EUREKA!.
+
+[table]
+[tr][th]Experiment[/th][th]Result[/th][th]Mutation[/th][/tr]
+[tr][td]1[/td][td][b]Ag+[/b][/td][td]Green Giant[/td][/tr]
+[tr][td]2[/td][td]upgrade[/td][td][/td][/tr]
+[tr][td]3[/td][td][b]Kr[/b][/td][td]Red Pygmy[/td][/tr]
+[tr][td]4[/td][td][b]Fi+[/b][/td][td]Blisters of Pus[/td][/tr]
+[tr][td]5[/td][td]upgrade[/td][td][/td][/tr]
+[tr][td]6[/td][td][b]Pt[/b][/td][td]Yellow Pygmy[/td][/tr]
+[tr][td]7[/td][td]upgrade[/td][td][/td][/tr]
+[tr][td]8[/td][td]upgrade[/td][td][/td][/tr]
+[tr][td]9[/td][td][b]Hg[/b][/td][td]Violet Giant[/td][/tr]
+[tr][td]10[/td][td]upgrade[/td][td][/td][/tr]
+[tr][td]11[/td][td][b]Au[/b][/td][td]Big Head[/td][/tr]
+[tr][td]12[/td][td]upgrade[/td][td][/td][/tr]
+[tr][td]13[/td][td][b]Br[/b][/td][td]Red Giant[/td][/tr]
+[tr][td]14[/td][td]upgrade[/td][td][/td][/tr]
+[tr][td]15[/td][td]upgrade[/td][td][/td][/tr]
+[/table]
+
+[b]How we verified it:[/b]
+
+[list]
+[*]Two different campaigns, which used the grid cells in different orders, had exactly the same pattern across all 15 experiments. If the order were random, the chance of that match would be 1 in 6,435.
+[*]When a day was replayed, experiment 11 gave Au in a different cell, and experiment 12's upgrade also moved to another cell.
+[*][b]When an experiment gives an upgrade,[/b] the subject still mutates, but into a mutation you already got before, and it can be any of them. That is why it changed between campaigns: experiment 10 gave Blisters in one and Violet Giant in the other. Each new mutagen, on the other hand, came with the same mutation in both campaigns (experiment 3 was always Red Pygmy, 11 Big Head, and so on).
+[*]Verified on the December 2026 version. A patch could change it.
+[*][b]It is a small sample:[/b] two campaigns and one replayed day. If any mutagen comes from a different experiment number in your run, leave a comment with the number, drug, workbench and mutagen you got. With more runs we can confirm whether the pattern is real or something else is behind it.
+[/list]
+
+[h2]How the lab works[/h2]
+
+[list]
+[*][b]Day 3:[/b] you meet the Research Ward. Send the designated subject there, not to the yacht or quarantine.
+[*][b]Day 4:[/b] Schultz's wanted notebook appears. Every survivor matching a photo goes to the Research Ward.
+[*][b]Day 8:[/b] Schultz gets new equipment and two more workbenches open. Carry the flasks carefully: they can break.
+[*]The grid is 3 drugs (pills, powder, mushrooms) by 5 workbenches (hammer, heat, shaker, blender, bowl). Each cell can be used once.
+[*]A new mutation gives a mutagen; a repeated one gives an upgrade. On upgrades, the mutation shown can be any of the ones you already got. Collect the crate for each upgrade.
+[/list]
+
+[b]Upgrades we saw:[/b] bigger scanner, wider taser green zone, +1 quarantine slot (3 to 4), pistol, longer-lasting UV stick, X-ray, and the dog barking at contraband.
+
+[b]The only thing that matters:[/b] do not let any wanted survivor go. Each one is an experiment, and you need to reach number 13 before day 15.
+
+======================================================================
+SECCIÓN / SECTION 8  (2265 / 8000)
+TITLE: The yacht: 11 rooms before day 15
+----------------------------------------------------------------------
+The yacht has 11 rooms and all of them must be repaired when day 15 ends. From day 2 you send healthy survivors to the yacht; at the end of each day they add repair points to the room you assigned them to.
+
+[table]
+[tr][th]Room[/th][th]Points[/th][th]Note[/th][/tr]
+[tr][td]Cabin[/td][td]0[/td][td]Already repaired[/td][/tr]
+[tr][td]Diner[/td][td]10[/td][td]One of the first available[/td][/tr]
+[tr][td]Generator[/td][td]8[/td][td]One of the first available[/td][/tr]
+[tr][td]Med Bay[/td][td]8[/td][td]Needs a doctor[/td][/tr]
+[tr][td]Rest Area[/td][td]10[/td][td][/td][/tr]
+[tr][td]Workshop[/td][td]10[/td][td][/td][/tr]
+[tr][td]Bathroom (Head)[/td][td]2[/td][td]Locked until the Flush Hour quest; needs a mechanic[/td][/tr]
+[tr][td]Bilge Pumps[/td][td]8[/td][td][/td][/tr]
+[tr][td]Engines[/td][td]10[/td][td]Preparing it costs $1,200[/td][/tr]
+[tr][td]Steering[/td][td]14[/td][td]The longest[/td][/tr]
+[tr][td]Bridge[/td][td]12[/td][td]The last to open[/td][/tr]
+[/table]
+
+Point totals come from the saves; some rooms may vary.
+
+[h2]Rules worth knowing[/h2]
+
+[list]
+[*][b]Preparing each room costs money.[/b] Save up for the engines and the other big rooms.
+[*][b]Only open, unfinished rooms gain points.[/b] A survivor in a repaired room adds nothing; the game counts it as a no-progress assignment.
+[*][b]Not everyone contributes the same.[/b] Before you confirm, select the survivor and try several rooms: the screen shows how many points they would add in each (+1, +3, +4...). Named characters are often specialists.
+[*][b]Focus people on one room[/b] until it is done: that opens the next one.
+[*][b]No infected on board.[/b] An infected survivor can kill the crew and damage the room. Send anyone with orange symptoms to quarantine and re-inspect them the next day. From days 9 and 11, use X-ray and the UV stick on everyone.
+[/list]
+
+[h2]Flush Hour (the head)[/h2]
+
+Around day 6 the yacht's toilet clogs and the [b]Flush Hour[/b] quest starts.
+
+[olist]
+[*]The quest first asks you to bring [b]sodium[/b] to the mechanic, and you have about 4 seconds before it explodes. Plan the route before you pick it up.
+[*]Find the [b]plunger[/b] in the portable toilets at the checkpoint.
+[*]Assign a mechanic to the bathroom. More workers do not unclog it.
+[/olist]
+
+======================================================================
+SECCIÓN / SECTION 9  (2349 / 8000)
+TITLE: Miami DLC (Miami Zero): the 15 achievements (part 1/2)
+----------------------------------------------------------------------
+These 15 achievements are only available with the Miami Zero DLC.
+
+Five achievements depend on people or scenes that appear only once: Cyberpunk, No Second Chances, The Smell of Victory, Firestarter and Strange Conversations. Back up your save at the start of every day until you have them.
+
+[table]
+[tr][th][/th][th]Achievement[/th][th]Type[/th][th]How to get it[/th][th]When[/th][th]Missable?[/th][/tr]
+[tr][td]>>> PASTE ICON HERE: icono First Shift.png <<<[/td][td]First Shift[/td][td]Story[/td][td]Finish day 1 in Miami[/td][td]Day 1[/td][td]No[/td][/tr]
+[tr][td]>>> PASTE ICON HERE: icono Master Inspector.png <<<[/td][td]Master Inspector[/td][td]Natural play[/td][td]Confiscate 7 contraband items in Miami[/td][td]Any day[/td][td]No, cumulative[/td][/tr]
+[tr][td]>>> PASTE ICON HERE: icono Self-Defense.png <<<[/td][td]Self-Defense[/td][td]Natural play[/td][td]Kill a survivor who attacked you[/td][td]When someone attacks[/td][td]No[/td][/tr]
+[tr][td]>>> PASTE ICON HERE: icono Jack of All Trades.png <<<[/td][td]Jack of All Trades[/td][td]Natural play[/td][td]Collect your first lab upgrade[/td][td]Experiment 2[/td][td]No[/td][/tr]
+[tr][td]>>> PASTE ICON HERE: icono Science Demands Sacrifice.png <<<[/td][td]Science Demands Sacrifice[/td][td]Go for it[/td][td]Experiment on someone not on the wanted list[/td][td]From day 4[/td][td]No[/td][/tr]
+[tr][td]>>> PASTE ICON HERE: icono Accomplice.png <<<[/td][td]Accomplice[/td][td]Go for it[/td][td]Stay with a survivor when the shark container opens[/td][td]Any liquidation[/td][td]No[/td][/tr]
+[tr][td]>>> PASTE ICON HERE: icono Electromaniac.png <<<[/td][td]Electromaniac[/td][td]Go for it[/td][td]Shock survivors with the overcharged taser (see below)[/td][td]From day 3[/td][td]No[/td][/tr]
+[tr][td]>>> PASTE ICON HERE: icono The Smell of Victory.png <<<[/td][td]The Smell of Victory[/td][td]Missable[/td][td]Scan the rear of a survivor wearing latex[/td][td]When they appear[/td][td]Yes[/td][/tr]
+[tr][td]>>> PASTE ICON HERE: icono No Second Chances.png <<<[/td][td]No Second Chances[/td][td]Missable[/td][td]Eliminate both unique prisoners[/td][td]Around day 5[/td][td]Yes[/td][/tr]
+[tr][td]>>> PASTE ICON HERE: icono Cyberpunk.png <<<[/td][td]Cyberpunk[/td][td]Missable[/td][td]Overcharged shock on Raina Solano, the cyborg woman[/td][td]Day 14 in our run[/td][td]Yes[/td][/tr]
+[/table]
+
+======================================================================
+SECCIÓN / SECTION 10  (4061 / 8000)
+TITLE: Miami DLC (Miami Zero): the 15 achievements (part 2/2)
+----------------------------------------------------------------------
+[table]
+[tr][th][/th][th]Achievement[/th][th]Type[/th][th]How to get it[/th][th]When[/th][th]Missable?[/th][/tr]
+[tr][td]>>> PASTE ICON HERE: icono Firestarter.png <<<[/td][td]Firestarter[/td][td]Missable[/td][td]Set a trash can on fire[/td][td]Rat King quest[/td][td]Yes[/td][/tr]
+[tr][td]>>> PASTE ICON HERE: icono Strange Conversations.png <<<[/td][td]Strange Conversations[/td][td]Missable[/td][td]Talk to the Rat King[/td][td]Rat King quest[/td][td]Yes[/td][/tr]
+[tr][td]>>> PASTE ICON HERE: icono EUREKA.png <<<[/td][td]EUREKA![/td][td]Go for it[/td][td]Discover all 7 formula mutagens[/td][td]Experiment 13[/td][td]If you run out of subjects[/td][/tr]
+[tr][td]>>> PASTE ICON HERE: icono Secrets Revealed.png <<<[/td][td]Secrets Revealed[/td][td]Special ending[/td][td]Full research and repaired yacht[/td][td]End of day 15[/td][td]Mutually exclusive with Is It Over?[/td][/tr]
+[tr][td]>>> PASTE ICON HERE: icono Is It Over.png <<<[/td][td]Is It Over?[/td][td]Story[/td][td]Any ending except the true one[/td][td]End of day 15[/td][td]Mutually exclusive with Secrets Revealed[/td][/tr]
+[/table]
+
+[b]Where the achievement text and the game differ:[/b]
+
+[list]
+[*][b]EUREKA!:[/b] the description mentions the virus's "full genetic sequence". In the game it is the [b]virus formula[/b], completed with 7 [b]mutagens[/b] (Ag+, Kr, Fi+, Pt, Hg, Au and Br).
+[*][b]Cyberpunk:[/b] the "cyborg woman" is Raina Solano, the woman with a mechanical arm and leg.
+[*][b]Electromaniac:[/b] the English description says 10 shocks; the Spanish one says 20 (see below).
+[*][b]Secrets Revealed:[/b] "restore the ship" means repairing all 11 rooms of the yacht.
+[/list]
+
+[h2]How to overcharge the taser (Electromaniac and Cyberpunk)[/h2]
+
+Hold the trigger and release it when the indicator reaches the [b]red[/b] zone. The green zone is the normal inspection and does not count. Overcharging hurts the survivor, so practice on infected survivors headed for liquidation, never on wanted subjects or yacht workers. If you upgraded the taser, the green zone is larger and you have to hold longer.
+
+[list]
+[*][b]Electromaniac:[/b] according to several sources, the achievement can pop on the very first overcharged shock or only once you reach 10 survivors shocked that way. For us it popped at 10. Note that the Spanish achievement description says 20 shocks, while the English one says 10, and 10 worked for us.
+[*][b]Cyberpunk:[/b] Raina has mechanical limbs; on X-ray she is missing an arm and a leg. Give her the overcharged shock [b]before[/b] sending her anywhere. Checking her with other tools does not count.
+[/list]
+
+[h2]No Second Chances[/h2]
+
+Around day 5, two prisoners in orange jumpsuits with tattoos arrive: one is missing an arm and the other is huge. Send both to the shark tank. Two random infected do not count. Stay next to one when the container opens and you also get [b]Accomplice[/b].
+
+[h2]Firestarter and Strange Conversations (Rat King quest)[/h2]
+
+[olist]
+[*][b]Torres's drink[/b] (around day 9): he asks for a [b]Twixed[/b] candy bar and a [b]Fizz Soda[/b]. The candy bar is in the ATV parking area, next to the diesel generator. The soda is in the fridge at the merch area.
+[*]After the drink, you follow Torres to smash things in Schultz's lab and you pass out. This is part of the story. The next day Schultz gives you whisky and you pass out again.
+[*]The [b]I Smell a Rat[/b] quest starts: follow the beat to the stacked blue barrels under the festival sign. The Rat King is a small rat there. Finish the whole conversation: [b]Strange Conversations[/b].
+[*]When Dave blocks a guarded area, the quest asks for a lighter. Do not look for it earlier. It is on top of one of the towers (a player found it on the farthest one, on the inner railing). Light the trash can marked by the quest: [b]Firestarter[/b].
+[/olist]
+
+[h2]Science Demands Sacrifice[/h2]
+
+Use someone who is not on the wanted list in an experiment. Do it once the day's wanted subjects are covered: it counts as an experiment like any other, and the fixed sequence does not change.
+
+======================================================================
+SECCIÓN / SECTION 11  (2892 / 8000)
+TITLE: Miami endings from a single campaign
+----------------------------------------------------------------------
+A backup from the start of day 14 with the bridge unfinished gives you both endings: Secrets Revealed from one copy and, by replaying days 14 and 15, Is It Over? from the other.
+
+[list]
+[*][b]Secrets Revealed[/b] (true ending): all 7 mutagens and all 11 yacht rooms repaired when day 15 ends. The order you finish them in does not matter.
+[*][b]Is It Over?[/b]: any ending except the true one. Leaving one yacht room unfinished is enough.
+[*]Both endings look almost the same: an explosion, Georgie talking to the commander as at the start of the base game, then credits.
+[/list]
+
+[h2]The backup plan[/h2]
+
+[olist]
+[*][b]Through day 13:[/b] repair 10 rooms and leave the bridge 1 point short. On those days, send healthy survivors to rooms already repaired (they add no points) instead of turning them away.
+[*][b]Start of day 14:[/b] with the game closed, copy your save and paste it as another slot (for example, Save1 → Save2). You now have two identical games.
+[*][b]Game A:[/b] on day 14 send one healthy survivor to the bridge. Play day 15: [b]Secrets Revealed[/b].
+[*][b]Game B:[/b] play days 14 and 15 without sending anyone to the bridge: [b]Is It Over?[/b]
+[/olist]
+
+[b]Ready-made saves:[/b] the [url=https://github.com/soyemiso/QZTLC-SaveEditor]editor repository[/url] includes miami_final_verdadero_dia15 (true ending) and miami_is_it_over_dia15, already on day 15.
+
+[b]uesave option:[/b] in a copy of a start-of-day-15 save, change the bridge in YachtSectionStates from Repaired to RepairStarted and lower its points (for example, 12 to 11). Then you only play day 15 for Is It Over?
+
+[h2]Day 15 without soft-locking[/h2]
+[b]>>> PASTE IMAGE HERE: miami_hueco_schulz/01_reja_vista_general_marcada.jpg <<<[/b]
+[b]>>> PASTE IMAGE HERE: miami_hueco_schulz/02_hueco_visible_de_cerca_marcada.jpg <<<[/b]
+
+[list]
+[*][b]Kill Torres before you approach Schultz.[/b] A player reported on the [url=https://steamcommunity.com/app/3419520/discussions/3/563671129707972784/]Steam forum[/url] that if you leave Torres alive and move around him, you can trigger the final scene early. If you then kill him and approach the doctor, the game soft-locks and you must restart the day.
+[*][b]The way to Schultz[/b] is a hole in the fence, near the Rat King area. It is right where a white container stands (a caged tank next to some green barrels): during the final mission that container disappears and leaves the hole in the fence. If you walk up to the container, you can see the hole even before the mission starts.
+[*][b]If you pass out before reaching Schultz,[/b] that is fine: it is the protagonist's mutation and part of the ending.
+[*][b]If you met every condition and got the bad ending,[/b] restart day 15. Several players say replaying it without changes gave them the true ending ([url=https://steamcommunity.com/app/3419520/discussions/0/563670705224528160/]Steam forum[/url]).
+[/list]
+
+======================================================================
+SECCIÓN / SECTION 12  (3139 / 8000)
+TITLE: Side quests (no achievements)
+----------------------------------------------------------------------
+Side quests and bulletin board tasks give money or items, but [b]none of them gives an achievement by itself[/b]. The indirect exception is the bulletin board: completing any task gives [b]I Can Read[/b], and eliminating the target of a "Wanted" contract gives [b]Headhunter[/b]. In Miami, the Rat King quest is where Firestarter and Strange Conversations happen.
+
+[h2]Chicago: bulletin board tasks[/h2]
+
+The board opens after the first few days and its tasks appear in random order.
+
+[table]
+[tr][th]Task[/th][th]What to do[/th][/tr]
+[tr][td]A Wolf in Sheep's Clothing[/td][td]Confiscate the fake "How To Quit Smoking" book from bags[/td][/tr]
+[tr][td]Brotherhood[/td][td]Let a survivor carrying a police baton through[/td][/tr]
+[tr][td]Classified Gear[/td][td]Let a chainsaw through and keep its owner alive until evacuation[/td][/tr]
+[tr][td]Dead Zone[/td][td]Send someone whose address has an animal name to quarantine[/td][/tr]
+[tr][td]Firestarter[/td][td]Let a flamethrower through (not the Miami Firestarter achievement)[/td][/tr]
+[tr][td]Lone Walkers[/td][td]Kill three zombies inside or outside the base[/td][/tr]
+[tr][td]Marked One[/td][td]Use the scanner to find a chest tattoo with a bite mark and keep that person in quarantine overnight[/td][/tr]
+[tr][td]Rave from the Grave[/td][td]Confiscate a soda can labeled SODA[/td][/tr]
+[tr][td]The Gray Tide[/td][td]Kill three rats[/td][/tr]
+[tr][td]Skeletons in the Closet[/td][td]Send someone from Ash Ridge Street to quarantine[/td][/tr]
+[tr][td]Toxic Avenger[/td][td]Confiscate a piece of cheese[/td][/tr]
+[tr][td]The Kids Aren't Alright[/td][td]Send a bruised young woman to quarantine[/td][/tr]
+[tr][td]Smuggler's Run[/td][td]Confiscate a candy bar[/td][/tr]
+[tr][td]Wanted: Food Monster[/td][td]Eliminate or liquidate an overweight survivor with vitiligo[/td][/tr]
+[tr][td]Wanted: Saw[/td][td]Eliminate the survivor carrying saws and cutting tools (they bring the chainsaw collectible)[/td][/tr]
+[tr][td]Wanted: Patient 0.5[/td][td]Liquidate the survivor with the task's address[/td][/tr]
+[tr][td]Wanted: Dead Pike Mussik[/td][td]Liquidate Pike Mussik[/td][/tr]
+[tr][td]Wanted: Bruised Face[/td][td]Liquidate a hostile survivor with facial cuts and no symptoms[/td][/tr]
+[tr][td]Wanted: Explosive Expert[/td][td]Liquidate the survivor carrying a lemon[/td][/tr]
+[/table]
+
+Source: [url=https://www.destructoid.com/?p=1167840]Destructoid[/url].
+
+[h2]Chicago: story side quests[/h2]
+
+[list]
+[*][b]Ask Your Mom:[/b] the 6 graffiti (see above).
+[*][b]Modern Prometheus:[/b] starts on day 20 with Stuart. Let Stuart through even though he carries a zombie head in his bag (otherwise the quest is blocked), then confiscate 4 zombie parts from bags. It pays money and the skull collectible.
+[*][b]A Father's Torment:[/b] on day 14 a young man with blood from his mouth arrives, and his father comes on evacuation day. It has several outcomes depending on your choices.
+[/list]
+
+[h2]Miami[/h2]
+
+[list]
+[*][b]Flush Hour:[/b] the yacht's bathroom (see the yacht section).
+[*][b]Torres's drink and I Smell a Rat:[/b] the Rat King chain, with Firestarter and Strange Conversations.
+[/list]
+
+======================================================================
+SECCIÓN / SECTION 13  (2920 / 8000)
+TITLE: Golden collectibles
+----------------------------------------------------------------------
+No achievement requires collectibles: each one pays $500 and goes in the display case next to your bed. Chicago has about 15 and Miami at least 8. Some sit at fixed spots and others turn up in survivors' bags, so search luggage carefully.
+
+[h2]Chicago[/h2]
+
+[table]
+[tr][th]Collectible[/th][th]Where[/th][/tr]
+[tr][td]Hand grenade[/td][td]Under your bed, in your room[/td][/tr]
+[tr][td]Trolley (gurney)[/td][td]Garage helipad; climb the stairs under the pad[/td][/tr]
+[tr][td]Toy soldier[/td][td]Central watchtower in Block A[/td][/tr]
+[tr][td]Crowbar[/td][td]Garage workbench[/td][/tr]
+[tr][td]Evacuation truck[/td][td]Roof of the military truck by the Garage entrance[/td][/tr]
+[tr][td]Bottle[/td][td]Lab tent, white box under the sink. Stuart and Pike also carry one (Modern Prometheus quest)[/td][/tr]
+[tr][td]Skull[/td][td]Modern Prometheus reward (4 zombie parts from bags); appears in Stuart's tent[/td][/tr]
+[tr][td]Katana[/td][td]A survivor's bag, sometimes on day 10[/td][/tr]
+[tr][td]Chainsaw[/td][td]The sadist survivor's bag, Wanted: Saw quest (around day 11)[/td][/tr]
+[tr][td]Plush alien[/td][td]Bag of Godenot, the survivor with a helmet-like hat (day 12 or 22)[/td][/tr]
+[tr][td]Pistol[/td][td]Random survivor (spawn is unreliable due to a bug)[/td][/tr]
+[tr][td]HK416 rifle[/td][td]Random survivor's bag[/td][/tr]
+[tr][td]Ukulele[/td][td]A survivor's bag[/td][/tr]
+[tr][td]Bat (Lucille)[/td][td]Random survivor's bag[/td][/tr]
+[tr][td]Machete[/td][td]Survivor on a random day[/td][/tr]
+[/table]
+
+Sources: [url=https://vgtimes.com/guides/146135-quarantine-zone-the-last-check-complete-guide-to-all-collectible-golden-items.html]VGTimes[/url], [url=https://en.namu.wiki/w/Quarantine%20Zone:%20The%20Last%20Check]NamuWiki[/url].
+
+[h2]Miami DLC[/h2]
+
+We found no English or Spanish guide listing the Miami collectibles. This list comes from a German Steam guide, and six of the eight match items recorded in the saves.
+
+[table]
+[tr][th]Collectible[/th][th]Where[/th][th]Seen in saves[/th][/tr]
+[tr][td]WC sign[/td][td]Behind the portable toilets[/td][td][/td][/tr]
+[tr][td]Hard hat[/td][td]Behind the tent where you sleep, on a crate[/td][td]Yes[/td][/tr]
+[tr][td]Coffee mug[/td][td]Merch area (fan shop), on the floor behind the counter[/td][td]Yes[/td][/tr]
+[tr][td]Briefcase[/td][td]Between the shark trailer and the military truck, on a generator[/td][td]Yes[/td][/tr]
+[tr][td]Gift box[/td][td]Under the research trailer, on the ground[/td][td]Yes[/td][/tr]
+[tr][td]Security camera[/td][td]In the tent where you sleep, hanging by the locker, partly hidden by a plant[/td][td][/td][/tr]
+[tr][td]Beer six-pack[/td][td]By the terminal, behind the generator, on the ground[/td][td]Yes[/td][/tr]
+[tr][td]Beer bottle[/td][td]Random, in a survivor's luggage[/td][td]Yes[/td][/tr]
+[/table]
+
+Source: [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3649272085]German achievement guide on Steam[/url].
+
+======================================================================
+SECCIÓN / SECTION 14  (5204 / 8000)
+TITLE: Saves, backups and mods
+----------------------------------------------------------------------
+The game only saves at the start of each day, so manual backups are your only safety net. If you quit to the menu before the day ends, you lose everything you did that day.
+
+[h2]Where the saves are[/h2]
+
+The game is Windows-only; on Linux and Steam Deck it runs through Proton, and on Mac only through streaming or compatibility layers. In every case the folder is QZSim\Saved\SaveGames\<your Steam ID>, with Save0, Save1 and Save2 (no extension). The game's Steam app ID is [b]3419520[/b].
+
+[table]
+[tr][th]System[/th][th]Path[/th][/tr]
+[tr][td]Windows[/td][td]%LOCALAPPDATA%\QZSim\Saved\SaveGames\<Steam ID>\ (that is C:\Users\<user>\AppData\Local\...)[/td][/tr]
+[tr][td]Linux (regular Steam)[/td][td]~/.local/share/Steam/steamapps/compatdata/3419520/pfx/drive_c/users/steamuser/AppData/Local/QZSim/Saved/SaveGames/<Steam ID>/[/td][/tr]
+[tr][td]Linux (Flatpak Steam)[/td][td]~/.var/app/com.valvesoftware.Steam/.local/share/Steam/steamapps/compatdata/3419520/pfx/drive_c/users/steamuser/AppData/Local/QZSim/Saved/SaveGames/<Steam ID>/[/td][/tr]
+[tr][td]Steam Deck[/td][td]/home/deck/.local/share/Steam/steamapps/compatdata/3419520/pfx/drive_c/users/steamuser/AppData/Local/QZSim/Saved/SaveGames/<Steam ID>/; if the game is on the microSD, look for steamapps/compatdata/3419520/ on the card[/td][/tr]
+[tr][td]Mac (CrossOver or another Windows layer)[/td][td]Inside the "bottle": drive_c/users/<user>/AppData/Local/QZSim/Saved/SaveGames/[/td][/tr]
+[tr][td]Mac (Shadow, GeForce Now, CloudDeck)[/td][td]On the cloud PC; Steam Cloud syncs them[/td][/tr]
+[/table]
+
+The same folder holds GlobalPersistentStats (leave it alone) and steam_autocloud.vdf (do not move it). The .sav files one folder up are settings, not games. The Linux and Mac paths follow the standard Proton and Wine layout; the Windows path is verified.
+
+[h2]How to back up on Windows[/h2]
+
+[b]How they are named:[/b] saves are called Save#, and the number is their place in the menu: Save0 is the one at the top, Save1 the next, and so on. The quickest backup is to copy the save and paste it in the same folder, renaming the copy with the next free number. For example, if you have Save0 and Save1, name the copy Save2 and it shows up as another save in the menu.
+
+[olist]
+[*][b]Close the game.[/b] The save is written at the start of each day; copying it while the game runs can leave you an old file.
+[*]Press [b]Win + R[/b], type %LOCALAPPDATA%\QZSim\Saved\SaveGames and press Enter.
+[*]Open the numbered folder (your Steam ID).
+[*]Copy the slot file you want to keep (Save0, Save1 or Save2) or the whole folder.
+[*]Paste it into another folder with a clear name, for example QZ backups\Miami day 14 bridge unfinished.
+[/olist]
+
+[b]To restore:[/b] close the game, paste the file back into the folder with the same name and confirm the replace.
+
+[b]To duplicate a game into another slot:[/b] copy Save1 and rename the copy to Save2 in the same folder. You now have two identical games, as in the Miami endings plan.
+
+[b]If Steam Cloud brings back an old file:[/b] right-click the game in Steam → Properties → General → turn off Steam Cloud, make the change, launch the game to check it, then turn it back on.
+
+On Linux and Steam Deck the process is the same with the file manager (on Steam Deck, from Desktop Mode) using the paths in the table.
+
+[h2]Editing saves[/h2]
+
+The easiest way is the [url=https://soyemiso.github.io/QZTLC-SaveEditor/]save editor[/url]: it runs in the browser, has sliders for money, syringes, day and evacuations, and its code is open ([url=https://github.com/soyemiso/QZTLC-SaveEditor]GitHub[/url]). For deeper changes, saves are Unreal Engine files (GVAS format) and open with [url=https://github.com/trumank/uesave-rs]uesave[/url]: uesave to-json -i Save1 -o Save1.json, edit the JSON, then uesave from-json -i Save1.json -o Save1. Always edit a copy.
+
+[table]
+[tr][th]Field[/th][th]What it stores[/th][/tr]
+[tr][td]CompanyTag[/td][td]Campaign: Company.Main.Chicago or Company.Main.Miami[/td][/tr]
+[tr][td]CurrentDay / TotalDays[/td][td]Current day / campaign length (27 in Chicago, 15 in Miami)[/td][/tr]
+[tr][td]Money, SyringeCount[/td][td]Money and syringes[/td][/tr]
+[tr][td]EvacuationListResult[/td][td]Result of each Chicago evacuation (Success / Failed)[/td][/tr]
+[tr][td]YachtSectionStates[/td][td]State and points of each yacht room[/td][/tr]
+[tr][td]LaboratoryBingoRecipeHistory[/td][td]Research Ward experiments, in order, with their result[/td][/tr]
+[tr][td]KilledNPCProfileKeys[/td][td]Unique characters eliminated (for example, PrisonerA and PrisonerB)[/td][/tr]
+[tr][td]CompanyConfig[/td][td]Campaign schedule: symptoms and tools by day[/td][/tr]
+[/table]
+
+[h2]Mods and Miami[/h2]
+
+[list]
+[*][b]ShowSymptoms[/b] (with UE4SS): works in Miami. Shows every symptom and contraband with F6.
+[*][b]Quarantine Zone Trainer:[/b] partly useful in Miami (money, research, tools). Its food, power and wave options are for Chicago. It also uses F6, like ShowSymptoms: turn off the trainer's hotkeys in its menu (F1).
+[*][b]CashMultiplier and ResearchMultiplier[/b] (July 2026 versions): no effect in Miami. Miami does not use Chicago's research point system.
+[*]Cheats can unlock achievements early.
+[/list]
+
+======================================================================
+SECCIÓN / SECTION 15  (2141 / 8000)
+TITLE: Sources
+----------------------------------------------------------------------
+[list]
+[*][url=https://allthings.how/quarantine-zone-the-last-check-achievements-full-list-and-unlock-conditions/]allthings.how: achievement list[/url]
+[*][url=https://www.quarantinezone.wiki/en/guides/endings/]Quarantine Zone Wiki: endings[/url]
+[*][url=https://dq7reimagined.com/quarantine-zone-the-last-check/miami-zero-walkthrough/]dq7reimagined: Miami Zero walkthrough[/url]
+[*][url=https://dq7reimagined.com/quarantine-zone-the-last-check/miami-zero-achievements/]dq7reimagined: Miami Zero achievements[/url]
+[*][url=https://quarantinezoneguide.com/quarantine-zone/miami-zero/parasite-worms-vs-infected-crawlers/]quarantinezoneguide.com: parasites[/url]
+[*][url=https://steamcommunity.com/app/3419520/discussions/0/563670705224528160/]Steam forum: Miami endings[/url]
+[*][url=https://steamcommunity.com/app/3419520/discussions/3/563671129707972784/]Steam forum: day 15 bug[/url]
+[*][url=https://www.trueachievements.com/game/Quarantine-Zone-The-Last-Check/dlc/Miami-Zero]TrueAchievements: Miami Zero achievements[/url]
+[*][url=https://vgtimes.com/guides/146135-quarantine-zone-the-last-check-complete-guide-to-all-collectible-golden-items.html]VGTimes: Chicago collectibles[/url]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3649272085]German achievement guide on Steam[/url]
+[*][url=https://www.destructoid.com/?p=1167840]Destructoid: bulletin board tasks[/url]
+[*][url=https://www.pcgamer.com/games/sim/quarantine-zone-modern-prometheus/]PC Gamer: Modern Prometheus[/url]
+[*][url=https://insider-gaming.com/quarantine-zone-modern-prometheus-body-parts/]Insider Gaming: Modern Prometheus[/url]
+[*][url=https://vgtimes.ru/guides/145571-prohozhdenie-vseh-pobochnyh-zadaniy-v-quarantine-zone-the-last-check.html]VGTimes (Russian): side quests[/url]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3646579082]Steam guide: Ask Your Mom graffiti[/url]
+[*]Our own data: saves from a Miami campaign (days 5, 12, 13, 14 and 15) and a complete save from [url=https://gtrainers.com/load/categories/savegames/quarantine_zone_the_last_check_savegame_good_bad_endings_miami_dlc/30-1-0-15953]gtrainers[/url].
+[/list]

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Editor de partidas Quarantine Zone</title>
+<meta name="claude:search" content="Editor de partidas guardadas para Quarantine Zone: The Last Check que funciona en el navegador, en español o inglés con un selector de idioma (save editor, English and Spanish). Se carga un archivo Save0, Save1 o Save2, se ajustan dinero, jeringas, día, puntos y resultados de evacuación con deslizadores o escribiendo el número, y se descarga el archivo editado. Estilo de puesto de control militar en verde oliva con acentos amarillo de advertencia.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Saira+Stencil+One&family=Barlow:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e8e3d3,#161a13);--panel:light-dark(#f6f2e6,#20261b);--ink:light-dark(#1d2118,#ece7d6);--mute:light-dark(#5d6152,#a7ab97);--olive:#2f3a26;--hz:#f2c230;--bad:#c8372d;--ok:#4f7d3a;--line:light-dark(#cbc4ae,#38402f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Saira Stencil One",Barlow,sans-serif;font-weight:400;line-height:1.05;margin:0}
+button,input,select{font:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--hz);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{background:var(--olive);color:#ece7d6;padding:28px 16px 30px;border-bottom:10px solid var(--hz);background-image:repeating-linear-gradient(135deg,transparent 0 22px,rgba(0,0,0,.08) 22px 44px)}
+header .w{max-width:1100px;margin:auto;position:relative}
+.lang{display:flex;gap:6px;justify-content:flex-end;margin-bottom:10px}
+.lang button{min-width:48px;min-height:40px;border:2px solid #cfd3bd;background:transparent;color:#ece7d6;font-weight:700;border-radius:4px}
+.lang button.on{background:var(--hz);border-color:var(--hz);color:#1d2118}
+header h1{font-size:clamp(32px,6vw,52px)}
+header p{margin:8px 0 0;max-width:62ch;color:#cfd3bd}
+main{max-width:1100px;margin:auto;padding:20px 16px 60px}
+#drop{display:block;border:3px dashed var(--line);background:var(--panel);border-radius:6px;padding:26px 18px;text-align:center;cursor:pointer}
+#drop.on{border-color:var(--hz)}
+#drop b{font-size:20px;display:block}
+#drop span{color:var(--mute)}
+#file{position:absolute;opacity:0;width:1px;height:1px}
+#err{color:var(--bad);font-weight:700;margin:10px 0 0}
+</style>
+<header><div class="w">
+<div class="lang" role="group" aria-label="Idioma / Language"><button type="button" data-lang="es">ES</button><button type="button" data-lang="en">EN</button></div>
+<h1 id="t_title">Puesto de control: editor de partidas</h1>
+<p id="t_intro">Carga un guardado de Quarantine Zone: The Last Check, mueve los valores con los deslizadores o escribe el número, y descarga el archivo listo para pegar en tu carpeta de partidas.</p>
+</div></header>
+<main>
+<label id="drop" for="file"><b id="t_drop">Suelta aquí Save0, Save1 o Save2</b><span id="t_drophelp">o toca para elegir el archivo. Está en %LOCALAPPDATA%\QZSim\Saved\SaveGames\ (dentro de la carpeta con número)</span></label>
+<input type="file" id="file">
+<p id="err" hidden></p>
+<div id="ed"></div>
+</main>
+<footer class="oss"><a id="t_oss" href="https://github.com/soyemiso/QZTLC-SaveEditor" target="_blank" rel="noopener">Código abierto (licencia MIT): github.com/soyemiso/QZTLC-SaveEditor</a></footer>
+<style>
+#ed .card{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:18px;margin-top:18px}
+#ed h2{font-size:26px;margin-bottom:12px}
+.meta{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:18px;font-weight:600}
+.meta span{color:var(--mute);font-weight:400}
+.meta{align-items:center}
+.ghost.small{height:40px;font-size:15px;margin-left:auto}
+.row{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr) 130px;gap:14px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}
+.row:first-of-type{border-top:0}
+.row label{font-weight:700}
+.row small{display:block;font-weight:400;color:var(--mute);font-size:13px}
+input[type=range]{width:100%;accent-color:var(--hz);height:44px}
+input[type=number]{width:100%;height:44px;padding:0 10px;border:2px solid var(--line);border-radius:4px;background:var(--bg);color:var(--ink);font-size:17px;font-weight:700}
+.chg input[type=number]{border-color:var(--hz)}
+@media(max-width:600px){.row{grid-template-columns:minmax(0,1fr) 110px}.row input[type=range]{grid-column:1/-1;order:3}}
+.tog{display:flex;flex-wrap:wrap;gap:10px}
+.tog label{display:flex;gap:10px;align-items:center;min-height:44px;padding:0 14px;border:2px solid var(--line);border-radius:4px;font-weight:600;cursor:pointer}
+.tog input{width:20px;height:20px;accent-color:var(--ok)}
+.evs{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:10px}
+.ev{border:2px solid var(--line);border-radius:4px;padding:10px}
+.ev b{display:block;margin-bottom:6px}
+.ev .seg{display:flex}
+.ev button{flex:1;min-height:44px;padding:0 6px;font-size:15px;border:2px solid var(--line);background:transparent;color:var(--ink);font-weight:700}
+.ev button+button{border-left:0}
+.ev button.on.s{background:var(--ok);border-color:var(--ok);color:#fff}
+.ev button.on.f{background:var(--bad);border-color:var(--bad);color:#fff}
+.verdict{margin:14px 0 0;font-weight:700}
+.verdict.bad{color:var(--bad)}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.bar select,.bar input#slot{height:48px;padding:0 10px;border:2px solid var(--line);border-radius:4px;background:var(--bg);color:var(--ink)}
+#slot{width:96px;font-size:17px}
+.slothelp{margin:8px 0 12px;color:var(--mute);font-size:15px}
+.modsh{font-size:17px;margin:18px 0 6px}
+.mods{margin:0 0 6px;padding-left:20px}
+.mods li{margin:4px 0}
+.ver{margin:0 0 6px;font-weight:600}
+.oss{max-width:1100px;margin:0 auto;padding:0 16px 40px;color:var(--mute)}
+.oss a{color:inherit}
+.go{height:48px;padding:0 22px;border:0;border-radius:4px;background:var(--hz);color:#1d2118;font-weight:700;font-size:17px}
+.ghost{height:48px;padding:0 16px;border:2px solid var(--line);border-radius:4px;background:transparent;color:var(--ink);font-weight:600}
+#msg{margin:10px 0 0;color:var(--mute)}
+details summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}
+</style>
