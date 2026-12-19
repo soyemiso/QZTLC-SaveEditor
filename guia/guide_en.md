@@ -253,15 +253,15 @@ Five achievements depend on people or scenes that appear only once: Cyberpunk, N
 **Where the achievement text and the game differ:**
 
 - **EUREKA!:** the description mentions the virus's "full genetic sequence". In the game it is the **virus formula**, completed with 7 **mutagens** (Ag+, Kr, Fi+, Pt, Hg, Au and Br).
-- **Cyberpunk:** the "cyborg woman" is Raina Solano (see below).
-- **Electromaniac:** the English description says 10 shocks; the Spanish one says 20.
+- **Cyberpunk:** the "cyborg woman" is Raina Solano, the woman with a mechanical arm and leg.
+- **Electromaniac:** the English description says 10 shocks; the Spanish one says 20 (see below).
 - **Secrets Revealed:** "restore the ship" means repairing all 11 rooms of the yacht.
 
 ### How to overcharge the taser (Electromaniac and Cyberpunk)
 
 Hold the trigger and release it when the indicator reaches the **red** zone. The green zone is the normal inspection and does not count. Overcharging hurts the survivor, so practice on infected survivors headed for liquidation, never on wanted subjects or yacht workers. If you upgraded the taser, the green zone is larger and you have to hold longer.
 
-- **Electromaniac:** according to several sources, the achievement can pop on the very first overcharged shock or only once you reach 10 survivors shocked that way. For us it popped at 10.
+- **Electromaniac:** according to several sources, the achievement can pop on the very first overcharged shock or only once you reach 10 survivors shocked that way. For us it popped at 10. Note that the Spanish achievement description says 20 shocks, while the English one says 10, and 10 worked for us.
 - **Cyberpunk:** Raina has mechanical limbs; on X-ray she is missing an arm and a leg. Give her the overcharged shock **before** sending her anywhere. Checking her with other tools does not count.
 
 ### No Second Chances

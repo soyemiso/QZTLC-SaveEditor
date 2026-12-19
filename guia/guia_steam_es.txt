@@ -322,7 +322,7 @@ Cinco logros dependen de personas o escenas que salen una sola vez: Ciberpunk, N
 [/table]
 
 ======================================================================
-SECCIÓN / SECTION 10  (4520 / 8000)
+SECCIÓN / SECTION 10  (4621 / 8000)
 TITLE: Miami DLC (Miami Zero): los 15 logros (parte 2/2)
 ----------------------------------------------------------------------
 [table]
@@ -338,8 +338,8 @@ TITLE: Miami DLC (Miami Zero): los 15 logros (parte 2/2)
 
 [list]
 [*][b]¡Eureka!:[/b] la descripción habla de la "secuencia genética completa del virus". En el juego es la [b]Fórmula del virus[/b], que se completa con 7 [b]mutágenos[/b] (Ag+, Kr, Fi+, Pt, Hg, Au y Br).
-[*][b]Ciberpunk:[/b] la descripción dice "mujer androide". Es Raina Solano (ver abajo).
-[*][b]Electromaníaco:[/b] la descripción en español dice 20 descargas; la inglesa dice 10.
+[*][b]Ciberpunk:[/b] la descripción dice "mujer androide". Es Raina Solano, la mujer con brazo y pierna mecánicos.
+[*][b]Electromaníaco:[/b] la descripción en español dice 20 descargas; la inglesa dice 10 (ver abajo).
 [*][b]Secretos a voces:[/b] la descripción del logro dice "restaura el barco", pero en el juego se llama yate: significa reparar sus 11 compartimentos.
 [/list]
 
@@ -348,7 +348,7 @@ TITLE: Miami DLC (Miami Zero): los 15 logros (parte 2/2)
 Mantén presionado el gatillo y suéltalo cuando el indicador llegue a la zona [b]roja[/b] (en inglés, [i]hold the trigger and release it in the red zone[/i]). La zona verde es la inspección normal y no cuenta. La sobrecarga lastima al superviviente, así que practica con contagiados que vayan a liquidación, nunca con buscados ni con gente para el yate. Si mejoraste el táser, la zona verde es más grande y tendrás que mantener el gatillo más tiempo.
 
 [list]
-[*][b]Electromaníaco:[/b] según varias fuentes, el logro puede saltar desde la primera descarga sobrecargada o hasta que llegues a 10 supervivientes electrocutados así. A nosotros nos salió al llegar a 10, aunque la descripción en español pida 20.
+[*][b]Electromaníaco:[/b] según varias fuentes, el logro puede saltar desde la primera descarga sobrecargada o hasta que llegues a 10 supervivientes electrocutados así. A nosotros nos salió al llegar a 10. Ojo: la descripción en español del logro dice 20 veces, pero la inglesa dice 10, y con 10 nos funcionó.
 [*][b]Ciberpunk:[/b] Raina tiene extremidades mecánicas; en rayos X le faltan un brazo y una pierna. Dale la descarga sobrecargada [b]antes[/b] de mandarla a cualquier lado. Revisarla con otras herramientas no cuenta.
 [/list]
 

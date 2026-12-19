@@ -316,7 +316,7 @@ Five achievements depend on people or scenes that appear only once: Cyberpunk, N
 [/table]
 
 ======================================================================
-SECCIÓN / SECTION 10  (3905 / 8000)
+SECCIÓN / SECTION 10  (4061 / 8000)
 TITLE: Miami DLC (Miami Zero): the 15 achievements (part 2/2)
 ----------------------------------------------------------------------
 [table]
@@ -332,8 +332,8 @@ TITLE: Miami DLC (Miami Zero): the 15 achievements (part 2/2)
 
 [list]
 [*][b]EUREKA!:[/b] the description mentions the virus's "full genetic sequence". In the game it is the [b]virus formula[/b], completed with 7 [b]mutagens[/b] (Ag+, Kr, Fi+, Pt, Hg, Au and Br).
-[*][b]Cyberpunk:[/b] the "cyborg woman" is Raina Solano (see below).
-[*][b]Electromaniac:[/b] the English description says 10 shocks; the Spanish one says 20.
+[*][b]Cyberpunk:[/b] the "cyborg woman" is Raina Solano, the woman with a mechanical arm and leg.
+[*][b]Electromaniac:[/b] the English description says 10 shocks; the Spanish one says 20 (see below).
 [*][b]Secrets Revealed:[/b] "restore the ship" means repairing all 11 rooms of the yacht.
 [/list]
 
@@ -342,7 +342,7 @@ TITLE: Miami DLC (Miami Zero): the 15 achievements (part 2/2)
 Hold the trigger and release it when the indicator reaches the [b]red[/b] zone. The green zone is the normal inspection and does not count. Overcharging hurts the survivor, so practice on infected survivors headed for liquidation, never on wanted subjects or yacht workers. If you upgraded the taser, the green zone is larger and you have to hold longer.
 
 [list]
-[*][b]Electromaniac:[/b] according to several sources, the achievement can pop on the very first overcharged shock or only once you reach 10 survivors shocked that way. For us it popped at 10.
+[*][b]Electromaniac:[/b] according to several sources, the achievement can pop on the very first overcharged shock or only once you reach 10 survivors shocked that way. For us it popped at 10. Note that the Spanish achievement description says 20 shocks, while the English one says 10, and 10 worked for us.
 [*][b]Cyberpunk:[/b] Raina has mechanical limbs; on X-ray she is missing an arm and a leg. Give her the overcharged shock [b]before[/b] sending her anywhere. Checking her with other tools does not count.
 [/list]
 

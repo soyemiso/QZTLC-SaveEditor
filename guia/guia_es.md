@@ -259,15 +259,15 @@ Cinco logros dependen de personas o escenas que salen una sola vez: Ciberpunk, N
 **Cuando la descripción del logro no coincide con el juego:**
 
 - **¡Eureka!:** la descripción habla de la "secuencia genética completa del virus". En el juego es la **Fórmula del virus**, que se completa con 7 **mutágenos** (Ag+, Kr, Fi+, Pt, Hg, Au y Br).
-- **Ciberpunk:** la descripción dice "mujer androide". Es Raina Solano (ver abajo).
-- **Electromaníaco:** la descripción en español dice 20 descargas; la inglesa dice 10.
+- **Ciberpunk:** la descripción dice "mujer androide". Es Raina Solano, la mujer con brazo y pierna mecánicos.
+- **Electromaníaco:** la descripción en español dice 20 descargas; la inglesa dice 10 (ver abajo).
 - **Secretos a voces:** la descripción del logro dice "restaura el barco", pero en el juego se llama yate: significa reparar sus 11 compartimentos.
 
 ### Cómo sobrecargar el táser (Electromaníaco y Ciberpunk)
 
 Mantén presionado el gatillo y suéltalo cuando el indicador llegue a la zona **roja** (en inglés, *hold the trigger and release it in the red zone*). La zona verde es la inspección normal y no cuenta. La sobrecarga lastima al superviviente, así que practica con contagiados que vayan a liquidación, nunca con buscados ni con gente para el yate. Si mejoraste el táser, la zona verde es más grande y tendrás que mantener el gatillo más tiempo.
 
-- **Electromaníaco:** según varias fuentes, el logro puede saltar desde la primera descarga sobrecargada o hasta que llegues a 10 supervivientes electrocutados así. A nosotros nos salió al llegar a 10, aunque la descripción en español pida 20.
+- **Electromaníaco:** según varias fuentes, el logro puede saltar desde la primera descarga sobrecargada o hasta que llegues a 10 supervivientes electrocutados así. A nosotros nos salió al llegar a 10. Ojo: la descripción en español del logro dice 20 veces, pero la inglesa dice 10, y con 10 nos funcionó.
 - **Ciberpunk:** Raina tiene extremidades mecánicas; en rayos X le faltan un brazo y una pierna. Dale la descarga sobrecargada **antes** de mandarla a cualquier lado. Revisarla con otras herramientas no cuenta.
 
 ### No hay segundas oportunidades (No Second Chances)
