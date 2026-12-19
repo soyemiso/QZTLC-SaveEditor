@@ -200,14 +200,12 @@ Los nombres son los de la pestaña [b]Síntomas[/b] de la tableta en español, q
 Fuente de los parásitos: [url=https://quarantinezoneguide.com/quarantine-zone/miami-zero/parasite-worms-vs-infected-crawlers/]quarantinezoneguide.com[/url].
 
 ======================================================================
-SECCIÓN / SECTION 7  (4886 / 8000)
+SECCIÓN / SECTION 7  (4785 / 8000)
 TITLE: Centro de investigación: la secuencia de 15 experimentos
 ----------------------------------------------------------------------
->>> PEGA AQUÍ LA IMAGEN: matriz_completa.png <<<
+En lo que revisamos, el resultado de cada experimento dependió de su [b]número[/b], no de la droga ni de la mesa. Los experimentos 1, 3, 4, 6, 9, 11 y 13 dieron los 7 mutágenos de la [b]Fórmula del virus[/b]; los demás dieron mejoras de equipo. Si el patrón se mantiene, con 13 sujetos tienes ¡Eureka!.
 
 >>> PEGA AQUÍ LA IMAGEN: formula_completa.png <<<
-
-En lo que revisamos, el resultado de cada experimento dependió de su [b]número[/b], no de la droga ni de la mesa. Los experimentos 1, 3, 4, 6, 9, 11 y 13 dieron los 7 mutágenos de la [b]Fórmula del virus[/b]; los demás dieron mejoras de equipo. Si el patrón se mantiene, con 13 sujetos tienes ¡Eureka!.
 
 [table]
 [tr][th]Experimento[/th][th]Resultado (mutágeno o mejora)[/th][th]Mutación[/th][/tr]
@@ -231,6 +229,8 @@ En lo que revisamos, el resultado de cada experimento dependió de su [b]número
 En la columna Mutación van los nombres tal como salen en el juego en español, que deja varios sin traducir y con su ortografía (Green Gigant, Yellow Pygyme). Pigmeo rojo, cabeza grande y gigante rojo son descripciones nuestras: no alcanzamos a verlos escritos en pantalla.
 
 Qué mejora tocó en cada experimento sale de la partida del autor (el guardado y la matriz coinciden). No sabemos si ese orden es fijo o si depende de la casilla, así que en tu partida podría cambiar.
+
+>>> PEGA AQUÍ LA IMAGEN: matriz_completa_v2.png <<<
 
 [b]Cómo lo comprobamos:[/b]
 

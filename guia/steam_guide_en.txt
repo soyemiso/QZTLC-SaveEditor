@@ -196,14 +196,12 @@ The schedule comes from the campaign config stored in the save file. It was iden
 Parasite source: [url=https://quarantinezoneguide.com/quarantine-zone/miami-zero/parasite-worms-vs-infected-crawlers/]quarantinezoneguide.com[/url].
 
 ======================================================================
-SECCIÓN / SECTION 7  (4498 / 8000)
+SECCIÓN / SECTION 7  (4403 / 8000)
 TITLE: Research Ward: the 15-experiment sequence
 ----------------------------------------------------------------------
->>> PASTE IMAGE HERE: matriz_completa.png <<<
+In what we checked, each experiment's result depended on its [b]number[/b], not on the drug or the workbench. Experiments 1, 3, 4, 6, 9, 11 and 13 gave the 7 mutagens; the others gave equipment upgrades. If the pattern holds, 13 test subjects get you EUREKA!.
 
 >>> PASTE IMAGE HERE: formula_completa.png <<<
-
-In what we checked, each experiment's result depended on its [b]number[/b], not on the drug or the workbench. Experiments 1, 3, 4, 6, 9, 11 and 13 gave the 7 mutagens; the others gave equipment upgrades. If the pattern holds, 13 test subjects get you EUREKA!.
 
 [table]
 [tr][th]Experiment[/th][th]Result[/th][th]Mutation[/th][/tr]
@@ -227,6 +225,8 @@ In what we checked, each experiment's result depended on its [b]number[/b], not 
 Green Gigant, Violet Gigant and Yellow Pygyme are spelled as the game shows them. The other mutation names are our own descriptions: we did not catch them written on screen.
 
 Which upgrade came at each experiment is from the author's run (the save and the matrix agree). We do not know if that order is fixed or depends on the cell, so it may differ in your run.
+
+>>> PASTE IMAGE HERE: matriz_completa_v2.png <<<
 
 [b]How we verified it:[/b]
 
