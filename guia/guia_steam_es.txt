@@ -200,12 +200,12 @@ Los nombres son los de la pestaña [b]Síntomas[/b] de la tableta en español, q
 Fuente de los parásitos: [url=https://quarantinezoneguide.com/quarantine-zone/miami-zero/parasite-worms-vs-infected-crawlers/]quarantinezoneguide.com[/url].
 
 ======================================================================
-SECCIÓN / SECTION 7  (3603 / 8000)
-TITLE: Centro de investigación: la secuencia fija de 15 experimentos
+SECCIÓN / SECTION 7  (3547 / 8000)
+TITLE: Centro de investigación: la secuencia de 15 experimentos
 ----------------------------------------------------------------------
-[b]>>> PEGA AQUÍ LA IMAGEN: matriz_investigacion/matriz_completa.png <<<[/b]
+>>> PEGA AQUÍ LA IMAGEN: matriz_completa.png <<<
 
-[b]>>> PEGA AQUÍ LA IMAGEN: matriz_investigacion/formula_completa.png <<<[/b]
+>>> PEGA AQUÍ LA IMAGEN: formula_completa.png <<<
 
 En lo que revisamos, el resultado de cada experimento dependió de su [b]número[/b], no de la droga ni de la mesa. Los experimentos 1, 3, 4, 6, 9, 11 y 13 dieron los 7 mutágenos de la [b]Fórmula del virus[/b]; los demás dieron mejoras de equipo. Si el patrón se mantiene, con 13 sujetos tienes ¡Eureka!.
 
@@ -366,7 +366,7 @@ Cerca del día 5 llegan dos prisioneros con overol naranja y tatuajes: a uno le 
 Usa en un experimento a alguien que no esté en la lista de buscados. Hazlo cuando ya tengas cubiertos a los buscados del día: cuenta como experimento, igual que los demás, y la secuencia fija no cambia.
 
 ======================================================================
-SECCIÓN / SECTION 11  (2945 / 8000)
+SECCIÓN / SECTION 11  (2893 / 8000)
 TITLE: Los finales de Miami con una sola campaña
 ----------------------------------------------------------------------
 Un respaldo del inicio del día 14 con el puente sin terminar te da los dos finales: de ahí sacas Secretos a voces y, repitiendo los días 14 y 15, ¿Ya está?
@@ -391,8 +391,8 @@ Un respaldo del inicio del día 14 con el puente sin terminar te da los dos fina
 [b]Opción con uesave:[/b] en una copia del guardado del inicio del día 15, cambia el puente en YachtSectionStates de Repaired a RepairStarted y baja sus puntos (por ejemplo, de 12 a 11). Así solo juegas el día 15 para ¿Ya está?
 
 [h2]El día 15 sin atorarte[/h2]
-[b]>>> PEGA AQUÍ LA IMAGEN: miami_hueco_schulz/01_reja_vista_general_marcada.jpg <<<[/b]
-[b]>>> PEGA AQUÍ LA IMAGEN: miami_hueco_schulz/02_hueco_visible_de_cerca_marcada.jpg <<<[/b]
+>>> PEGA AQUÍ LA IMAGEN: 01_reja_vista_general_marcada.jpg <<<
+>>> PEGA AQUÍ LA IMAGEN: 02_hueco_visible_de_cerca_marcada.jpg <<<
 
 [list]
 [*][b]Elimina a Torres antes de acercarte a Schultz.[/b] Un jugador reportó en el [url=https://steamcommunity.com/app/3419520/discussions/3/563671129707972784/]foro de Steam[/url] que si no matas a Torres y pasas cerca de él, puedes activar la escena final antes de tiempo. Si después lo matas y te acercas al doctor, el juego se atora y tienes que reiniciar el día.

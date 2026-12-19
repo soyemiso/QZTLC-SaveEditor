@@ -196,12 +196,12 @@ The schedule comes from the campaign config stored in the save file. It was iden
 Parasite source: [url=https://quarantinezoneguide.com/quarantine-zone/miami-zero/parasite-worms-vs-infected-crawlers/]quarantinezoneguide.com[/url].
 
 ======================================================================
-SECCIÓN / SECTION 7  (3408 / 8000)
-TITLE: Research Ward: the fixed 15-experiment sequence
+SECCIÓN / SECTION 7  (3352 / 8000)
+TITLE: Research Ward: the 15-experiment sequence
 ----------------------------------------------------------------------
-[b]>>> PASTE IMAGE HERE: matriz_investigacion/matriz_completa.png <<<[/b]
+>>> PASTE IMAGE HERE: matriz_completa.png <<<
 
-[b]>>> PASTE IMAGE HERE: matriz_investigacion/formula_completa.png <<<[/b]
+>>> PASTE IMAGE HERE: formula_completa.png <<<
 
 In what we checked, each experiment's result depended on its [b]number[/b], not on the drug or the workbench. Experiments 1, 3, 4, 6, 9, 11 and 13 gave the 7 mutagens; the others gave equipment upgrades. If the pattern holds, 13 test subjects get you EUREKA!.
 
@@ -362,7 +362,7 @@ Around day 5, two prisoners in orange jumpsuits with tattoos arrive: one is miss
 Use someone who is not on the wanted list in an experiment. Do it once the day's wanted subjects are covered: it counts as an experiment like any other, and the fixed sequence does not change.
 
 ======================================================================
-SECCIÓN / SECTION 11  (2892 / 8000)
+SECCIÓN / SECTION 11  (2840 / 8000)
 TITLE: Miami endings from a single campaign
 ----------------------------------------------------------------------
 A backup from the start of day 14 with the bridge unfinished gives you both endings: Secrets Revealed from one copy and, by replaying days 14 and 15, Is It Over? from the other.
@@ -387,8 +387,8 @@ A backup from the start of day 14 with the bridge unfinished gives you both endi
 [b]uesave option:[/b] in a copy of a start-of-day-15 save, change the bridge in YachtSectionStates from Repaired to RepairStarted and lower its points (for example, 12 to 11). Then you only play day 15 for Is It Over?
 
 [h2]Day 15 without soft-locking[/h2]
-[b]>>> PASTE IMAGE HERE: miami_hueco_schulz/01_reja_vista_general_marcada.jpg <<<[/b]
-[b]>>> PASTE IMAGE HERE: miami_hueco_schulz/02_hueco_visible_de_cerca_marcada.jpg <<<[/b]
+>>> PASTE IMAGE HERE: 01_reja_vista_general_marcada.jpg <<<
+>>> PASTE IMAGE HERE: 02_hueco_visible_de_cerca_marcada.jpg <<<
 
 [list]
 [*][b]Kill Torres before you approach Schultz.[/b] A player reported on the [url=https://steamcommunity.com/app/3419520/discussions/3/563671129707972784/]Steam forum[/url] that if you leave Torres alive and move around him, you can trigger the final scene early. If you then kill him and approach the doctor, the game soft-locks and you must restart the day.

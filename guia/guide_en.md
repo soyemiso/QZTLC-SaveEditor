@@ -146,7 +146,7 @@ The schedule comes from the campaign config stored in the save file. It was iden
 
 Parasite source: [quarantinezoneguide.com](https://quarantinezoneguide.com/quarantine-zone/miami-zero/parasite-worms-vs-infected-crawlers/).
 
-## Research Ward: the fixed 15-experiment sequence
+## Research Ward: the 15-experiment sequence
 
 In what we checked, each experiment's result depended on its **number**, not on the drug or the workbench. Experiments 1, 3, 4, 6, 9, 11 and 13 gave the 7 mutagens; the others gave equipment upgrades. If the pattern holds, 13 test subjects get you EUREKA!.
 

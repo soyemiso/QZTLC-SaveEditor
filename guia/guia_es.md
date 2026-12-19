@@ -150,7 +150,7 @@ Los nombres son los de la pestaña **Síntomas** de la tableta en español, que 
 
 Fuente de los parásitos: [quarantinezoneguide.com](https://quarantinezoneguide.com/quarantine-zone/miami-zero/parasite-worms-vs-infected-crawlers/).
 
-## Centro de investigación: la secuencia fija de 15 experimentos
+## Centro de investigación: la secuencia de 15 experimentos
 
 En lo que revisamos, el resultado de cada experimento dependió de su **número**, no de la droga ni de la mesa. Los experimentos 1, 3, 4, 6, 9, 11 y 13 dieron los 7 mutágenos de la **Fórmula del virus**; los demás dieron mejoras de equipo. Si el patrón se mantiene, con 13 sujetos tienes ¡Eureka!.
 
