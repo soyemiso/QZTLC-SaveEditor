@@ -14,7 +14,7 @@ const L = {
     bools: { bFlashLight: 'Linterna (Chicago, desde el día 1)', bHasPremiumPistol: 'Pistola premium (se obtiene tras el final bueno)', bGlowStick: 'Barra UV (Miami, día 11)', bMadeWithMods: 'Marcada como hecha con mods' },
     company: { 'Company.Main.Chicago': 'Campaña de Chicago', 'Company.Main.Miami': 'Miami (DLC)' },
     save: 'Partida', file: 'archivo', close: 'Quitar esta partida', dayOf: (a, b) => `día ${a} de ${b}`,
-    res: 'Recursos y progreso', evacs: 'Evacuaciones', day: 'Día', ok: 'Éxito', fail: 'Fallida',
+    res: 'Recursos y progreso', evacs: 'Evacuaciones', day: 'Día', ok: '✓ Éxito', fail: '✗ Fallida', changed: 'cambiado',
     verdBad: (n) => `${n} fallidas: con 3 o más el final debería ser el malo (SNAFU).`,
     verdOk: (n) => `${n} fallidas: con menos de 3 el final malo no está asegurado.`,
     items: 'Objetos', adv: 'Valores avanzados', modsH: 'Mods registrados en la partida (solo lectura)', modsNone: 'Ninguno: el juego no registró mods en esta partida.', modsNote: 'Solo aparecen los mods que el juego registra con su propio sistema. Los que se inyectan por fuera, como trainers o mods de UE4SS, no suelen dejar rastro aquí.', modVer: 'versión', modSrc: 'origen',
@@ -44,7 +44,7 @@ const L = {
     bools: { bFlashLight: 'Flashlight (Chicago, from day 1)', bHasPremiumPistol: 'Premium pistol (unlocked after the good ending)', bGlowStick: 'UV stick (Miami, day 11)', bMadeWithMods: 'Flagged as made with mods' },
     company: { 'Company.Main.Chicago': 'Chicago campaign', 'Company.Main.Miami': 'Miami (DLC)' },
     save: 'Save', file: 'file', close: 'Remove this save', dayOf: (a, b) => `day ${a} of ${b}`,
-    res: 'Resources and progress', evacs: 'Evacuations', day: 'Day', ok: 'Success', fail: 'Failed',
+    res: 'Resources and progress', evacs: 'Evacuations', day: 'Day', ok: '✓ Success', fail: '✗ Failed', changed: 'changed',
     verdBad: (n) => `${n} failed: with 3 or more the ending should be the bad one (SNAFU).`,
     verdOk: (n) => `${n} failed: with fewer than 3 the bad ending is not guaranteed.`,
     items: 'Items', adv: 'Advanced values', modsH: 'Mods recorded in the save (read only)', modsNone: 'None: the game recorded no mods in this save.', modsNote: 'Only mods the game registers through its own system show up here. Mods injected from outside, such as trainers or UE4SS mods, usually leave no trace.', modVer: 'version', modSrc: 'source',
@@ -137,7 +137,7 @@ function range(k) {
 function row(k) {
   const r = range(k), m = MAIN[k], t = m ? T.main[k] : (T.names[k] || k);
   const d = m && m.hint ? `<small>${esc(T.dayHint)}</small>` : (m ? '' : `<small>${esc(k)}</small>`);
-  return `<div class="row" data-k="${esc(k)}"><label for="n_${esc(k)}">${esc(t)}${d}</label>
+  return `<div class="row" data-k="${esc(k)}"><label for="n_${esc(k)}">${esc(t)} <span class="chgtag">● ${esc(T.changed)}</span>${d}</label>
   <input type="range" id="r_${esc(k)}" min="${r.min}" max="${r.max}" step="${r.step}" value="${cur.ints[k]}" aria-label="${esc(t)}">
   <input type="number" id="n_${esc(k)}" min="${r.min}" step="1" value="${cur.ints[k]}"></div>`;
 }
@@ -180,7 +180,7 @@ function paint() {
   if (cur.evac) {
     document.querySelectorAll('.ev button').forEach((b) => b.classList.toggle('on', cur.evac[b.dataset.i].status === b.dataset.s));
     const n = cur.evac.filter((e) => e.status === 'Failed').length, v = $('verd');
-    v.textContent = n >= 3 ? T.verdBad(n) : T.verdOk(n);
+    v.textContent = n >= 3 ? '⚠ ' + T.verdBad(n) : T.verdOk(n);
     v.className = 'verdict' + (n >= 3 ? ' bad' : '');
   }
 }

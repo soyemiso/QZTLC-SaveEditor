@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Saira+Stencil+One&family=Barlow:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#e8e3d3,#161a13);--panel:light-dark(#f6f2e6,#20261b);--ink:light-dark(#1d2118,#ece7d6);--mute:light-dark(#5d6152,#a7ab97);--olive:#2f3a26;--hz:#f2c230;--bad:#c8372d;--ok:#4f7d3a;--line:light-dark(#cbc4ae,#38402f)}
+:root{color-scheme:light dark;--bg:light-dark(#e8e3d3,#161a13);--panel:light-dark(#f6f2e6,#20261b);--ink:light-dark(#1d2118,#ece7d6);--mute:light-dark(#5d6152,#a7ab97);--olive:#2f3a26;--hz:#f2c230;--bad:#c8372d;--ok:#4f7d3a;--badtext:light-dark(#a8261d,#ff8a7e);--chg:light-dark(#8a5a00,#f2c230);--line:light-dark(#cbc4ae,#38402f)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
@@ -61,7 +61,9 @@ main{max-width:1100px;margin:auto;padding:20px 16px 60px}
 .row small{display:block;font-weight:400;color:var(--mute);font-size:13px}
 input[type=range]{width:100%;accent-color:var(--hz);height:44px}
 input[type=number]{width:100%;height:44px;padding:0 10px;border:2px solid var(--line);border-radius:4px;background:var(--bg);color:var(--ink);font-size:17px;font-weight:700}
-.chg input[type=number]{border-color:var(--hz)}
+.chg input[type=number]{border-color:var(--chg);border-width:3px}
+.chgtag{display:none;font-size:13px;font-weight:700;color:var(--chg)}
+.chg .chgtag{display:inline}
 @media(max-width:600px){.row{grid-template-columns:minmax(0,1fr) 110px}.row input[type=range]{grid-column:1/-1;order:3}}
 .tog{display:flex;flex-wrap:wrap;gap:10px}
 .tog label{display:flex;gap:10px;align-items:center;min-height:44px;padding:0 14px;border:2px solid var(--line);border-radius:4px;font-weight:600;cursor:pointer}
@@ -73,9 +75,9 @@ input[type=number]{width:100%;height:44px;padding:0 10px;border:2px solid var(--
 .ev button{flex:1;min-height:44px;padding:0 6px;font-size:15px;border:2px solid var(--line);background:transparent;color:var(--ink);font-weight:700}
 .ev button+button{border-left:0}
 .ev button.on.s{background:var(--ok);border-color:var(--ok);color:#fff}
-.ev button.on.f{background:var(--bad);border-color:var(--bad);color:#fff}
+.ev button.on.f{background:var(--bad) repeating-linear-gradient(135deg,transparent 0 7px,rgba(0,0,0,.22) 7px 12px);border-color:var(--bad);color:#fff}
 .verdict{margin:14px 0 0;font-weight:700}
-.verdict.bad{color:var(--bad)}
+.verdict.bad{color:var(--badtext)}
 .bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
 .bar select,.bar input#slot{height:48px;padding:0 10px;border:2px solid var(--line);border-radius:4px;background:var(--bg);color:var(--ink)}
 #slot{width:96px;font-size:17px}
@@ -263,7 +265,7 @@ const L = {
     bools: { bFlashLight: 'Linterna (Chicago, desde el día 1)', bHasPremiumPistol: 'Pistola premium (se obtiene tras el final bueno)', bGlowStick: 'Barra UV (Miami, día 11)', bMadeWithMods: 'Marcada como hecha con mods' },
     company: { 'Company.Main.Chicago': 'Campaña de Chicago', 'Company.Main.Miami': 'Miami (DLC)' },
     save: 'Partida', file: 'archivo', close: 'Quitar esta partida', dayOf: (a, b) => `día ${a} de ${b}`,
-    res: 'Recursos y progreso', evacs: 'Evacuaciones', day: 'Día', ok: 'Éxito', fail: 'Fallida',
+    res: 'Recursos y progreso', evacs: 'Evacuaciones', day: 'Día', ok: '✓ Éxito', fail: '✗ Fallida', changed: 'cambiado',
     verdBad: (n) => `${n} fallidas: con 3 o más el final debería ser el malo (SNAFU).`,
     verdOk: (n) => `${n} fallidas: con menos de 3 el final malo no está asegurado.`,
     items: 'Objetos', adv: 'Valores avanzados', modsH: 'Mods registrados en la partida (solo lectura)', modsNone: 'Ninguno: el juego no registró mods en esta partida.', modsNote: 'Solo aparecen los mods que el juego registra con su propio sistema. Los que se inyectan por fuera, como trainers o mods de UE4SS, no suelen dejar rastro aquí.', modVer: 'versión', modSrc: 'origen',
@@ -293,7 +295,7 @@ const L = {
     bools: { bFlashLight: 'Flashlight (Chicago, from day 1)', bHasPremiumPistol: 'Premium pistol (unlocked after the good ending)', bGlowStick: 'UV stick (Miami, day 11)', bMadeWithMods: 'Flagged as made with mods' },
     company: { 'Company.Main.Chicago': 'Chicago campaign', 'Company.Main.Miami': 'Miami (DLC)' },
     save: 'Save', file: 'file', close: 'Remove this save', dayOf: (a, b) => `day ${a} of ${b}`,
-    res: 'Resources and progress', evacs: 'Evacuations', day: 'Day', ok: 'Success', fail: 'Failed',
+    res: 'Resources and progress', evacs: 'Evacuations', day: 'Day', ok: '✓ Success', fail: '✗ Failed', changed: 'changed',
     verdBad: (n) => `${n} failed: with 3 or more the ending should be the bad one (SNAFU).`,
     verdOk: (n) => `${n} failed: with fewer than 3 the bad ending is not guaranteed.`,
     items: 'Items', adv: 'Advanced values', modsH: 'Mods recorded in the save (read only)', modsNone: 'None: the game recorded no mods in this save.', modsNote: 'Only mods the game registers through its own system show up here. Mods injected from outside, such as trainers or UE4SS mods, usually leave no trace.', modVer: 'version', modSrc: 'source',
@@ -386,7 +388,7 @@ function range(k) {
 function row(k) {
   const r = range(k), m = MAIN[k], t = m ? T.main[k] : (T.names[k] || k);
   const d = m && m.hint ? `<small>${esc(T.dayHint)}</small>` : (m ? '' : `<small>${esc(k)}</small>`);
-  return `<div class="row" data-k="${esc(k)}"><label for="n_${esc(k)}">${esc(t)}${d}</label>
+  return `<div class="row" data-k="${esc(k)}"><label for="n_${esc(k)}">${esc(t)} <span class="chgtag">● ${esc(T.changed)}</span>${d}</label>
   <input type="range" id="r_${esc(k)}" min="${r.min}" max="${r.max}" step="${r.step}" value="${cur.ints[k]}" aria-label="${esc(t)}">
   <input type="number" id="n_${esc(k)}" min="${r.min}" step="1" value="${cur.ints[k]}"></div>`;
 }
@@ -429,7 +431,7 @@ function paint() {
   if (cur.evac) {
     document.querySelectorAll('.ev button').forEach((b) => b.classList.toggle('on', cur.evac[b.dataset.i].status === b.dataset.s));
     const n = cur.evac.filter((e) => e.status === 'Failed').length, v = $('verd');
-    v.textContent = n >= 3 ? T.verdBad(n) : T.verdOk(n);
+    v.textContent = n >= 3 ? '⚠ ' + T.verdBad(n) : T.verdOk(n);
     v.className = 'verdict' + (n >= 3 ? ' bad' : '');
   }
 }
