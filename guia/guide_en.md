@@ -152,21 +152,23 @@ In what we checked, each experiment's result depended on its **number**, not on 
 
 | Experiment | Result | Mutation |
 | --- | --- | --- |
-| 1 | **Ag+** | Green Giant |
+| 1 | **Ag+** | Green Gigant |
 | 2 | upgrade | |
 | 3 | **Kr** | Red Pygmy |
 | 4 | **Fi+** | Blisters of Pus |
 | 5 | upgrade | |
-| 6 | **Pt** | Yellow Pygmy |
+| 6 | **Pt** | Yellow Pygyme |
 | 7 | upgrade | |
 | 8 | upgrade | |
-| 9 | **Hg** | Violet Giant |
+| 9 | **Hg** | Violet Gigant |
 | 10 | upgrade | |
 | 11 | **Au** | Big Head |
 | 12 | upgrade | |
 | 13 | **Br** | Red Giant |
 | 14 | upgrade | |
 | 15 | upgrade | |
+
+Green Gigant, Violet Gigant and Yellow Pygyme are spelled as the game shows them. The other mutation names are our own descriptions: we did not catch them written on screen.
 
 **How we verified it:**
 
@@ -182,9 +184,9 @@ In what we checked, each experiment's result depended on its **number**, not on 
 - **Day 4:** Schultz's wanted notebook appears. Every survivor matching a photo goes to the Research Ward.
 - **Day 8:** Schultz gets new equipment and two more workbenches open. Carry the flasks carefully: they can break.
 - The grid is 3 drugs (pills, powder, mushrooms) by 5 workbenches (hammer, heat, shaker, blender, bowl). Each cell can be used once.
-- A new mutation gives a mutagen; a repeated one gives an upgrade. On upgrades, the mutation shown can be any of the ones you already got. Collect the crate for each upgrade.
+- A new mutation gives a mutagen; a repeated one gives an upgrade. On upgrades, the mutation shown can be any of the ones you already got. After each experiment, the game asks you to pick which mutation the subject showed, then shows **Formula studied successfully** with the **induced mutation** and the **upgrade acquired**. If it is an upgrade, open the crate to get it and see what it does.
 
-**Upgrades we saw:** bigger scanner, wider taser green zone, +1 quarantine slot (3 to 4), pistol, longer-lasting UV stick, X-ray, and the dog barking at contraband.
+**The 8 upgrades** (from the day 15 save's record): two for the scanner (one makes it bigger and another adds a flashlight), wider taser green zone, +1 quarantine slot (3 to 4), pistol, longer-lasting UV stick, X-ray that works better and identifies afflictions more reliably, and the dog barking at contraband.
 
 **The only thing that matters:** do not let any wanted survivor go. Each one is an experiment, and you need to reach number 13 before day 15.
 

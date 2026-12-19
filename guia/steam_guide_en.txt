@@ -196,7 +196,7 @@ The schedule comes from the campaign config stored in the save file. It was iden
 Parasite source: [url=https://quarantinezoneguide.com/quarantine-zone/miami-zero/parasite-worms-vs-infected-crawlers/]quarantinezoneguide.com[/url].
 
 ======================================================================
-SECCIÓN / SECTION 7  (3352 / 8000)
+SECCIÓN / SECTION 7  (3906 / 8000)
 TITLE: Research Ward: the 15-experiment sequence
 ----------------------------------------------------------------------
 >>> PASTE IMAGE HERE: matriz_completa.png <<<
@@ -207,15 +207,15 @@ In what we checked, each experiment's result depended on its [b]number[/b], not 
 
 [table]
 [tr][th]Experiment[/th][th]Result[/th][th]Mutation[/th][/tr]
-[tr][td]1[/td][td][b]Ag+[/b][/td][td]Green Giant[/td][/tr]
+[tr][td]1[/td][td][b]Ag+[/b][/td][td]Green Gigant[/td][/tr]
 [tr][td]2[/td][td]upgrade[/td][td][/td][/tr]
 [tr][td]3[/td][td][b]Kr[/b][/td][td]Red Pygmy[/td][/tr]
 [tr][td]4[/td][td][b]Fi+[/b][/td][td]Blisters of Pus[/td][/tr]
 [tr][td]5[/td][td]upgrade[/td][td][/td][/tr]
-[tr][td]6[/td][td][b]Pt[/b][/td][td]Yellow Pygmy[/td][/tr]
+[tr][td]6[/td][td][b]Pt[/b][/td][td]Yellow Pygyme[/td][/tr]
 [tr][td]7[/td][td]upgrade[/td][td][/td][/tr]
 [tr][td]8[/td][td]upgrade[/td][td][/td][/tr]
-[tr][td]9[/td][td][b]Hg[/b][/td][td]Violet Giant[/td][/tr]
+[tr][td]9[/td][td][b]Hg[/b][/td][td]Violet Gigant[/td][/tr]
 [tr][td]10[/td][td]upgrade[/td][td][/td][/tr]
 [tr][td]11[/td][td][b]Au[/b][/td][td]Big Head[/td][/tr]
 [tr][td]12[/td][td]upgrade[/td][td][/td][/tr]
@@ -223,6 +223,8 @@ In what we checked, each experiment's result depended on its [b]number[/b], not 
 [tr][td]14[/td][td]upgrade[/td][td][/td][/tr]
 [tr][td]15[/td][td]upgrade[/td][td][/td][/tr]
 [/table]
+
+Green Gigant, Violet Gigant and Yellow Pygyme are spelled as the game shows them. The other mutation names are our own descriptions: we did not catch them written on screen.
 
 [b]How we verified it:[/b]
 
@@ -241,10 +243,10 @@ In what we checked, each experiment's result depended on its [b]number[/b], not 
 [*][b]Day 4:[/b] Schultz's wanted notebook appears. Every survivor matching a photo goes to the Research Ward.
 [*][b]Day 8:[/b] Schultz gets new equipment and two more workbenches open. Carry the flasks carefully: they can break.
 [*]The grid is 3 drugs (pills, powder, mushrooms) by 5 workbenches (hammer, heat, shaker, blender, bowl). Each cell can be used once.
-[*]A new mutation gives a mutagen; a repeated one gives an upgrade. On upgrades, the mutation shown can be any of the ones you already got. Collect the crate for each upgrade.
+[*]A new mutation gives a mutagen; a repeated one gives an upgrade. On upgrades, the mutation shown can be any of the ones you already got. After each experiment, the game asks you to pick which mutation the subject showed, then shows [b]Formula studied successfully[/b] with the [b]induced mutation[/b] and the [b]upgrade acquired[/b]. If it is an upgrade, open the crate to get it and see what it does.
 [/list]
 
-[b]Upgrades we saw:[/b] bigger scanner, wider taser green zone, +1 quarantine slot (3 to 4), pistol, longer-lasting UV stick, X-ray, and the dog barking at contraband.
+[b]The 8 upgrades[/b] (from the day 15 save's record): two for the scanner (one makes it bigger and another adds a flashlight), wider taser green zone, +1 quarantine slot (3 to 4), pistol, longer-lasting UV stick, X-ray that works better and identifies afflictions more reliably, and the dog barking at contraband.
 
 [b]The only thing that matters:[/b] do not let any wanted survivor go. Each one is an experiment, and you need to reach number 13 before day 15.
 

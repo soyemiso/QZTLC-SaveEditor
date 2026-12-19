@@ -156,21 +156,23 @@ En lo que revisamos, el resultado de cada experimento dependió de su **número*
 
 | Experimento | Resultado (mutágeno o mejora) | Mutación |
 | --- | --- | --- |
-| 1 | **Ag+** | Gigante verde |
+| 1 | **Ag+** | Green Gigant (gigante verde) |
 | 2 | mejora | |
 | 3 | **Kr** | Pigmeo rojo |
-| 4 | **Fi+** | Ampollas de pus |
+| 4 | **Fi+** | Ampollas con pus |
 | 5 | mejora | |
-| 6 | **Pt** | Pigmeo amarillo |
+| 6 | **Pt** | Yellow Pygyme (pigmeo amarillo) |
 | 7 | mejora | |
 | 8 | mejora | |
-| 9 | **Hg** | Gigante violeta |
+| 9 | **Hg** | Violet Gigant (gigante violeta) |
 | 10 | mejora | |
 | 11 | **Au** | Cabeza grande |
 | 12 | mejora | |
 | 13 | **Br** | Gigante rojo |
 | 14 | mejora | |
 | 15 | mejora | |
+
+En la columna Mutación van los nombres tal como salen en el juego en español, que deja varios sin traducir y con su ortografía (Green Gigant, Yellow Pygyme). Pigmeo rojo, cabeza grande y gigante rojo son descripciones nuestras: no alcanzamos a verlos escritos en pantalla.
 
 **Cómo lo comprobamos:**
 
@@ -186,9 +188,9 @@ En lo que revisamos, el resultado de cada experimento dependió de su **número*
 - **Día 4:** aparece la libreta de buscados de Schultz. Cada persona de la lista que coincida con una foto va al centro de investigación.
 - **Día 8:** Schultz recibe equipo nuevo y se abren dos mesas más. Ten cuidado al cargar los matraces: se pueden romper.
 - La matriz es de 3 drogas (pastillas, polvo, hongos) por 5 mesas (martillo, calor, agitador, licuadora, tazón). Cada casilla se usa una sola vez.
-- Una mutación nueva da un mutágeno; una repetida da una mejora. En las mejoras, la mutación que aparece puede ser cualquiera de las que ya obtuviste. Recoge la caja de cada mejora.
+- Una mutación nueva da un mutágeno; una repetida da una mejora. En las mejoras, la mutación que aparece puede ser cualquiera de las que ya obtuviste. Al terminar cada experimento, el juego te pide elegir qué mutación mostró el sujeto y luego muestra **Fórmula estudiada con éxito**, con la **mutación inducida** y la **mejora adquirida**. Si es mejora, abre la caja para obtenerla y saber qué hace.
 
-**Mejoras que vimos:** escáner más grande, zona verde del táser más amplia, +1 lugar en cuarentena (de 3 a 4), pistola, barra UV que dura más, rayos X y el perro que ladra ante el contrabando.
+**Las 8 mejoras** (según el registro del guardado del día 15): dos del escáner (una lo hace más grande y otra le agrega una linterna), zona verde del táser más amplia, +1 lugar en cuarentena (de 3 a 4), pistola, barra UV que dura más, rayos X que funcionan mejor e identifican mejor las aflicciones, y el perro que ladra ante el contrabando.
 
 **Lo único que importa:** no dejes pasar a ningún buscado. Cada uno es un experimento, y necesitas llegar al número 13 antes del día 15.
 

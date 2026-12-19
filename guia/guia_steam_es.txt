@@ -200,7 +200,7 @@ Los nombres son los de la pestaña [b]Síntomas[/b] de la tableta en español, q
 Fuente de los parásitos: [url=https://quarantinezoneguide.com/quarantine-zone/miami-zero/parasite-worms-vs-infected-crawlers/]quarantinezoneguide.com[/url].
 
 ======================================================================
-SECCIÓN / SECTION 7  (3547 / 8000)
+SECCIÓN / SECTION 7  (4245 / 8000)
 TITLE: Centro de investigación: la secuencia de 15 experimentos
 ----------------------------------------------------------------------
 >>> PEGA AQUÍ LA IMAGEN: matriz_completa.png <<<
@@ -211,15 +211,15 @@ En lo que revisamos, el resultado de cada experimento dependió de su [b]número
 
 [table]
 [tr][th]Experimento[/th][th]Resultado (mutágeno o mejora)[/th][th]Mutación[/th][/tr]
-[tr][td]1[/td][td][b]Ag+[/b][/td][td]Gigante verde[/td][/tr]
+[tr][td]1[/td][td][b]Ag+[/b][/td][td]Green Gigant (gigante verde)[/td][/tr]
 [tr][td]2[/td][td]mejora[/td][td][/td][/tr]
 [tr][td]3[/td][td][b]Kr[/b][/td][td]Pigmeo rojo[/td][/tr]
-[tr][td]4[/td][td][b]Fi+[/b][/td][td]Ampollas de pus[/td][/tr]
+[tr][td]4[/td][td][b]Fi+[/b][/td][td]Ampollas con pus[/td][/tr]
 [tr][td]5[/td][td]mejora[/td][td][/td][/tr]
-[tr][td]6[/td][td][b]Pt[/b][/td][td]Pigmeo amarillo[/td][/tr]
+[tr][td]6[/td][td][b]Pt[/b][/td][td]Yellow Pygyme (pigmeo amarillo)[/td][/tr]
 [tr][td]7[/td][td]mejora[/td][td][/td][/tr]
 [tr][td]8[/td][td]mejora[/td][td][/td][/tr]
-[tr][td]9[/td][td][b]Hg[/b][/td][td]Gigante violeta[/td][/tr]
+[tr][td]9[/td][td][b]Hg[/b][/td][td]Violet Gigant (gigante violeta)[/td][/tr]
 [tr][td]10[/td][td]mejora[/td][td][/td][/tr]
 [tr][td]11[/td][td][b]Au[/b][/td][td]Cabeza grande[/td][/tr]
 [tr][td]12[/td][td]mejora[/td][td][/td][/tr]
@@ -227,6 +227,8 @@ En lo que revisamos, el resultado de cada experimento dependió de su [b]número
 [tr][td]14[/td][td]mejora[/td][td][/td][/tr]
 [tr][td]15[/td][td]mejora[/td][td][/td][/tr]
 [/table]
+
+En la columna Mutación van los nombres tal como salen en el juego en español, que deja varios sin traducir y con su ortografía (Green Gigant, Yellow Pygyme). Pigmeo rojo, cabeza grande y gigante rojo son descripciones nuestras: no alcanzamos a verlos escritos en pantalla.
 
 [b]Cómo lo comprobamos:[/b]
 
@@ -245,10 +247,10 @@ En lo que revisamos, el resultado de cada experimento dependió de su [b]número
 [*][b]Día 4:[/b] aparece la libreta de buscados de Schultz. Cada persona de la lista que coincida con una foto va al centro de investigación.
 [*][b]Día 8:[/b] Schultz recibe equipo nuevo y se abren dos mesas más. Ten cuidado al cargar los matraces: se pueden romper.
 [*]La matriz es de 3 drogas (pastillas, polvo, hongos) por 5 mesas (martillo, calor, agitador, licuadora, tazón). Cada casilla se usa una sola vez.
-[*]Una mutación nueva da un mutágeno; una repetida da una mejora. En las mejoras, la mutación que aparece puede ser cualquiera de las que ya obtuviste. Recoge la caja de cada mejora.
+[*]Una mutación nueva da un mutágeno; una repetida da una mejora. En las mejoras, la mutación que aparece puede ser cualquiera de las que ya obtuviste. Al terminar cada experimento, el juego te pide elegir qué mutación mostró el sujeto y luego muestra [b]Fórmula estudiada con éxito[/b], con la [b]mutación inducida[/b] y la [b]mejora adquirida[/b]. Si es mejora, abre la caja para obtenerla y saber qué hace.
 [/list]
 
-[b]Mejoras que vimos:[/b] escáner más grande, zona verde del táser más amplia, +1 lugar en cuarentena (de 3 a 4), pistola, barra UV que dura más, rayos X y el perro que ladra ante el contrabando.
+[b]Las 8 mejoras[/b] (según el registro del guardado del día 15): dos del escáner (una lo hace más grande y otra le agrega una linterna), zona verde del táser más amplia, +1 lugar en cuarentena (de 3 a 4), pistola, barra UV que dura más, rayos X que funcionan mejor e identifican mejor las aflicciones, y el perro que ladra ante el contrabando.
 
 [b]Lo único que importa:[/b] no dejes pasar a ningún buscado. Cada uno es un experimento, y necesitas llegar al número 13 antes del día 15.
 
