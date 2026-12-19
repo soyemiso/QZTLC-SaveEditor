@@ -192,6 +192,8 @@ En la columna Mutación van los nombres tal como salen en el juego en español, 
 
 **Las 8 mejoras** (según el registro del guardado del día 15): dos del escáner (una lo hace más grande y otra le agrega una linterna), zona verde del táser más amplia, +1 lugar en cuarentena (de 3 a 4), pistola, barra UV que dura más, rayos X que funcionan mejor e identifican mejor las aflicciones, y el perro que ladra ante el contrabando.
 
+En la imagen de la matriz se ven las 8 con su ícono: escáner con flecha (más grande), escáner con haces de luz (linterna), UV con reloj (dura más), placa de rayos X, batería roja y verde (táser), pistola, perro con contrabando y 3+1 (cuarentena).
+
 **Lo único que importa:** no dejes pasar a ningún buscado. Cada uno es un experimento, y necesitas llegar al número 13 antes del día 15.
 
 ## El yate: 11 compartimentos antes del día 15

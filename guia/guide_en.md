@@ -188,6 +188,8 @@ Green Gigant, Violet Gigant and Yellow Pygyme are spelled as the game shows them
 
 **The 8 upgrades** (from the day 15 save's record): two for the scanner (one makes it bigger and another adds a flashlight), wider taser green zone, +1 quarantine slot (3 to 4), pistol, longer-lasting UV stick, X-ray that works better and identifies afflictions more reliably, and the dog barking at contraband.
 
+The matrix image shows all 8 with their icons: scanner with an arrow (bigger), scanner with light beams (flashlight), UV with a clock (lasts longer), X-ray film, red and green battery (taser), pistol, dog with contraband, and 3+1 (quarantine).
+
 **The only thing that matters:** do not let any wanted survivor go. Each one is an experiment, and you need to reach number 13 before day 15.
 
 ## The yacht: 11 rooms before day 15

@@ -200,7 +200,7 @@ Los nombres son los de la pestaña [b]Síntomas[/b] de la tableta en español, q
 Fuente de los parásitos: [url=https://quarantinezoneguide.com/quarantine-zone/miami-zero/parasite-worms-vs-infected-crawlers/]quarantinezoneguide.com[/url].
 
 ======================================================================
-SECCIÓN / SECTION 7  (4244 / 8000)
+SECCIÓN / SECTION 7  (4492 / 8000)
 TITLE: Centro de investigación: la secuencia de 15 experimentos
 ----------------------------------------------------------------------
 >>> PEGA AQUÍ LA IMAGEN: matriz_completa.png <<<
@@ -251,6 +251,8 @@ En la columna Mutación van los nombres tal como salen en el juego en español, 
 [/list]
 
 [b]Las 8 mejoras[/b] (según el registro del guardado del día 15): dos del escáner (una lo hace más grande y otra le agrega una linterna), zona verde del táser más amplia, +1 lugar en cuarentena (de 3 a 4), pistola, barra UV que dura más, rayos X que funcionan mejor e identifican mejor las aflicciones, y el perro que ladra ante el contrabando.
+
+En la imagen de la matriz se ven las 8 con su ícono: escáner con flecha (más grande), escáner con haces de luz (linterna), UV con reloj (dura más), placa de rayos X, batería roja y verde (táser), pistola, perro con contrabando y 3+1 (cuarentena).
 
 [b]Lo único que importa:[/b] no dejes pasar a ningún buscado. Cada uno es un experimento, y necesitas llegar al número 13 antes del día 15.
 
