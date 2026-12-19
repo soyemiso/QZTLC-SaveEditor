@@ -153,22 +153,24 @@ In what we checked, each experiment's result depended on its **number**, not on 
 | Experiment | Result | Mutation |
 | --- | --- | --- |
 | 1 | **Ag+** | Green Gigant |
-| 2 | upgrade | |
+| 2 | upgrade: bigger scanner | |
 | 3 | **Kr** | Red Pygmy |
 | 4 | **Fi+** | Blisters of Pus |
-| 5 | upgrade | |
+| 5 | upgrade: +1 quarantine slot (3+1) | |
 | 6 | **Pt** | Yellow Pygyme |
-| 7 | upgrade | |
-| 8 | upgrade | |
+| 7 | upgrade: wider taser green zone | |
+| 8 | upgrade: pistol | |
 | 9 | **Hg** | Violet Gigant |
-| 10 | upgrade | |
+| 10 | upgrade: better X-ray | |
 | 11 | **Au** | Big Head |
-| 12 | upgrade | |
+| 12 | upgrade: longer-lasting UV stick | |
 | 13 | **Br** | Red Giant |
-| 14 | upgrade | |
-| 15 | upgrade | |
+| 14 | upgrade: dog barks at contraband | |
+| 15 | upgrade: scanner flashlight | |
 
 Green Gigant, Violet Gigant and Yellow Pygyme are spelled as the game shows them. The other mutation names are our own descriptions: we did not catch them written on screen.
+
+Which upgrade came at each experiment is from the author's run (the save and the matrix agree). We do not know if that order is fixed or depends on the cell, so it may differ in your run.
 
 **How we verified it:**
 

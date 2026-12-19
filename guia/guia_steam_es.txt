@@ -200,7 +200,7 @@ Los nombres son los de la pestaña [b]Síntomas[/b] de la tableta en español, q
 Fuente de los parásitos: [url=https://quarantinezoneguide.com/quarantine-zone/miami-zero/parasite-worms-vs-infected-crawlers/]quarantinezoneguide.com[/url].
 
 ======================================================================
-SECCIÓN / SECTION 7  (4492 / 8000)
+SECCIÓN / SECTION 7  (4886 / 8000)
 TITLE: Centro de investigación: la secuencia de 15 experimentos
 ----------------------------------------------------------------------
 >>> PEGA AQUÍ LA IMAGEN: matriz_completa.png <<<
@@ -212,23 +212,25 @@ En lo que revisamos, el resultado de cada experimento dependió de su [b]número
 [table]
 [tr][th]Experimento[/th][th]Resultado (mutágeno o mejora)[/th][th]Mutación[/th][/tr]
 [tr][td]1[/td][td][b]Ag+[/b][/td][td]Green Gigant (gigante verde)[/td][/tr]
-[tr][td]2[/td][td]mejora[/td][td][/td][/tr]
+[tr][td]2[/td][td]mejora: escáner más grande[/td][td][/td][/tr]
 [tr][td]3[/td][td][b]Kr[/b][/td][td]Pigmeo rojo[/td][/tr]
 [tr][td]4[/td][td][b]Fi+[/b][/td][td]Ampollas con pus[/td][/tr]
-[tr][td]5[/td][td]mejora[/td][td][/td][/tr]
+[tr][td]5[/td][td]mejora: +1 lugar en cuarentena (3+1)[/td][td][/td][/tr]
 [tr][td]6[/td][td][b]Pt[/b][/td][td]Yellow Pygyme (pigmeo amarillo)[/td][/tr]
-[tr][td]7[/td][td]mejora[/td][td][/td][/tr]
-[tr][td]8[/td][td]mejora[/td][td][/td][/tr]
+[tr][td]7[/td][td]mejora: zona verde del táser más amplia[/td][td][/td][/tr]
+[tr][td]8[/td][td]mejora: pistola[/td][td][/td][/tr]
 [tr][td]9[/td][td][b]Hg[/b][/td][td]Violet Gigant (gigante violeta)[/td][/tr]
-[tr][td]10[/td][td]mejora[/td][td][/td][/tr]
+[tr][td]10[/td][td]mejora: rayos X mejorados[/td][td][/td][/tr]
 [tr][td]11[/td][td][b]Au[/b][/td][td]Cabeza grande[/td][/tr]
-[tr][td]12[/td][td]mejora[/td][td][/td][/tr]
+[tr][td]12[/td][td]mejora: barra UV que dura más[/td][td][/td][/tr]
 [tr][td]13[/td][td][b]Br[/b][/td][td]Gigante rojo[/td][/tr]
-[tr][td]14[/td][td]mejora[/td][td][/td][/tr]
-[tr][td]15[/td][td]mejora[/td][td][/td][/tr]
+[tr][td]14[/td][td]mejora: perro que ladra ante el contrabando[/td][td][/td][/tr]
+[tr][td]15[/td][td]mejora: linterna del escáner[/td][td][/td][/tr]
 [/table]
 
 En la columna Mutación van los nombres tal como salen en el juego en español, que deja varios sin traducir y con su ortografía (Green Gigant, Yellow Pygyme). Pigmeo rojo, cabeza grande y gigante rojo son descripciones nuestras: no alcanzamos a verlos escritos en pantalla.
+
+Qué mejora tocó en cada experimento sale de la partida del autor (el guardado y la matriz coinciden). No sabemos si ese orden es fijo o si depende de la casilla, así que en tu partida podría cambiar.
 
 [b]Cómo lo comprobamos:[/b]
 

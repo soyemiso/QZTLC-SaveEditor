@@ -157,22 +157,24 @@ En lo que revisamos, el resultado de cada experimento dependió de su **número*
 | Experimento | Resultado (mutágeno o mejora) | Mutación |
 | --- | --- | --- |
 | 1 | **Ag+** | Green Gigant (gigante verde) |
-| 2 | mejora | |
+| 2 | mejora: escáner más grande | |
 | 3 | **Kr** | Pigmeo rojo |
 | 4 | **Fi+** | Ampollas con pus |
-| 5 | mejora | |
+| 5 | mejora: +1 lugar en cuarentena (3+1) | |
 | 6 | **Pt** | Yellow Pygyme (pigmeo amarillo) |
-| 7 | mejora | |
-| 8 | mejora | |
+| 7 | mejora: zona verde del táser más amplia | |
+| 8 | mejora: pistola | |
 | 9 | **Hg** | Violet Gigant (gigante violeta) |
-| 10 | mejora | |
+| 10 | mejora: rayos X mejorados | |
 | 11 | **Au** | Cabeza grande |
-| 12 | mejora | |
+| 12 | mejora: barra UV que dura más | |
 | 13 | **Br** | Gigante rojo |
-| 14 | mejora | |
-| 15 | mejora | |
+| 14 | mejora: perro que ladra ante el contrabando | |
+| 15 | mejora: linterna del escáner | |
 
 En la columna Mutación van los nombres tal como salen en el juego en español, que deja varios sin traducir y con su ortografía (Green Gigant, Yellow Pygyme). Pigmeo rojo, cabeza grande y gigante rojo son descripciones nuestras: no alcanzamos a verlos escritos en pantalla.
+
+Qué mejora tocó en cada experimento sale de la partida del autor (el guardado y la matriz coinciden). No sabemos si ese orden es fijo o si depende de la casilla, así que en tu partida podría cambiar.
 
 **Cómo lo comprobamos:**
 

@@ -196,7 +196,7 @@ The schedule comes from the campaign config stored in the save file. It was iden
 Parasite source: [url=https://quarantinezoneguide.com/quarantine-zone/miami-zero/parasite-worms-vs-infected-crawlers/]quarantinezoneguide.com[/url].
 
 ======================================================================
-SECCIÓN / SECTION 7  (4151 / 8000)
+SECCIÓN / SECTION 7  (4498 / 8000)
 TITLE: Research Ward: the 15-experiment sequence
 ----------------------------------------------------------------------
 >>> PASTE IMAGE HERE: matriz_completa.png <<<
@@ -208,23 +208,25 @@ In what we checked, each experiment's result depended on its [b]number[/b], not 
 [table]
 [tr][th]Experiment[/th][th]Result[/th][th]Mutation[/th][/tr]
 [tr][td]1[/td][td][b]Ag+[/b][/td][td]Green Gigant[/td][/tr]
-[tr][td]2[/td][td]upgrade[/td][td][/td][/tr]
+[tr][td]2[/td][td]upgrade: bigger scanner[/td][td][/td][/tr]
 [tr][td]3[/td][td][b]Kr[/b][/td][td]Red Pygmy[/td][/tr]
 [tr][td]4[/td][td][b]Fi+[/b][/td][td]Blisters of Pus[/td][/tr]
-[tr][td]5[/td][td]upgrade[/td][td][/td][/tr]
+[tr][td]5[/td][td]upgrade: +1 quarantine slot (3+1)[/td][td][/td][/tr]
 [tr][td]6[/td][td][b]Pt[/b][/td][td]Yellow Pygyme[/td][/tr]
-[tr][td]7[/td][td]upgrade[/td][td][/td][/tr]
-[tr][td]8[/td][td]upgrade[/td][td][/td][/tr]
+[tr][td]7[/td][td]upgrade: wider taser green zone[/td][td][/td][/tr]
+[tr][td]8[/td][td]upgrade: pistol[/td][td][/td][/tr]
 [tr][td]9[/td][td][b]Hg[/b][/td][td]Violet Gigant[/td][/tr]
-[tr][td]10[/td][td]upgrade[/td][td][/td][/tr]
+[tr][td]10[/td][td]upgrade: better X-ray[/td][td][/td][/tr]
 [tr][td]11[/td][td][b]Au[/b][/td][td]Big Head[/td][/tr]
-[tr][td]12[/td][td]upgrade[/td][td][/td][/tr]
+[tr][td]12[/td][td]upgrade: longer-lasting UV stick[/td][td][/td][/tr]
 [tr][td]13[/td][td][b]Br[/b][/td][td]Red Giant[/td][/tr]
-[tr][td]14[/td][td]upgrade[/td][td][/td][/tr]
-[tr][td]15[/td][td]upgrade[/td][td][/td][/tr]
+[tr][td]14[/td][td]upgrade: dog barks at contraband[/td][td][/td][/tr]
+[tr][td]15[/td][td]upgrade: scanner flashlight[/td][td][/td][/tr]
 [/table]
 
 Green Gigant, Violet Gigant and Yellow Pygyme are spelled as the game shows them. The other mutation names are our own descriptions: we did not catch them written on screen.
+
+Which upgrade came at each experiment is from the author's run (the save and the matrix agree). We do not know if that order is fixed or depends on the cell, so it may differ in your run.
 
 [b]How we verified it:[/b]
 
