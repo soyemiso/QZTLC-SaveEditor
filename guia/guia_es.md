@@ -7,13 +7,13 @@ El juego tiene 40 logros: 25 de la campaña de Chicago y 15 del Miami DLC (Miami
 **Hallazgos clave**
 
 - **Escándalo, es un escándalo** (final malo de Chicago) se puede sacar editando un guardado: 3 evacuaciones como fallidas y la partida en el día 27.
-- **Investigación de Miami:** en las partidas que revisamos, la secuencia de mutágenos y mejoras dependió del número de experimento y no de la casilla.
+- **Investigación de Miami:** en las partidas que revisamos, la secuencia de mutágenos dependió del número de experimento y no de la casilla.
 - **Síntomas de Miami:** no se investigan en un laboratorio; el juego los abre en días fijos, junto con las herramientas.
 - **Yate:** solo suman los compartimentos sin terminar; un mecánico destapa el baño (misión Flush Hour).
 - **Finales:** un respaldo del día 14 con el puente incompleto da los dos finales de Miami con una sola campaña.
 - **Bug del día 15:** elimina a Torres antes de acercarte a Schultz.
 
-**Cómo se comprobó:** una campaña de Miami jugada al 100% (guardados de los días 5, 12, 13, 14 y 15) comparada con una partida completa descargada de gtrainers. Los guardados se leyeron con el editor `uesave`.
+**Cómo se comprobó:** una campaña de Miami jugada al 100% (guardados de los días 5, 12, 13, 14 y 15) comparada con una partida completa descargada de gtrainers. Los guardados se leyeron con el editor `uesave`, y los nombres en español de mutaciones, compartimentos y mejoras se tomaron de videos y capturas del juego.
 
 **Nombres:** los logros, síntomas, herramientas y lugares aparecen como los muestra el juego en español. Entre paréntesis va el nombre en inglés, por si juegas en ese idioma o buscas otras guías.
 
@@ -47,14 +47,12 @@ En resumen: con solo seguir la historia salen 7 logros (5 de Chicago y 2 de Miam
 | --- | --- | --- |
 | El olor de la victoria (The Smell of Victory) | Miami, cuando llegue el superviviente vestido de látex | No vuelve a aparecer en esa partida |
 | No hay segundas oportunidades (No Second Chances) | Miami, cerca del día 5, con los dos prisioneros únicos | Si dejas pasar o eliminas a uno de otra forma, se pierde |
-| Ciberpunk (Cyberpunk) | Miami, cuando llegue Raina Solano (día 14 en nuestra partida) | Hay que electrocutarla con el táser sobrecargado antes de mandarla a cualquier lado |
+| Ciberpunk (Cyberpunk) | Miami, cuando llegue Raina Solano (día 14 en nuestra partida) | Se pierde si la mandas a algún lado sin darle antes la descarga sobrecargada |
 | Pirómano (Firestarter) | Miami, durante la misión del Rey de las Ratas | Se hace solo en esa misión |
 | Conversaciones extrañas (Strange Conversations) | Miami, durante la misión del Rey de las Ratas | Hay que terminar toda la conversación en ese momento |
 | ¡Eureka! (EUREKA!) | Miami, antes de terminar el día 15 | Cada buscado que dejes pasar es un experimento menos; necesitas llegar al 13 |
 | Secretos a voces y ¿Ya está? | Miami, final del día 15 | Son excluyentes en una misma partida: usa un respaldo del día 14 |
 | Todo sigue igual de bien y Escándalo, es un escándalo | Chicago, final de la campaña | Son excluyentes en una misma partida: usa otra partida o el atajo con el editor |
-| Primera vez, ¿eh? y Primer turno | Día 1 de cada campaña | Salen solos al terminar el día 1 |
-| Fuera luces (Lights Out) | Chicago, cualquier día | Los 5 focos tienen que ser en el mismo día; si no, repítelo otro día |
 
 Ninguno de Chicago se pierde para siempre: si se te pasa uno, puedes repetirlo otro día o en otra partida. En Miami, respalda tu guardado al inicio de cada día hasta tener los cinco perdibles.
 
@@ -72,7 +70,7 @@ Solo tres logros dependen de cómo termina la campaña: Todo sigue igual de bien
 | 6 | Tú no viste nada (Finders Keepers) | Jugando normal | Confisca contrabando en una revisión de mochila |  |
 | 7 | Sé leer (I Can Read) | Jugando normal | Completa una tarea del tablón |  |
 | 8 | A toda ciencia (Yeah! Science! B…aby!) | Hay que buscarlo | Descubre un síntoma nuevo con el análisis de órganos del laboratorio | Necesitas a alguien con un síntoma desconocido |
-| 9 | Cazatalentos (Headhunter) | Hay que buscarlo | Elimina al objetivo de un contrato del tablón | Se pierde si eliminas a la persona equivocada |
+| 9 | Cazatalentos (Headhunter) | Hay que buscarlo | Elimina al objetivo de un contrato del tablón | Si eliminas a otra persona no cuenta; espera otro contrato |
 | 10 | A mimir (Ain't That a Kick?) | Hay que buscarlo | Noquea a alguien con el martillo médico |  |
 | 11 | ¡Seguridad ante todo! (Safety First) | Hay que buscarlo | Apunta una herramienta a un soldado o al personal |  |
 | 12 | Un día maravilloso (Perfect Day) | Hay que buscarlo | Clasifica bien a todos en un mismo día | Un error lo arruina ese día; los primeros días son más fáciles |
@@ -106,7 +104,7 @@ Es una misión opcional de Chicago: hay que encontrar 6 grafitis repartidos por 
 
 Si ya terminaste Chicago con el final bueno, puedes sacar Escándalo, es un escándalo editando una copia de tu guardado. Lo probamos y funcionó.
 
-1. Cierra el juego y respalda la carpeta `%LOCALAPPDATA%\QZSim\Saved\SaveGames\<tu ID de Steam>`. Ahí están `Save0`, `Save1` y `Save2` (sin extensión).
+1. Cierra el juego y respalda la carpeta `%LOCALAPPDATA%\QZSim\Saved\SaveGames\<tu ID de Steam>`. Ahí están `Save0`, `Save1`, `Save2`, etc. (sin extensión).
 2. Copia tu guardado de Chicago y ábrelo con un editor de guardados de Unreal Engine, como [uesave](https://github.com/trumank/uesave-rs) o UE Save Editor.
 3. En `EvacuationListResult` → `EvacuationsTargets`, cambia **tres** valores de `EQzEvacuationResultStatus::Success` a `EQzEvacuationResultStatus::Failed`.
 4. Si la partida ya pasó el final (día 28 o modo infinito), cambia también `CurrentDay` a **27**. Así el juego vuelve a evaluar el final al cargar.
@@ -138,7 +136,7 @@ El calendario sale de la configuración de campaña guardada en el archivo. Fue 
 | 11 | Barra UV (en pantalla: Luz ultravioleta) | 🟠 (E/C) Hematomas subcutáneos · 🟢 (E) Cicatriz quirúrgica · 🔴 (C) Mordedura oculta |
 | 12 | | 🔴 (C) Órganos putrefactos |
 
-🔴 (C) contagiado · 🟠 (E/C) enfermo o contagiado · 🟢 (E) enfermo, no contagiado. La letra entre paréntesis indica lo mismo que el color, para quien no distinga bien los colores. Del día 12 al 15 no se abre nada nuevo.
+🔴 (C) contagiado · 🟠 (E/C) enfermo o contagiado · 🟢 (E) enfermo, no contagiado. La letra entre paréntesis indica lo mismo que el color, para quien no distinga bien los colores. Del día 13 al 15 no se abre nada nuevo.
 
 Los nombres son los de la pestaña **Síntomas** de la tableta en español, que los agrupa en Otros, Aspecto, Electrochoque, Objetos, Martillo, Perro, Rayos X y UV.
 
@@ -160,17 +158,17 @@ En lo que revisamos, el resultado de cada experimento dependió de su **número*
 | 2 | mejora: escáner más grande | |
 | 3 | **Kr** | Pigmeo rojo |
 | 4 | **Fi+** | Ampollas con pus |
-| 5 | mejora: +1 lugar en cuarentena (3+1) | |
+| 5 | mejora: +1 lugar en cuarentena (de 3 a 4) | |
 | 6 | **Pt** | Yellow Pygyme (pigmeo amarillo) |
 | 7 | mejora: zona verde del táser más amplia | |
 | 8 | mejora: pistola | |
 | 9 | **Hg** | Violet Gigant (gigante violeta) |
-| 10 | mejora: rayos X mejorados | |
+| 10 | mejora: rayos X que funcionan mejor e identifican mejor las aflicciones | |
 | 11 | **Au** | Cabeza grande |
 | 12 | mejora: barra UV que dura más | |
 | 13 | **Br** | Gigante rojo |
 | 14 | mejora: perro que ladra ante el contrabando | |
-| 15 | mejora: linterna del escáner | |
+| 15 | mejora: el escáner lleva linterna | |
 
 En la columna Mutación van los nombres tal como salen en el juego en español, que deja varios sin traducir y con su ortografía (Green Gigant, Yellow Pygyme). Pigmeo rojo, cabeza grande y gigante rojo son descripciones nuestras: no alcanzamos a verlos escritos en pantalla.
 
@@ -192,9 +190,7 @@ Qué mejora tocó en cada experimento sale de la partida del autor (el guardado 
 - La matriz es de 3 drogas (pastillas, polvo, hongos) por 5 mesas (martillo, calor, agitador, licuadora, tazón). Cada casilla se usa una sola vez.
 - Una mutación nueva da un mutágeno; una repetida da una mejora. En las mejoras, la mutación que aparece puede ser cualquiera de las que ya obtuviste. Al terminar cada experimento, el juego te pide elegir qué mutación mostró el sujeto y luego muestra **Fórmula estudiada con éxito**, con la **mutación inducida** y la **mejora adquirida**. Si es mejora, abre la caja para obtenerla y saber qué hace.
 
-**Las 8 mejoras** (según el registro del guardado del día 15): dos del escáner (una lo hace más grande y otra le agrega una linterna), zona verde del táser más amplia, +1 lugar en cuarentena (de 3 a 4), pistola, barra UV que dura más, rayos X que funcionan mejor e identifican mejor las aflicciones, y el perro que ladra ante el contrabando.
-
-En la imagen de la matriz se ven las 8 con su ícono: escáner con flecha (más grande), escáner con haces de luz (linterna), UV con reloj (dura más), placa de rayos X, batería roja y verde (táser), pistola, perro con contrabando y 3+1 (cuarentena).
+En la imagen de la matriz se ven las 8 mejoras con su ícono: escáner con flecha (más grande), escáner con haces de luz (linterna), UV con reloj (dura más), placa de rayos X, batería roja y verde (táser), pistola, perro con contrabando y 3+1 (cuarentena).
 
 **Lo único que importa:** no dejes pasar a ningún buscado. Cada uno es un experimento, y necesitas llegar al número 13 antes del día 15.
 
@@ -263,15 +259,15 @@ Cinco logros dependen de personas o escenas que salen una sola vez: Ciberpunk, N
 **Cuando la descripción del logro no coincide con el juego:**
 
 - **¡Eureka!:** la descripción habla de la "secuencia genética completa del virus". En el juego es la **Fórmula del virus**, que se completa con 7 **mutágenos** (Ag+, Kr, Fi+, Pt, Hg, Au y Br).
-- **Ciberpunk:** la descripción dice "mujer androide". Es Raina Solano, la mujer con brazo y pierna mecánicos.
-- **Electromaníaco:** la descripción en español dice 20 descargas; la inglesa dice 10 (ver abajo).
+- **Ciberpunk:** la descripción dice "mujer androide". Es Raina Solano (ver abajo).
+- **Electromaníaco:** la descripción en español dice 20 descargas; la inglesa dice 10.
 - **Secretos a voces:** la descripción del logro dice "restaura el barco", pero en el juego se llama yate: significa reparar sus 11 compartimentos.
 
 ### Cómo sobrecargar el táser (Electromaníaco y Ciberpunk)
 
 Mantén presionado el gatillo y suéltalo cuando el indicador llegue a la zona **roja** (en inglés, *hold the trigger and release it in the red zone*). La zona verde es la inspección normal y no cuenta. La sobrecarga lastima al superviviente, así que practica con contagiados que vayan a liquidación, nunca con buscados ni con gente para el yate. Si mejoraste el táser, la zona verde es más grande y tendrás que mantener el gatillo más tiempo.
 
-- **Electromaníaco:** según varias fuentes, el logro puede saltar desde la primera descarga sobrecargada o hasta que llegues a 10 supervivientes electrocutados así. A nosotros nos salió al llegar a 10. Ojo: la descripción en español del logro dice 20 veces, pero la inglesa dice 10, y con 10 nos funcionó.
+- **Electromaníaco:** según varias fuentes, el logro puede saltar desde la primera descarga sobrecargada o hasta que llegues a 10 supervivientes electrocutados así. A nosotros nos salió al llegar a 10, aunque la descripción en español pida 20.
 - **Ciberpunk:** Raina tiene extremidades mecánicas; en rayos X le faltan un brazo y una pierna. Dale la descarga sobrecargada **antes** de mandarla a cualquier lado. Revisarla con otras herramientas no cuenta.
 
 ### No hay segundas oportunidades (No Second Chances)
@@ -407,7 +403,7 @@ El juego guarda solo al inicio de cada día, así que tus respaldos manuales son
 
 ### Dónde están los guardados
 
-El juego solo existe para Windows; en Linux y Steam Deck corre con Proton, y en Mac solo por streaming o capas de compatibilidad. En todos los casos la carpeta es `QZSim\Saved\SaveGames\<tu ID de Steam>`, con `Save0`, `Save1` y `Save2` (sin extensión). El ID de Steam del juego es **3419520**.
+El juego solo existe para Windows; en Linux y Steam Deck corre con Proton, y en Mac solo por streaming o capas de compatibilidad. En todos los casos la carpeta es `QZSim\Saved\SaveGames\<tu ID de Steam>`, con `Save0`, `Save1`, `Save2`, etc. (sin extensión). El ID de Steam del juego es **3419520**.
 
 | Sistema | Ruta |
 | --- | --- |
@@ -427,7 +423,7 @@ En la misma carpeta están `GlobalPersistentStats` (no lo toques) y `steam_autoc
 1. **Cierra el juego.** El guardado se escribe al inicio de cada día; copiarlo con el juego abierto puede dejarte un archivo viejo.
 2. Presiona **Win + R**, escribe `%LOCALAPPDATA%\QZSim\Saved\SaveGames` y da Enter.
 3. Entra a la carpeta con números (tu ID de Steam).
-4. Copia el archivo del espacio que quieres guardar (`Save0`, `Save1` o `Save2`) o la carpeta completa.
+4. Copia el archivo del espacio que quieres guardar (`Save0`, `Save1`, `Save2`, etc.) o la carpeta completa.
 5. Pégalo en otra carpeta con un nombre claro, por ejemplo `QZ respaldos\Miami dia 14 puente incompleto`.
 
 **Para restaurar:** cierra el juego, pega el archivo de vuelta en la carpeta con el mismo nombre y acepta reemplazar.
@@ -477,4 +473,4 @@ La forma más fácil es el [editor de partidas](https://soyemiso.github.io/QZTLC
 - [Insider Gaming: Modern Prometheus](https://insider-gaming.com/quarantine-zone-modern-prometheus-body-parts/)
 - [VGTimes (ruso): misiones secundarias](https://vgtimes.ru/guides/145571-prohozhdenie-vseh-pobochnyh-zadaniy-v-quarantine-zone-the-last-check.html)
 - [Guía de Steam: grafitis de Ask Your Mom](https://steamcommunity.com/sharedfiles/filedetails/?id=3646579082)
-- Datos propios: guardados de una campaña de Miami (días 5, 12, 13, 14 y 15) y una partida completa de [gtrainers](https://gtrainers.com/load/categories/savegames/quarantine_zone_the_last_check_savegame_good_bad_endings_miami_dlc/30-1-0-15953).
+- Datos propios: guardados, videos y capturas de una campaña de Miami (guardados de los días 5, 12, 13, 14 y 15) y una partida completa de [gtrainers](https://gtrainers.com/load/categories/savegames/quarantine_zone_the_last_check_savegame_good_bad_endings_miami_dlc/30-1-0-15953).

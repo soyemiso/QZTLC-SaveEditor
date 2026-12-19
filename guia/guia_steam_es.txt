@@ -12,7 +12,7 @@ Descripción:
 Guía completa de los 40 logros de Quarantine Zone: The Last Check: los 25 de la campaña de Chicago y los 15 del DLC Miami Zero, con los nombres del juego en español. Incluye la secuencia fija del centro de investigación (los 7 mutágenos salen siempre en los experimentos 1, 3, 4, 6, 9, 11 y 13), el calendario de síntomas de Miami, la reparación del yate, cómo sacar los dos finales de cada campaña sin rejugar, los logros perdibles, las misiones secundarias, los coleccionables y cómo respaldar y editar tus guardados.
 
 ======================================================================
-SECCIÓN / SECTION 1  (1830 / 8000)
+SECCIÓN / SECTION 1  (1928 / 8000)
 TITLE: Resumen
 ----------------------------------------------------------------------
 El juego tiene 40 logros: 25 de la campaña de Chicago y 15 del Miami DLC (Miami Zero). Esta guía reúne lo que comprobamos jugando hasta el 100% y revisando los archivos de guardado. Incluye algo que no encontramos en otras guías: en las dos partidas de Miami que revisamos, los 7 mutágenos de la fórmula salieron en los experimentos 1, 3, 4, 6, 9, 11 y 13, sin importar la droga ni la mesa. Es lo que observamos, no algo confirmado por los desarrolladores: si a ti te salen en otro orden, coméntalo para compararlo.
@@ -21,21 +21,21 @@ El juego tiene 40 logros: 25 de la campaña de Chicago y 15 del Miami DLC (Miami
 
 [list]
 [*][b]Escándalo, es un escándalo[/b] (final malo de Chicago) se puede sacar editando un guardado: 3 evacuaciones como fallidas y la partida en el día 27.
-[*][b]Investigación de Miami:[/b] en las partidas que revisamos, la secuencia de mutágenos y mejoras dependió del número de experimento y no de la casilla.
+[*][b]Investigación de Miami:[/b] en las partidas que revisamos, la secuencia de mutágenos dependió del número de experimento y no de la casilla.
 [*][b]Síntomas de Miami:[/b] no se investigan en un laboratorio; el juego los abre en días fijos, junto con las herramientas.
 [*][b]Yate:[/b] solo suman los compartimentos sin terminar; un mecánico destapa el baño (misión Flush Hour).
 [*][b]Finales:[/b] un respaldo del día 14 con el puente incompleto da los dos finales de Miami con una sola campaña.
 [*][b]Bug del día 15:[/b] elimina a Torres antes de acercarte a Schultz.
 [/list]
 
-[b]Cómo se comprobó:[/b] una campaña de Miami jugada al 100% (guardados de los días 5, 12, 13, 14 y 15) comparada con una partida completa descargada de gtrainers. Los guardados se leyeron con el editor uesave.
+[b]Cómo se comprobó:[/b] una campaña de Miami jugada al 100% (guardados de los días 5, 12, 13, 14 y 15) comparada con una partida completa descargada de gtrainers. Los guardados se leyeron con el editor uesave, y los nombres en español de mutaciones, compartimentos y mejoras se tomaron de videos y capturas del juego.
 
 [b]Nombres:[/b] los logros, síntomas, herramientas y lugares aparecen como los muestra el juego en español. Entre paréntesis va el nombre en inglés, por si juegas en ese idioma o buscas otras guías.
 
 [b]Orden recomendado:[/b] Chicago primero (25 logros), luego Miami (15). En Miami, respalda tu guardado al inicio de cada día.
 
 ======================================================================
-SECCIÓN / SECTION 2  (4108 / 8000)
+SECCIÓN / SECTION 2  (3828 / 8000)
 TITLE: Tipos de logros: historia, juego base y DLC
 ----------------------------------------------------------------------
 De los 40 logros, [b]25 son del juego base[/b] (campaña de Chicago) y [b]15 son del Miami DLC[/b] (Miami Zero). Los 15 de Miami solo se pueden sacar con el DLC instalado, jugando su campaña.
@@ -67,20 +67,18 @@ En resumen: con solo seguir la historia salen 7 logros (5 de Chicago y 2 de Miam
 [tr][th]Logro perdible[/th][th]Cuándo hay que hacerlo[/th][th]Qué pasa si lo dejas pasar[/th][/tr]
 [tr][td]El olor de la victoria (The Smell of Victory)[/td][td]Miami, cuando llegue el superviviente vestido de látex[/td][td]No vuelve a aparecer en esa partida[/td][/tr]
 [tr][td]No hay segundas oportunidades (No Second Chances)[/td][td]Miami, cerca del día 5, con los dos prisioneros únicos[/td][td]Si dejas pasar o eliminas a uno de otra forma, se pierde[/td][/tr]
-[tr][td]Ciberpunk (Cyberpunk)[/td][td]Miami, cuando llegue Raina Solano (día 14 en nuestra partida)[/td][td]Hay que electrocutarla con el táser sobrecargado antes de mandarla a cualquier lado[/td][/tr]
+[tr][td]Ciberpunk (Cyberpunk)[/td][td]Miami, cuando llegue Raina Solano (día 14 en nuestra partida)[/td][td]Se pierde si la mandas a algún lado sin darle antes la descarga sobrecargada[/td][/tr]
 [tr][td]Pirómano (Firestarter)[/td][td]Miami, durante la misión del Rey de las Ratas[/td][td]Se hace solo en esa misión[/td][/tr]
 [tr][td]Conversaciones extrañas (Strange Conversations)[/td][td]Miami, durante la misión del Rey de las Ratas[/td][td]Hay que terminar toda la conversación en ese momento[/td][/tr]
 [tr][td]¡Eureka! (EUREKA!)[/td][td]Miami, antes de terminar el día 15[/td][td]Cada buscado que dejes pasar es un experimento menos; necesitas llegar al 13[/td][/tr]
 [tr][td]Secretos a voces y ¿Ya está?[/td][td]Miami, final del día 15[/td][td]Son excluyentes en una misma partida: usa un respaldo del día 14[/td][/tr]
 [tr][td]Todo sigue igual de bien y Escándalo, es un escándalo[/td][td]Chicago, final de la campaña[/td][td]Son excluyentes en una misma partida: usa otra partida o el atajo con el editor[/td][/tr]
-[tr][td]Primera vez, ¿eh? y Primer turno[/td][td]Día 1 de cada campaña[/td][td]Salen solos al terminar el día 1[/td][/tr]
-[tr][td]Fuera luces (Lights Out)[/td][td]Chicago, cualquier día[/td][td]Los 5 focos tienen que ser en el mismo día; si no, repítelo otro día[/td][/tr]
 [/table]
 
 Ninguno de Chicago se pierde para siempre: si se te pasa uno, puedes repetirlo otro día o en otra partida. En Miami, respalda tu guardado al inicio de cada día hasta tener los cinco perdibles.
 
 ======================================================================
-SECCIÓN / SECTION 3  (2501 / 8000)
+SECCIÓN / SECTION 3  (2514 / 8000)
 TITLE: Juego base (Chicago): los 25 logros (parte 1/3)
 ----------------------------------------------------------------------
 Solo tres logros dependen de cómo termina la campaña: Todo sigue igual de bien, Escándalo, es un escándalo y Máxima evacuación. Los demás salen jugando normalmente o se pueden repetir en otro día.
@@ -95,7 +93,7 @@ Solo tres logros dependen de cómo termina la campaña: Todo sigue igual de bien
 [tr][td]>>> PEGA AQUÍ EL ÍCONO: icono Tú no viste nada.png <<<[/td][td]6[/td][td]Tú no viste nada (Finders Keepers)[/td][td]Jugando normal[/td][td]Confisca contrabando en una revisión de mochila[/td][td][/td][/tr]
 [tr][td]>>> PEGA AQUÍ EL ÍCONO: icono Sé leer.png <<<[/td][td]7[/td][td]Sé leer (I Can Read)[/td][td]Jugando normal[/td][td]Completa una tarea del tablón[/td][td][/td][/tr]
 [tr][td]>>> PEGA AQUÍ EL ÍCONO: icono A toda ciencia.png <<<[/td][td]8[/td][td]A toda ciencia (Yeah! Science! B…aby!)[/td][td]Hay que buscarlo[/td][td]Descubre un síntoma nuevo con el análisis de órganos del laboratorio[/td][td]Necesitas a alguien con un síntoma desconocido[/td][/tr]
-[tr][td]>>> PEGA AQUÍ EL ÍCONO: icono Cazatalentos.png <<<[/td][td]9[/td][td]Cazatalentos (Headhunter)[/td][td]Hay que buscarlo[/td][td]Elimina al objetivo de un contrato del tablón[/td][td]Se pierde si eliminas a la persona equivocada[/td][/tr]
+[tr][td]>>> PEGA AQUÍ EL ÍCONO: icono Cazatalentos.png <<<[/td][td]9[/td][td]Cazatalentos (Headhunter)[/td][td]Hay que buscarlo[/td][td]Elimina al objetivo de un contrato del tablón[/td][td]Si eliminas a otra persona no cuenta; espera otro contrato[/td][/tr]
 [tr][td]>>> PEGA AQUÍ EL ÍCONO: icono A mimir.png <<<[/td][td]10[/td][td]A mimir (Ain't That a Kick?)[/td][td]Hay que buscarlo[/td][td]Noquea a alguien con el martillo médico[/td][td][/td][/tr]
 [/table]
 
@@ -118,7 +116,7 @@ TITLE: Juego base (Chicago): los 25 logros (parte 2/3)
 [/table]
 
 ======================================================================
-SECCIÓN / SECTION 5  (4330 / 8000)
+SECCIÓN / SECTION 5  (4335 / 8000)
 TITLE: Juego base (Chicago): los 25 logros (parte 3/3)
 ----------------------------------------------------------------------
 [table]
@@ -149,7 +147,7 @@ Es una misión opcional de Chicago: hay que encontrar 6 grafitis repartidos por 
 Si ya terminaste Chicago con el final bueno, puedes sacar Escándalo, es un escándalo editando una copia de tu guardado. Lo probamos y funcionó.
 
 [olist]
-[*]Cierra el juego y respalda la carpeta %LOCALAPPDATA%\QZSim\Saved\SaveGames\<tu ID de Steam>. Ahí están Save0, Save1 y Save2 (sin extensión).
+[*]Cierra el juego y respalda la carpeta %LOCALAPPDATA%\QZSim\Saved\SaveGames\<tu ID de Steam>. Ahí están Save0, Save1, Save2, etc. (sin extensión).
 [*]Copia tu guardado de Chicago y ábrelo con un editor de guardados de Unreal Engine, como [url=https://github.com/trumank/uesave-rs]uesave[/url] o UE Save Editor.
 [*]En EvacuationListResult → EvacuationsTargets, cambia [b]tres[/b] valores de EQzEvacuationResultStatus::Success a EQzEvacuationResultStatus::Failed.
 [*]Si la partida ya pasó el final (día 28 o modo infinito), cambia también CurrentDay a [b]27[/b]. Así el juego vuelve a evaluar el final al cargar.
@@ -185,7 +183,7 @@ El calendario sale de la configuración de campaña guardada en el archivo. Fue 
 [tr][td]12[/td][td][/td][td]🔴 (C) Órganos putrefactos[/td][/tr]
 [/table]
 
-🔴 (C) contagiado · 🟠 (E/C) enfermo o contagiado · 🟢 (E) enfermo, no contagiado. La letra entre paréntesis indica lo mismo que el color, para quien no distinga bien los colores. Del día 12 al 15 no se abre nada nuevo.
+🔴 (C) contagiado · 🟠 (E/C) enfermo o contagiado · 🟢 (E) enfermo, no contagiado. La letra entre paréntesis indica lo mismo que el color, para quien no distinga bien los colores. Del día 13 al 15 no se abre nada nuevo.
 
 Los nombres son los de la pestaña [b]Síntomas[/b] de la tableta en español, que los agrupa en Otros, Aspecto, Electrochoque, Objetos, Martillo, Perro, Rayos X y UV.
 
@@ -200,7 +198,7 @@ Los nombres son los de la pestaña [b]Síntomas[/b] de la tableta en español, q
 Fuente de los parásitos: [url=https://quarantinezoneguide.com/quarantine-zone/miami-zero/parasite-worms-vs-infected-crawlers/]quarantinezoneguide.com[/url].
 
 ======================================================================
-SECCIÓN / SECTION 7  (4785 / 8000)
+SECCIÓN / SECTION 7  (4503 / 8000)
 TITLE: Centro de investigación: la secuencia de 15 experimentos
 ----------------------------------------------------------------------
 En lo que revisamos, el resultado de cada experimento dependió de su [b]número[/b], no de la droga ni de la mesa. Los experimentos 1, 3, 4, 6, 9, 11 y 13 dieron los 7 mutágenos de la [b]Fórmula del virus[/b]; los demás dieron mejoras de equipo. Si el patrón se mantiene, con 13 sujetos tienes ¡Eureka!.
@@ -213,17 +211,17 @@ En lo que revisamos, el resultado de cada experimento dependió de su [b]número
 [tr][td]2[/td][td]mejora: escáner más grande[/td][td][/td][/tr]
 [tr][td]3[/td][td][b]Kr[/b][/td][td]Pigmeo rojo[/td][/tr]
 [tr][td]4[/td][td][b]Fi+[/b][/td][td]Ampollas con pus[/td][/tr]
-[tr][td]5[/td][td]mejora: +1 lugar en cuarentena (3+1)[/td][td][/td][/tr]
+[tr][td]5[/td][td]mejora: +1 lugar en cuarentena (de 3 a 4)[/td][td][/td][/tr]
 [tr][td]6[/td][td][b]Pt[/b][/td][td]Yellow Pygyme (pigmeo amarillo)[/td][/tr]
 [tr][td]7[/td][td]mejora: zona verde del táser más amplia[/td][td][/td][/tr]
 [tr][td]8[/td][td]mejora: pistola[/td][td][/td][/tr]
 [tr][td]9[/td][td][b]Hg[/b][/td][td]Violet Gigant (gigante violeta)[/td][/tr]
-[tr][td]10[/td][td]mejora: rayos X mejorados[/td][td][/td][/tr]
+[tr][td]10[/td][td]mejora: rayos X que funcionan mejor e identifican mejor las aflicciones[/td][td][/td][/tr]
 [tr][td]11[/td][td][b]Au[/b][/td][td]Cabeza grande[/td][/tr]
 [tr][td]12[/td][td]mejora: barra UV que dura más[/td][td][/td][/tr]
 [tr][td]13[/td][td][b]Br[/b][/td][td]Gigante rojo[/td][/tr]
 [tr][td]14[/td][td]mejora: perro que ladra ante el contrabando[/td][td][/td][/tr]
-[tr][td]15[/td][td]mejora: linterna del escáner[/td][td][/td][/tr]
+[tr][td]15[/td][td]mejora: el escáner lleva linterna[/td][td][/td][/tr]
 [/table]
 
 En la columna Mutación van los nombres tal como salen en el juego en español, que deja varios sin traducir y con su ortografía (Green Gigant, Yellow Pygyme). Pigmeo rojo, cabeza grande y gigante rojo son descripciones nuestras: no alcanzamos a verlos escritos en pantalla.
@@ -252,9 +250,7 @@ Qué mejora tocó en cada experimento sale de la partida del autor (el guardado 
 [*]Una mutación nueva da un mutágeno; una repetida da una mejora. En las mejoras, la mutación que aparece puede ser cualquiera de las que ya obtuviste. Al terminar cada experimento, el juego te pide elegir qué mutación mostró el sujeto y luego muestra [b]Fórmula estudiada con éxito[/b], con la [b]mutación inducida[/b] y la [b]mejora adquirida[/b]. Si es mejora, abre la caja para obtenerla y saber qué hace.
 [/list]
 
-[b]Las 8 mejoras[/b] (según el registro del guardado del día 15): dos del escáner (una lo hace más grande y otra le agrega una linterna), zona verde del táser más amplia, +1 lugar en cuarentena (de 3 a 4), pistola, barra UV que dura más, rayos X que funcionan mejor e identifican mejor las aflicciones, y el perro que ladra ante el contrabando.
-
-En la imagen de la matriz se ven las 8 con su ícono: escáner con flecha (más grande), escáner con haces de luz (linterna), UV con reloj (dura más), placa de rayos X, batería roja y verde (táser), pistola, perro con contrabando y 3+1 (cuarentena).
+En la imagen de la matriz se ven las 8 mejoras con su ícono: escáner con flecha (más grande), escáner con haces de luz (linterna), UV con reloj (dura más), placa de rayos X, batería roja y verde (táser), pistola, perro con contrabando y 3+1 (cuarentena).
 
 [b]Lo único que importa:[/b] no dejes pasar a ningún buscado. Cada uno es un experimento, y necesitas llegar al número 13 antes del día 15.
 
@@ -326,7 +322,7 @@ Cinco logros dependen de personas o escenas que salen una sola vez: Ciberpunk, N
 [/table]
 
 ======================================================================
-SECCIÓN / SECTION 10  (4621 / 8000)
+SECCIÓN / SECTION 10  (4520 / 8000)
 TITLE: Miami DLC (Miami Zero): los 15 logros (parte 2/2)
 ----------------------------------------------------------------------
 [table]
@@ -342,8 +338,8 @@ TITLE: Miami DLC (Miami Zero): los 15 logros (parte 2/2)
 
 [list]
 [*][b]¡Eureka!:[/b] la descripción habla de la "secuencia genética completa del virus". En el juego es la [b]Fórmula del virus[/b], que se completa con 7 [b]mutágenos[/b] (Ag+, Kr, Fi+, Pt, Hg, Au y Br).
-[*][b]Ciberpunk:[/b] la descripción dice "mujer androide". Es Raina Solano, la mujer con brazo y pierna mecánicos.
-[*][b]Electromaníaco:[/b] la descripción en español dice 20 descargas; la inglesa dice 10 (ver abajo).
+[*][b]Ciberpunk:[/b] la descripción dice "mujer androide". Es Raina Solano (ver abajo).
+[*][b]Electromaníaco:[/b] la descripción en español dice 20 descargas; la inglesa dice 10.
 [*][b]Secretos a voces:[/b] la descripción del logro dice "restaura el barco", pero en el juego se llama yate: significa reparar sus 11 compartimentos.
 [/list]
 
@@ -352,7 +348,7 @@ TITLE: Miami DLC (Miami Zero): los 15 logros (parte 2/2)
 Mantén presionado el gatillo y suéltalo cuando el indicador llegue a la zona [b]roja[/b] (en inglés, [i]hold the trigger and release it in the red zone[/i]). La zona verde es la inspección normal y no cuenta. La sobrecarga lastima al superviviente, así que practica con contagiados que vayan a liquidación, nunca con buscados ni con gente para el yate. Si mejoraste el táser, la zona verde es más grande y tendrás que mantener el gatillo más tiempo.
 
 [list]
-[*][b]Electromaníaco:[/b] según varias fuentes, el logro puede saltar desde la primera descarga sobrecargada o hasta que llegues a 10 supervivientes electrocutados así. A nosotros nos salió al llegar a 10. Ojo: la descripción en español del logro dice 20 veces, pero la inglesa dice 10, y con 10 nos funcionó.
+[*][b]Electromaníaco:[/b] según varias fuentes, el logro puede saltar desde la primera descarga sobrecargada o hasta que llegues a 10 supervivientes electrocutados así. A nosotros nos salió al llegar a 10, aunque la descripción en español pida 20.
 [*][b]Ciberpunk:[/b] Raina tiene extremidades mecánicas; en rayos X le faltan un brazo y una pierna. Dale la descarga sobrecargada [b]antes[/b] de mandarla a cualquier lado. Revisarla con otras herramientas no cuenta.
 [/list]
 
@@ -507,14 +503,14 @@ No encontramos ninguna guía en español o inglés con los de Miami. Esta lista 
 Fuente: [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3649272085]guía alemana de logros en Steam[/url].
 
 ======================================================================
-SECCIÓN / SECTION 14  (5512 / 8000)
+SECCIÓN / SECTION 14  (5522 / 8000)
 TITLE: Guardados, respaldos y mods
 ----------------------------------------------------------------------
 El juego guarda solo al inicio de cada día, así que tus respaldos manuales son tu única red de seguridad. Si sales al menú antes de terminar el día, pierdes todo lo que hiciste ese día.
 
 [h2]Dónde están los guardados[/h2]
 
-El juego solo existe para Windows; en Linux y Steam Deck corre con Proton, y en Mac solo por streaming o capas de compatibilidad. En todos los casos la carpeta es QZSim\Saved\SaveGames\<tu ID de Steam>, con Save0, Save1 y Save2 (sin extensión). El ID de Steam del juego es [b]3419520[/b].
+El juego solo existe para Windows; en Linux y Steam Deck corre con Proton, y en Mac solo por streaming o capas de compatibilidad. En todos los casos la carpeta es QZSim\Saved\SaveGames\<tu ID de Steam>, con Save0, Save1, Save2, etc. (sin extensión). El ID de Steam del juego es [b]3419520[/b].
 
 [table]
 [tr][th]Sistema[/th][th]Ruta[/th][/tr]
@@ -536,7 +532,7 @@ En la misma carpeta están GlobalPersistentStats (no lo toques) y steam_autoclou
 [*][b]Cierra el juego.[/b] El guardado se escribe al inicio de cada día; copiarlo con el juego abierto puede dejarte un archivo viejo.
 [*]Presiona [b]Win + R[/b], escribe %LOCALAPPDATA%\QZSim\Saved\SaveGames y da Enter.
 [*]Entra a la carpeta con números (tu ID de Steam).
-[*]Copia el archivo del espacio que quieres guardar (Save0, Save1 o Save2) o la carpeta completa.
+[*]Copia el archivo del espacio que quieres guardar (Save0, Save1, Save2, etc.) o la carpeta completa.
 [*]Pégalo en otra carpeta con un nombre claro, por ejemplo QZ respaldos\Miami dia 14 puente incompleto.
 [/olist]
 
@@ -574,7 +570,7 @@ La forma más fácil es el [url=https://soyemiso.github.io/QZTLC-SaveEditor/]edi
 [/list]
 
 ======================================================================
-SECCIÓN / SECTION 15  (2160 / 8000)
+SECCIÓN / SECTION 15  (2196 / 8000)
 TITLE: Fuentes
 ----------------------------------------------------------------------
 [list]
@@ -593,5 +589,5 @@ TITLE: Fuentes
 [*][url=https://insider-gaming.com/quarantine-zone-modern-prometheus-body-parts/]Insider Gaming: Modern Prometheus[/url]
 [*][url=https://vgtimes.ru/guides/145571-prohozhdenie-vseh-pobochnyh-zadaniy-v-quarantine-zone-the-last-check.html]VGTimes (ruso): misiones secundarias[/url]
 [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3646579082]Guía de Steam: grafitis de Ask Your Mom[/url]
-[*]Datos propios: guardados de una campaña de Miami (días 5, 12, 13, 14 y 15) y una partida completa de [url=https://gtrainers.com/load/categories/savegames/quarantine_zone_the_last_check_savegame_good_bad_endings_miami_dlc/30-1-0-15953]gtrainers[/url].
+[*]Datos propios: guardados, videos y capturas de una campaña de Miami (guardados de los días 5, 12, 13, 14 y 15) y una partida completa de [url=https://gtrainers.com/load/categories/savegames/quarantine_zone_the_last_check_savegame_good_bad_endings_miami_dlc/30-1-0-15953]gtrainers[/url].
 [/list]

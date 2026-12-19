@@ -7,13 +7,13 @@ The game has 40 achievements: 25 in the Chicago campaign and 15 in the Miami DLC
 **Key findings**
 
 - **SNAFU** (Chicago bad ending) can be earned by editing a save: 3 evacuations set to `Failed` and the game on day 27.
-- **Miami research:** in the runs we checked, the order of mutagens and upgrades depended on the experiment number, not on the grid cell.
+- **Miami research:** in the runs we checked, the order of mutagens depended on the experiment number, not on the grid cell.
 - **Miami symptoms:** you do not research them in a lab; the game unlocks them on fixed days, together with new tools.
 - **Yacht:** only open, unfinished rooms gain points; a mechanic unclogs the head (Flush Hour quest).
 - **Endings:** a day 14 backup with the bridge unfinished gives both Miami endings from a single campaign.
 - **Day 15 bug:** kill Torres before you approach Schultz.
 
-**How it was verified:** a Miami campaign played to 100% (saves from days 5, 12, 13, 14 and 15) compared with a complete save downloaded from gtrainers. Saves were read with the `uesave` editor.
+**How it was verified:** a Miami campaign played to 100% (saves from days 5, 12, 13, 14 and 15) compared with a complete save downloaded from gtrainers. Saves were read with the `uesave` editor, and in-game names were taken from gameplay videos and screenshots.
 
 **Recommended order:** Chicago first (25 achievements), then Miami (15). In Miami, back up your save at the start of every day.
 
@@ -45,14 +45,12 @@ In short: simply following the story gives you 7 achievements (5 from Chicago, 2
 | --- | --- | --- |
 | The Smell of Victory | Miami, when the survivor in latex shows up | They do not come back in that run |
 | No Second Chances | Miami, around day 5, with the two unique prisoners | If you let one through or eliminate one some other way, it is lost |
-| Cyberpunk | Miami, when Raina Solano arrives (day 14 in our run) | Shock her with the overcharged taser before sending her anywhere |
+| Cyberpunk | Miami, when Raina Solano arrives (day 14 in our run) | Missed if you send her anywhere without the overcharged shock first |
 | Firestarter | Miami, during the Rat King quest | Only possible during that quest |
 | Strange Conversations | Miami, during the Rat King quest | You must finish the whole conversation then |
 | EUREKA! | Miami, before day 15 ends | Every wanted subject you let through is one experiment fewer; you need to reach 13 |
 | Secrets Revealed and Is It Over? | Miami, end of day 15 | Mutually exclusive in one run: use a day 14 backup |
 | Good Work, Son and SNAFU | Chicago, end of the campaign | Mutually exclusive in one run: use another run or the editor shortcut |
-| First Time, Huh? and First Shift | Day 1 of each campaign | They pop on their own when day 1 ends |
-| Lights Out | Chicago, any day | All 5 lights must be on the same day; if not, try again another day |
 
 No Chicago achievement is lost for good: if you miss one, you can repeat it another day or in another run. In Miami, back up your save at the start of every day until you have the five missable ones.
 
@@ -70,7 +68,7 @@ Only three achievements depend on how the campaign ends: Good Work, Son, SNAFU a
 | 6 | Finders Keepers | Natural play | Confiscate contraband during a bag search |  |
 | 7 | I Can Read | Natural play | Complete a bulletin board task |  |
 | 8 | Yeah! Science! B…aby! | Go for it | Identify a new symptom through lab organ analysis | Needs a survivor with an unknown symptom |
-| 9 | Headhunter | Go for it | Eliminate a bulletin board contract target | Missed if you eliminate the wrong person |
+| 9 | Headhunter | Go for it | Eliminate a bulletin board contract target | Eliminating someone else does not count; wait for another contract |
 | 10 | Ain't That a Kick? | Go for it | Knock out a survivor with the medical hammer |  |
 | 11 | Safety First | Go for it | Point a tool at a soldier or staff member |  |
 | 12 | Perfect Day | Go for it | Judge every survivor correctly in one day | One mistake ruins that day; early days are easiest |
@@ -104,7 +102,7 @@ An optional Chicago mission: you have to find 6 graffiti spread around the map, 
 
 If you already finished Chicago with the good ending, you can get SNAFU by editing a copy of your save. We tested it and it worked.
 
-1. Close the game and back up `%LOCALAPPDATA%\QZSim\Saved\SaveGames\<your Steam ID>`. It holds `Save0`, `Save1` and `Save2` (no extension).
+1. Close the game and back up `%LOCALAPPDATA%\QZSim\Saved\SaveGames\<your Steam ID>`. It holds `Save0`, `Save1`, `Save2`, etc. (no extension).
 2. Copy your Chicago save and open it with an Unreal Engine save editor such as [uesave](https://github.com/trumank/uesave-rs) or UE Save Editor.
 3. Under `EvacuationListResult` → `EvacuationsTargets`, change **three** values from `EQzEvacuationResultStatus::Success` to `EQzEvacuationResultStatus::Failed`.
 4. If the save is already past the ending (day 28 or Endless), also set `CurrentDay` to **27**. The game then evaluates the ending again when you load.
@@ -136,7 +134,7 @@ The schedule comes from the campaign config stored in the save file. It was iden
 | 11 | UV stick | 🟠 (S/I) Subsurface Bruising · 🟢 (S) Surgical Scar · 🔴 (I) Concealed Bite Mark |
 | 12 | | 🔴 (I) Rotten Organs |
 
-🔴 (I) infected · 🟠 (S/I) sick or infected · 🟢 (S) sick, not infected. The letter in parentheses means the same as the color, for readers who have trouble telling colors apart. Nothing new unlocks from day 12 to 15.
+🔴 (I) infected · 🟠 (S/I) sick or infected · 🟢 (S) sick, not infected. The letter in parentheses means the same as the color, for readers who have trouble telling colors apart. Nothing new unlocks from day 13 to 15.
 
 **X-ray parasites (day 9):**
 
@@ -156,12 +154,12 @@ In what we checked, each experiment's result depended on its **number**, not on 
 | 2 | upgrade: bigger scanner | |
 | 3 | **Kr** | Red Pygmy |
 | 4 | **Fi+** | Blisters of Pus |
-| 5 | upgrade: +1 quarantine slot (3+1) | |
+| 5 | upgrade: +1 quarantine slot (3 to 4) | |
 | 6 | **Pt** | Yellow Pygyme |
 | 7 | upgrade: wider taser green zone | |
 | 8 | upgrade: pistol | |
 | 9 | **Hg** | Violet Gigant |
-| 10 | upgrade: better X-ray | |
+| 10 | upgrade: X-ray works better and identifies afflictions more reliably | |
 | 11 | **Au** | Big Head |
 | 12 | upgrade: longer-lasting UV stick | |
 | 13 | **Br** | Red Giant |
@@ -188,9 +186,7 @@ Which upgrade came at each experiment is from the author's run (the save and the
 - The grid is 3 drugs (pills, powder, mushrooms) by 5 workbenches (hammer, heat, shaker, blender, bowl). Each cell can be used once.
 - A new mutation gives a mutagen; a repeated one gives an upgrade. On upgrades, the mutation shown can be any of the ones you already got. After each experiment, the game asks you to pick which mutation the subject showed, then shows **Formula studied successfully** with the **induced mutation** and the **upgrade acquired**. If it is an upgrade, open the crate to get it and see what it does.
 
-**The 8 upgrades** (from the day 15 save's record): two for the scanner (one makes it bigger and another adds a flashlight), wider taser green zone, +1 quarantine slot (3 to 4), pistol, longer-lasting UV stick, X-ray that works better and identifies afflictions more reliably, and the dog barking at contraband.
-
-The matrix image shows all 8 with their icons: scanner with an arrow (bigger), scanner with light beams (flashlight), UV with a clock (lasts longer), X-ray film, red and green battery (taser), pistol, dog with contraband, and 3+1 (quarantine).
+The matrix image shows all 8 upgrades with their icons: scanner with an arrow (bigger), scanner with light beams (flashlight), UV with a clock (lasts longer), X-ray film, red and green battery (taser), pistol, dog with contraband, and 3+1 (quarantine).
 
 **The only thing that matters:** do not let any wanted survivor go. Each one is an experiment, and you need to reach number 13 before day 15.
 
@@ -257,15 +253,15 @@ Five achievements depend on people or scenes that appear only once: Cyberpunk, N
 **Where the achievement text and the game differ:**
 
 - **EUREKA!:** the description mentions the virus's "full genetic sequence". In the game it is the **virus formula**, completed with 7 **mutagens** (Ag+, Kr, Fi+, Pt, Hg, Au and Br).
-- **Cyberpunk:** the "cyborg woman" is Raina Solano, the woman with a mechanical arm and leg.
-- **Electromaniac:** the English description says 10 shocks; the Spanish one says 20 (see below).
+- **Cyberpunk:** the "cyborg woman" is Raina Solano (see below).
+- **Electromaniac:** the English description says 10 shocks; the Spanish one says 20.
 - **Secrets Revealed:** "restore the ship" means repairing all 11 rooms of the yacht.
 
 ### How to overcharge the taser (Electromaniac and Cyberpunk)
 
 Hold the trigger and release it when the indicator reaches the **red** zone. The green zone is the normal inspection and does not count. Overcharging hurts the survivor, so practice on infected survivors headed for liquidation, never on wanted subjects or yacht workers. If you upgraded the taser, the green zone is larger and you have to hold longer.
 
-- **Electromaniac:** according to several sources, the achievement can pop on the very first overcharged shock or only once you reach 10 survivors shocked that way. For us it popped at 10. Note that the Spanish achievement description says 20 shocks, while the English one says 10, and 10 worked for us.
+- **Electromaniac:** according to several sources, the achievement can pop on the very first overcharged shock or only once you reach 10 survivors shocked that way. For us it popped at 10.
 - **Cyberpunk:** Raina has mechanical limbs; on X-ray she is missing an arm and a leg. Give her the overcharged shock **before** sending her anywhere. Checking her with other tools does not count.
 
 ### No Second Chances
@@ -401,7 +397,7 @@ The game only saves at the start of each day, so manual backups are your only sa
 
 ### Where the saves are
 
-The game is Windows-only; on Linux and Steam Deck it runs through Proton, and on Mac only through streaming or compatibility layers. In every case the folder is `QZSim\Saved\SaveGames\<your Steam ID>`, with `Save0`, `Save1` and `Save2` (no extension). The game's Steam app ID is **3419520**.
+The game is Windows-only; on Linux and Steam Deck it runs through Proton, and on Mac only through streaming or compatibility layers. In every case the folder is `QZSim\Saved\SaveGames\<your Steam ID>`, with `Save0`, `Save1`, `Save2`, etc. (no extension). The game's Steam app ID is **3419520**.
 
 | System | Path |
 | --- | --- |
@@ -421,7 +417,7 @@ The same folder holds `GlobalPersistentStats` (leave it alone) and `steam_autocl
 1. **Close the game.** The save is written at the start of each day; copying it while the game runs can leave you an old file.
 2. Press **Win + R**, type `%LOCALAPPDATA%\QZSim\Saved\SaveGames` and press Enter.
 3. Open the numbered folder (your Steam ID).
-4. Copy the slot file you want to keep (`Save0`, `Save1` or `Save2`) or the whole folder.
+4. Copy the slot file you want to keep (`Save0`, `Save1`, `Save2`, etc.) or the whole folder.
 5. Paste it into another folder with a clear name, for example `QZ backups\Miami day 14 bridge unfinished`.
 
 **To restore:** close the game, paste the file back into the folder with the same name and confirm the replace.
@@ -471,4 +467,4 @@ The easiest way is the [save editor](https://soyemiso.github.io/QZTLC-SaveEditor
 - [Insider Gaming: Modern Prometheus](https://insider-gaming.com/quarantine-zone-modern-prometheus-body-parts/)
 - [VGTimes (Russian): side quests](https://vgtimes.ru/guides/145571-prohozhdenie-vseh-pobochnyh-zadaniy-v-quarantine-zone-the-last-check.html)
 - [Steam guide: Ask Your Mom graffiti](https://steamcommunity.com/sharedfiles/filedetails/?id=3646579082)
-- Our own data: saves from a Miami campaign (days 5, 12, 13, 14 and 15) and a complete save from [gtrainers](https://gtrainers.com/load/categories/savegames/quarantine_zone_the_last_check_savegame_good_bad_endings_miami_dlc/30-1-0-15953).
+- Our own data: saves, videos and screenshots from a Miami campaign (saves from days 5, 12, 13, 14 and 15) and a complete save from [gtrainers](https://gtrainers.com/load/categories/savegames/quarantine_zone_the_last_check_savegame_good_bad_endings_miami_dlc/30-1-0-15953).
