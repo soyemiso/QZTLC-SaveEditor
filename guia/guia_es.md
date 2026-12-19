@@ -202,15 +202,17 @@ El barco (así lo llama el juego; en el mapa sale como *Yacht*) tiene 11 compart
 | --- | --- | --- |
 | Camarotes (Cabin) | 0 | Ya viene reparado |
 | Comedor (Diner) | 10 | De los primeros disponibles |
-| Generador | 8 | De los primeros disponibles |
+| Generador (Generator) | 8 | De los primeros disponibles |
 | Enfermería (Med Bay) | 8 | Requiere un doctor |
-| Área de descanso | 10 | |
+| Zona de ocio (Rest Area) | 10 | |
 | Taller (Workshop) | 10 | |
 | Baño (Bathroom) | 2 | Bloqueado hasta la misión Flush Hour; requiere un mecánico |
-| Bombas de achique | 8 | |
-| Motores | 10 | Preparar cuesta $1,200 |
+| Bombas de sentina (Bilge Pumps) | 8 | |
+| Motores (Engines) | 10 | Preparar cuesta $1,200 |
 | Timón (Steering) | 14 | El más largo |
 | Puente (Bridge) | 12 | El último en abrirse |
+
+Los nombres son los que muestra la pestaña del barco en el juego en español.
 
 Los puntos totales salen de los guardados; algunos compartimentos pueden variar.
 

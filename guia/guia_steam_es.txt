@@ -255,7 +255,7 @@ En la columna Mutación van los nombres tal como salen en el juego en español, 
 [b]Lo único que importa:[/b] no dejes pasar a ningún buscado. Cada uno es un experimento, y necesitas llegar al número 13 antes del día 15.
 
 ======================================================================
-SECCIÓN / SECTION 8  (2561 / 8000)
+SECCIÓN / SECTION 8  (2683 / 8000)
 TITLE: El barco: 11 compartimentos antes del día 15
 ----------------------------------------------------------------------
 El barco (así lo llama el juego; en el mapa sale como [i]Yacht[/i]) tiene 11 compartimentos y todos deben estar reparados al terminar el día 15. Desde el día 2 mandas supervivientes sanos al barco; al final de cada día suman puntos de reparación al compartimento donde los asignaste.
@@ -264,16 +264,18 @@ El barco (así lo llama el juego; en el mapa sale como [i]Yacht[/i]) tiene 11 co
 [tr][th]Compartimento[/th][th]Puntos[/th][th]Nota[/th][/tr]
 [tr][td]Camarotes (Cabin)[/td][td]0[/td][td]Ya viene reparado[/td][/tr]
 [tr][td]Comedor (Diner)[/td][td]10[/td][td]De los primeros disponibles[/td][/tr]
-[tr][td]Generador[/td][td]8[/td][td]De los primeros disponibles[/td][/tr]
+[tr][td]Generador (Generator)[/td][td]8[/td][td]De los primeros disponibles[/td][/tr]
 [tr][td]Enfermería (Med Bay)[/td][td]8[/td][td]Requiere un doctor[/td][/tr]
-[tr][td]Área de descanso[/td][td]10[/td][td][/td][/tr]
+[tr][td]Zona de ocio (Rest Area)[/td][td]10[/td][td][/td][/tr]
 [tr][td]Taller (Workshop)[/td][td]10[/td][td][/td][/tr]
 [tr][td]Baño (Bathroom)[/td][td]2[/td][td]Bloqueado hasta la misión Flush Hour; requiere un mecánico[/td][/tr]
-[tr][td]Bombas de achique[/td][td]8[/td][td][/td][/tr]
-[tr][td]Motores[/td][td]10[/td][td]Preparar cuesta $1,200[/td][/tr]
+[tr][td]Bombas de sentina (Bilge Pumps)[/td][td]8[/td][td][/td][/tr]
+[tr][td]Motores (Engines)[/td][td]10[/td][td]Preparar cuesta $1,200[/td][/tr]
 [tr][td]Timón (Steering)[/td][td]14[/td][td]El más largo[/td][/tr]
 [tr][td]Puente (Bridge)[/td][td]12[/td][td]El último en abrirse[/td][/tr]
 [/table]
+
+Los nombres son los que muestra la pestaña del barco en el juego en español.
 
 Los puntos totales salen de los guardados; algunos compartimentos pueden variar.
 
