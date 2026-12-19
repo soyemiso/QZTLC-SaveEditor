@@ -9,7 +9,7 @@ El juego tiene 40 logros: 25 de la campaña de Chicago y 15 del Miami DLC (Miami
 - **Escándalo, es un escándalo** (final malo de Chicago) se puede sacar editando un guardado: 3 evacuaciones como fallidas y la partida en el día 27.
 - **Investigación de Miami:** en las partidas que revisamos, la secuencia de mutágenos y mejoras dependió del número de experimento y no de la casilla.
 - **Síntomas de Miami:** no se investigan en un laboratorio; el juego los abre en días fijos, junto con las herramientas.
-- **Barco:** solo suman los compartimentos sin terminar; un mecánico destapa el baño (misión Flush Hour).
+- **Yate:** solo suman los compartimentos sin terminar; un mecánico destapa el baño (misión Flush Hour).
 - **Finales:** un respaldo del día 14 con el puente incompleto da los dos finales de Miami con una sola campaña.
 - **Bug del día 15:** elimina a Torres antes de acercarte a Schultz.
 
@@ -184,7 +184,7 @@ En la columna Mutación van los nombres tal como salen en el juego en español, 
 
 ### Cómo funciona el laboratorio
 
-- **Día 3:** conoces el centro de investigación. Manda al sujeto designado ahí, no al barco ni a cuarentena.
+- **Día 3:** conoces el centro de investigación. Manda al sujeto designado ahí, no al yate ni a cuarentena.
 - **Día 4:** aparece la libreta de buscados de Schultz. Cada persona de la lista que coincida con una foto va al centro de investigación.
 - **Día 8:** Schultz recibe equipo nuevo y se abren dos mesas más. Ten cuidado al cargar los matraces: se pueden romper.
 - La matriz es de 3 drogas (pastillas, polvo, hongos) por 5 mesas (martillo, calor, agitador, licuadora, tazón). Cada casilla se usa una sola vez.
@@ -194,9 +194,9 @@ En la columna Mutación van los nombres tal como salen en el juego en español, 
 
 **Lo único que importa:** no dejes pasar a ningún buscado. Cada uno es un experimento, y necesitas llegar al número 13 antes del día 15.
 
-## El barco: 11 compartimentos antes del día 15
+## El yate: 11 compartimentos antes del día 15
 
-El barco (así lo llama el juego; en el mapa sale como *Yacht*) tiene 11 compartimentos y todos deben estar reparados al terminar el día 15. Desde el día 2 mandas supervivientes sanos al barco; al final de cada día suman puntos de reparación al compartimento donde los asignaste.
+El yate (así lo llama el juego en español; en el mapa sale como *Yacht*) tiene 11 compartimentos y todos deben estar reparados al terminar el día 15. Desde el día 2 mandas supervivientes sanos al yate; al final de cada día suman puntos de reparación al compartimento donde los asignaste.
 
 | Compartimento | Puntos | Nota |
 | --- | --- | --- |
@@ -212,7 +212,7 @@ El barco (así lo llama el juego; en el mapa sale como *Yacht*) tiene 11 compart
 | Timón (Steering) | 14 | El más largo |
 | Puente (Bridge) | 12 | El último en abrirse |
 
-Los nombres son los que muestra la pestaña del barco en el juego en español.
+Los nombres son los que muestra la pestaña del yate en el juego en español.
 
 Los puntos totales salen de los guardados; algunos compartimentos pueden variar.
 
@@ -253,7 +253,7 @@ Cinco logros dependen de personas o escenas que salen una sola vez: Ciberpunk, N
 | Pirómano (Firestarter) | Perdible | Prende un bote de basura | Misión del Rey de las Ratas | Sí |
 | Conversaciones extrañas (Strange Conversations) | Perdible | Habla con el Rey de las Ratas | Misión del Rey de las Ratas | Sí |
 | ¡Eureka! (EUREKA!) | Hay que buscarlo | Completa la fórmula del virus: los 7 mutágenos | Experimento 13 | Si te faltan sujetos |
-| Secretos a voces (Secrets Revealed) | Final especial | Investigación completa y barco reparado | Final del día 15 | Excluyente con ¿Ya está? |
+| Secretos a voces (Secrets Revealed) | Final especial | Investigación completa y yate reparado | Final del día 15 | Excluyente con ¿Ya está? |
 | ¿Ya está? (Is It Over?) | Historia | Cualquier final que no sea el verdadero | Final del día 15 | Excluyente con Secretos a voces |
 
 **Cuando la descripción del logro no coincide con el juego:**
@@ -261,11 +261,11 @@ Cinco logros dependen de personas o escenas que salen una sola vez: Ciberpunk, N
 - **¡Eureka!:** la descripción habla de la "secuencia genética completa del virus". En el juego es la **Fórmula del virus**, que se completa con 7 **mutágenos** (Ag+, Kr, Fi+, Pt, Hg, Au y Br).
 - **Ciberpunk:** la descripción dice "mujer androide". Es Raina Solano, la mujer con brazo y pierna mecánicos.
 - **Electromaníaco:** la descripción en español dice 20 descargas; la inglesa dice 10 (ver abajo).
-- **Secretos a voces:** "restaura el barco" significa reparar los 11 compartimentos del barco.
+- **Secretos a voces:** la descripción del logro dice "restaura el barco", pero en el juego se llama yate: significa reparar sus 11 compartimentos.
 
 ### Cómo sobrecargar el táser (Electromaníaco y Ciberpunk)
 
-Mantén presionado el gatillo y suéltalo cuando el indicador llegue a la zona **roja** (en inglés, *hold the trigger and release it in the red zone*). La zona verde es la inspección normal y no cuenta. La sobrecarga lastima al superviviente, así que practica con contagiados que vayan a liquidación, nunca con buscados ni con gente para el barco. Si mejoraste el táser, la zona verde es más grande y tendrás que mantener el gatillo más tiempo.
+Mantén presionado el gatillo y suéltalo cuando el indicador llegue a la zona **roja** (en inglés, *hold the trigger and release it in the red zone*). La zona verde es la inspección normal y no cuenta. La sobrecarga lastima al superviviente, así que practica con contagiados que vayan a liquidación, nunca con buscados ni con gente para el yate. Si mejoraste el táser, la zona verde es más grande y tendrás que mantener el gatillo más tiempo.
 
 - **Electromaníaco:** según varias fuentes, el logro puede saltar desde la primera descarga sobrecargada o hasta que llegues a 10 supervivientes electrocutados así. A nosotros nos salió al llegar a 10. Ojo: la descripción en español del logro dice 20 veces, pero la inglesa dice 10, y con 10 nos funcionó.
 - **Ciberpunk:** Raina tiene extremidades mecánicas; en rayos X le faltan un brazo y una pierna. Dale la descarga sobrecargada **antes** de mandarla a cualquier lado. Revisarla con otras herramientas no cuenta.
@@ -289,8 +289,8 @@ Usa en un experimento a alguien que no esté en la lista de buscados. Hazlo cuan
 
 Un respaldo del inicio del día 14 con el puente sin terminar te da los dos finales: de ahí sacas Secretos a voces y, repitiendo los días 14 y 15, ¿Ya está?
 
-- **Secretos a voces** (final verdadero): los 7 mutágenos y los 11 compartimentos del barco reparados al terminar el día 15. El orden en que completes los dos no importa.
-- **¿Ya está?**: cualquier final que no sea el verdadero. Basta con dejar un compartimento del barco sin terminar.
+- **Secretos a voces** (final verdadero): los 7 mutágenos y los 11 compartimentos del yate reparados al terminar el día 15. El orden en que completes los dos no importa.
+- **¿Ya está?**: cualquier final que no sea el verdadero. Basta con dejar un compartimento del yate sin terminar.
 - Los dos finales se ven casi iguales: explosión, Georgie hablando con el comandante como al inicio del juego, y créditos.
 
 ### El plan de respaldos
@@ -351,7 +351,7 @@ Fuente: [Destructoid](https://www.destructoid.com/?p=1167840).
 
 ### Miami
 
-- **Flush Hour:** el baño del barco (ver la sección del barco).
+- **Flush Hour:** el baño del yate (ver la sección del yate).
 - **La bebida de Torres e I Smell a Rat:** la cadena del Rey de las Ratas, con Pirómano y Conversaciones extrañas.
 
 ## Coleccionables dorados
@@ -444,7 +444,7 @@ La forma más fácil es el [editor de partidas](https://soyemiso.github.io/QZTLC
 | `CurrentDay` / `TotalDays` | Día actual / días de la campaña (27 en Chicago, 15 en Miami) |
 | `Money`, `SyringeCount` | Dinero y jeringas |
 | `EvacuationListResult` | Resultado de cada evacuación de Chicago (`Success` / `Failed`) |
-| `YachtSectionStates` | Estado y puntos de cada compartimento del barco |
+| `YachtSectionStates` | Estado y puntos de cada compartimento del yate |
 | `LaboratoryBingoRecipeHistory` | Experimentos del centro de investigación, en orden, con su resultado |
 | `KilledNPCProfileKeys` | Personajes únicos eliminados (por ejemplo, `PrisonerA` y `PrisonerB`) |
 | `CompanyConfig` | Calendario de la campaña: síntomas y herramientas por día |

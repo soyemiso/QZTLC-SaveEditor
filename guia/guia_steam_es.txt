@@ -9,10 +9,10 @@ Título: Quarantine Zone: The Last Check, guía de logros al 100%
 Idioma: Spanish - Latin America (o Spanish - Spain)
 Categorías sugeridas: Achievements, Secrets, Walkthroughs
 Descripción:
-Guía completa de los 40 logros de Quarantine Zone: The Last Check: los 25 de la campaña de Chicago y los 15 del DLC Miami Zero, con los nombres del juego en español. Incluye la secuencia fija del centro de investigación (los 7 mutágenos salen siempre en los experimentos 1, 3, 4, 6, 9, 11 y 13), el calendario de síntomas de Miami, la reparación del barco, cómo sacar los dos finales de cada campaña sin rejugar, los logros perdibles, las misiones secundarias, los coleccionables y cómo respaldar y editar tus guardados.
+Guía completa de los 40 logros de Quarantine Zone: The Last Check: los 25 de la campaña de Chicago y los 15 del DLC Miami Zero, con los nombres del juego en español. Incluye la secuencia fija del centro de investigación (los 7 mutágenos salen siempre en los experimentos 1, 3, 4, 6, 9, 11 y 13), el calendario de síntomas de Miami, la reparación del yate, cómo sacar los dos finales de cada campaña sin rejugar, los logros perdibles, las misiones secundarias, los coleccionables y cómo respaldar y editar tus guardados.
 
 ======================================================================
-SECCIÓN / SECTION 1  (1831 / 8000)
+SECCIÓN / SECTION 1  (1830 / 8000)
 TITLE: Resumen
 ----------------------------------------------------------------------
 El juego tiene 40 logros: 25 de la campaña de Chicago y 15 del Miami DLC (Miami Zero). Esta guía reúne lo que comprobamos jugando hasta el 100% y revisando los archivos de guardado. Incluye algo que no encontramos en otras guías: en las dos partidas de Miami que revisamos, los 7 mutágenos de la fórmula salieron en los experimentos 1, 3, 4, 6, 9, 11 y 13, sin importar la droga ni la mesa. Es lo que observamos, no algo confirmado por los desarrolladores: si a ti te salen en otro orden, coméntalo para compararlo.
@@ -23,7 +23,7 @@ El juego tiene 40 logros: 25 de la campaña de Chicago y 15 del Miami DLC (Miami
 [*][b]Escándalo, es un escándalo[/b] (final malo de Chicago) se puede sacar editando un guardado: 3 evacuaciones como fallidas y la partida en el día 27.
 [*][b]Investigación de Miami:[/b] en las partidas que revisamos, la secuencia de mutágenos y mejoras dependió del número de experimento y no de la casilla.
 [*][b]Síntomas de Miami:[/b] no se investigan en un laboratorio; el juego los abre en días fijos, junto con las herramientas.
-[*][b]Barco:[/b] solo suman los compartimentos sin terminar; un mecánico destapa el baño (misión Flush Hour).
+[*][b]Yate:[/b] solo suman los compartimentos sin terminar; un mecánico destapa el baño (misión Flush Hour).
 [*][b]Finales:[/b] un respaldo del día 14 con el puente incompleto da los dos finales de Miami con una sola campaña.
 [*][b]Bug del día 15:[/b] elimina a Torres antes de acercarte a Schultz.
 [/list]
@@ -200,7 +200,7 @@ Los nombres son los de la pestaña [b]Síntomas[/b] de la tableta en español, q
 Fuente de los parásitos: [url=https://quarantinezoneguide.com/quarantine-zone/miami-zero/parasite-worms-vs-infected-crawlers/]quarantinezoneguide.com[/url].
 
 ======================================================================
-SECCIÓN / SECTION 7  (4245 / 8000)
+SECCIÓN / SECTION 7  (4244 / 8000)
 TITLE: Centro de investigación: la secuencia de 15 experimentos
 ----------------------------------------------------------------------
 >>> PEGA AQUÍ LA IMAGEN: matriz_completa.png <<<
@@ -243,7 +243,7 @@ En la columna Mutación van los nombres tal como salen en el juego en español, 
 [h2]Cómo funciona el laboratorio[/h2]
 
 [list]
-[*][b]Día 3:[/b] conoces el centro de investigación. Manda al sujeto designado ahí, no al barco ni a cuarentena.
+[*][b]Día 3:[/b] conoces el centro de investigación. Manda al sujeto designado ahí, no al yate ni a cuarentena.
 [*][b]Día 4:[/b] aparece la libreta de buscados de Schultz. Cada persona de la lista que coincida con una foto va al centro de investigación.
 [*][b]Día 8:[/b] Schultz recibe equipo nuevo y se abren dos mesas más. Ten cuidado al cargar los matraces: se pueden romper.
 [*]La matriz es de 3 drogas (pastillas, polvo, hongos) por 5 mesas (martillo, calor, agitador, licuadora, tazón). Cada casilla se usa una sola vez.
@@ -255,10 +255,10 @@ En la columna Mutación van los nombres tal como salen en el juego en español, 
 [b]Lo único que importa:[/b] no dejes pasar a ningún buscado. Cada uno es un experimento, y necesitas llegar al número 13 antes del día 15.
 
 ======================================================================
-SECCIÓN / SECTION 8  (2683 / 8000)
-TITLE: El barco: 11 compartimentos antes del día 15
+SECCIÓN / SECTION 8  (2691 / 8000)
+TITLE: El yate: 11 compartimentos antes del día 15
 ----------------------------------------------------------------------
-El barco (así lo llama el juego; en el mapa sale como [i]Yacht[/i]) tiene 11 compartimentos y todos deben estar reparados al terminar el día 15. Desde el día 2 mandas supervivientes sanos al barco; al final de cada día suman puntos de reparación al compartimento donde los asignaste.
+El yate (así lo llama el juego en español; en el mapa sale como [i]Yacht[/i]) tiene 11 compartimentos y todos deben estar reparados al terminar el día 15. Desde el día 2 mandas supervivientes sanos al yate; al final de cada día suman puntos de reparación al compartimento donde los asignaste.
 
 [table]
 [tr][th]Compartimento[/th][th]Puntos[/th][th]Nota[/th][/tr]
@@ -275,7 +275,7 @@ El barco (así lo llama el juego; en el mapa sale como [i]Yacht[/i]) tiene 11 co
 [tr][td]Puente (Bridge)[/td][td]12[/td][td]El último en abrirse[/td][/tr]
 [/table]
 
-Los nombres son los que muestra la pestaña del barco en el juego en español.
+Los nombres son los que muestra la pestaña del yate en el juego en español.
 
 Los puntos totales salen de los guardados; algunos compartimentos pueden variar.
 
@@ -322,7 +322,7 @@ Cinco logros dependen de personas o escenas que salen una sola vez: Ciberpunk, N
 [/table]
 
 ======================================================================
-SECCIÓN / SECTION 10  (4570 / 8000)
+SECCIÓN / SECTION 10  (4621 / 8000)
 TITLE: Miami DLC (Miami Zero): los 15 logros (parte 2/2)
 ----------------------------------------------------------------------
 [table]
@@ -330,7 +330,7 @@ TITLE: Miami DLC (Miami Zero): los 15 logros (parte 2/2)
 [tr][td]>>> PEGA AQUÍ EL ÍCONO: icono Pirómano.png <<<[/td][td]Pirómano (Firestarter)[/td][td]Perdible[/td][td]Prende un bote de basura[/td][td]Misión del Rey de las Ratas[/td][td]Sí[/td][/tr]
 [tr][td]>>> PEGA AQUÍ EL ÍCONO: icono Conversaciones extrañas.png <<<[/td][td]Conversaciones extrañas (Strange Conversations)[/td][td]Perdible[/td][td]Habla con el Rey de las Ratas[/td][td]Misión del Rey de las Ratas[/td][td]Sí[/td][/tr]
 [tr][td]>>> PEGA AQUÍ EL ÍCONO: icono Eureka.png <<<[/td][td]¡Eureka! (EUREKA!)[/td][td]Hay que buscarlo[/td][td]Completa la fórmula del virus: los 7 mutágenos[/td][td]Experimento 13[/td][td]Si te faltan sujetos[/td][/tr]
-[tr][td]>>> PEGA AQUÍ EL ÍCONO: icono Secretos a voces.png <<<[/td][td]Secretos a voces (Secrets Revealed)[/td][td]Final especial[/td][td]Investigación completa y barco reparado[/td][td]Final del día 15[/td][td]Excluyente con ¿Ya está?[/td][/tr]
+[tr][td]>>> PEGA AQUÍ EL ÍCONO: icono Secretos a voces.png <<<[/td][td]Secretos a voces (Secrets Revealed)[/td][td]Final especial[/td][td]Investigación completa y yate reparado[/td][td]Final del día 15[/td][td]Excluyente con ¿Ya está?[/td][/tr]
 [tr][td]>>> PEGA AQUÍ EL ÍCONO: icono Ya está.png <<<[/td][td]¿Ya está? (Is It Over?)[/td][td]Historia[/td][td]Cualquier final que no sea el verdadero[/td][td]Final del día 15[/td][td]Excluyente con Secretos a voces[/td][/tr]
 [/table]
 
@@ -340,12 +340,12 @@ TITLE: Miami DLC (Miami Zero): los 15 logros (parte 2/2)
 [*][b]¡Eureka!:[/b] la descripción habla de la "secuencia genética completa del virus". En el juego es la [b]Fórmula del virus[/b], que se completa con 7 [b]mutágenos[/b] (Ag+, Kr, Fi+, Pt, Hg, Au y Br).
 [*][b]Ciberpunk:[/b] la descripción dice "mujer androide". Es Raina Solano, la mujer con brazo y pierna mecánicos.
 [*][b]Electromaníaco:[/b] la descripción en español dice 20 descargas; la inglesa dice 10 (ver abajo).
-[*][b]Secretos a voces:[/b] "restaura el barco" significa reparar los 11 compartimentos del barco.
+[*][b]Secretos a voces:[/b] la descripción del logro dice "restaura el barco", pero en el juego se llama yate: significa reparar sus 11 compartimentos.
 [/list]
 
 [h2]Cómo sobrecargar el táser (Electromaníaco y Ciberpunk)[/h2]
 
-Mantén presionado el gatillo y suéltalo cuando el indicador llegue a la zona [b]roja[/b] (en inglés, [i]hold the trigger and release it in the red zone[/i]). La zona verde es la inspección normal y no cuenta. La sobrecarga lastima al superviviente, así que practica con contagiados que vayan a liquidación, nunca con buscados ni con gente para el barco. Si mejoraste el táser, la zona verde es más grande y tendrás que mantener el gatillo más tiempo.
+Mantén presionado el gatillo y suéltalo cuando el indicador llegue a la zona [b]roja[/b] (en inglés, [i]hold the trigger and release it in the red zone[/i]). La zona verde es la inspección normal y no cuenta. La sobrecarga lastima al superviviente, así que practica con contagiados que vayan a liquidación, nunca con buscados ni con gente para el yate. Si mejoraste el táser, la zona verde es más grande y tendrás que mantener el gatillo más tiempo.
 
 [list]
 [*][b]Electromaníaco:[/b] según varias fuentes, el logro puede saltar desde la primera descarga sobrecargada o hasta que llegues a 10 supervivientes electrocutados así. A nosotros nos salió al llegar a 10. Ojo: la descripción en español del logro dice 20 veces, pero la inglesa dice 10, y con 10 nos funcionó.
@@ -370,14 +370,14 @@ Cerca del día 5 llegan dos prisioneros con overol naranja y tatuajes: a uno le 
 Usa en un experimento a alguien que no esté en la lista de buscados. Hazlo cuando ya tengas cubiertos a los buscados del día: cuenta como experimento, igual que los demás, y la secuencia fija no cambia.
 
 ======================================================================
-SECCIÓN / SECTION 11  (2893 / 8000)
+SECCIÓN / SECTION 11  (2891 / 8000)
 TITLE: Los finales de Miami con una sola campaña
 ----------------------------------------------------------------------
 Un respaldo del inicio del día 14 con el puente sin terminar te da los dos finales: de ahí sacas Secretos a voces y, repitiendo los días 14 y 15, ¿Ya está?
 
 [list]
-[*][b]Secretos a voces[/b] (final verdadero): los 7 mutágenos y los 11 compartimentos del barco reparados al terminar el día 15. El orden en que completes los dos no importa.
-[*][b]¿Ya está?[/b]: cualquier final que no sea el verdadero. Basta con dejar un compartimento del barco sin terminar.
+[*][b]Secretos a voces[/b] (final verdadero): los 7 mutágenos y los 11 compartimentos del yate reparados al terminar el día 15. El orden en que completes los dos no importa.
+[*][b]¿Ya está?[/b]: cualquier final que no sea el verdadero. Basta con dejar un compartimento del yate sin terminar.
 [*]Los dos finales se ven casi iguales: explosión, Georgie hablando con el comandante como al inicio del juego, y créditos.
 [/list]
 
@@ -406,7 +406,7 @@ Un respaldo del inicio del día 14 con el puente sin terminar te da los dos fina
 [/list]
 
 ======================================================================
-SECCIÓN / SECTION 12  (3311 / 8000)
+SECCIÓN / SECTION 12  (3309 / 8000)
 TITLE: Misiones secundarias (no dan logros)
 ----------------------------------------------------------------------
 Las misiones secundarias y los encargos del tablón dan dinero u objetos, pero [b]ninguna da un logro por sí misma[/b]. La excepción indirecta es el tablón: completar cualquier encargo da [b]Sé leer (I Can Read)[/b] y eliminar al objetivo de un contrato de "Wanted" da [b]Cazatalentos (Headhunter)[/b]. En Miami, la misión del Rey de las Ratas es donde salen Pirómano y Conversaciones extrañas.
@@ -451,7 +451,7 @@ Fuente: [url=https://www.destructoid.com/?p=1167840]Destructoid[/url].
 [h2]Miami[/h2]
 
 [list]
-[*][b]Flush Hour:[/b] el baño del barco (ver la sección del barco).
+[*][b]Flush Hour:[/b] el baño del yate (ver la sección del yate).
 [*][b]La bebida de Torres e I Smell a Rat:[/b] la cadena del Rey de las Ratas, con Pirómano y Conversaciones extrañas.
 [/list]
 
@@ -503,7 +503,7 @@ No encontramos ninguna guía en español o inglés con los de Miami. Esta lista 
 Fuente: [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3649272085]guía alemana de logros en Steam[/url].
 
 ======================================================================
-SECCIÓN / SECTION 14  (5513 / 8000)
+SECCIÓN / SECTION 14  (5512 / 8000)
 TITLE: Guardados, respaldos y mods
 ----------------------------------------------------------------------
 El juego guarda solo al inicio de cada día, así que tus respaldos manuales son tu única red de seguridad. Si sales al menú antes de terminar el día, pierdes todo lo que hiciste ese día.
@@ -554,7 +554,7 @@ La forma más fácil es el [url=https://soyemiso.github.io/QZTLC-SaveEditor/]edi
 [tr][td]CurrentDay / TotalDays[/td][td]Día actual / días de la campaña (27 en Chicago, 15 en Miami)[/td][/tr]
 [tr][td]Money, SyringeCount[/td][td]Dinero y jeringas[/td][/tr]
 [tr][td]EvacuationListResult[/td][td]Resultado de cada evacuación de Chicago (Success / Failed)[/td][/tr]
-[tr][td]YachtSectionStates[/td][td]Estado y puntos de cada compartimento del barco[/td][/tr]
+[tr][td]YachtSectionStates[/td][td]Estado y puntos de cada compartimento del yate[/td][/tr]
 [tr][td]LaboratoryBingoRecipeHistory[/td][td]Experimentos del centro de investigación, en orden, con su resultado[/td][/tr]
 [tr][td]KilledNPCProfileKeys[/td][td]Personajes únicos eliminados (por ejemplo, PrisonerA y PrisonerB)[/td][/tr]
 [tr][td]CompanyConfig[/td][td]Calendario de la campaña: síntomas y herramientas por día[/td][/tr]
