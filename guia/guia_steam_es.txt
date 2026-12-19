@@ -259,7 +259,7 @@ En la imagen de la matriz se ven las 8 con su ícono: escáner con flecha (más 
 [b]Lo único que importa:[/b] no dejes pasar a ningún buscado. Cada uno es un experimento, y necesitas llegar al número 13 antes del día 15.
 
 ======================================================================
-SECCIÓN / SECTION 8  (2691 / 8000)
+SECCIÓN / SECTION 8  (2748 / 8000)
 TITLE: El yate: 11 compartimentos antes del día 15
 ----------------------------------------------------------------------
 El yate (así lo llama el juego en español; en el mapa sale como [i]Yacht[/i]) tiene 11 compartimentos y todos deben estar reparados al terminar el día 15. Desde el día 2 mandas supervivientes sanos al yate; al final de cada día suman puntos de reparación al compartimento donde los asignaste.
@@ -298,8 +298,8 @@ Los puntos totales salen de los guardados; algunos compartimentos pueden variar.
 Alrededor del día 6 se tapa el baño y se abre la misión [b]Flush Hour[/b].
 
 [olist]
-[*]La misión primero te pide llevarle [b]sodio[/b] al mecánico, y tienes unos 4 segundos antes de que explote. Planea la ruta antes de tomarlo.
-[*]Busca el [b]destapacaños[/b] en los baños portátiles del puesto de control.
+[*]La misión primero te pide llevarle [b]sodio[/b] al mecánico, pero explota a los pocos segundos de tomarlo: no llegarás aunque lo intentes. Es parte de la misión, no un error tuyo.
+[*]Después te piden buscar el [b]destapacaños[/b] en los baños portátiles del puesto de control.
 [*]Asigna un mecánico al baño. Más trabajadores no lo destapan.
 [/olist]
 

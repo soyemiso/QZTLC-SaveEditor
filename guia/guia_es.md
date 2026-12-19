@@ -232,8 +232,8 @@ Los puntos totales salen de los guardados; algunos compartimentos pueden variar.
 
 Alrededor del día 6 se tapa el baño y se abre la misión **Flush Hour**.
 
-1. La misión primero te pide llevarle **sodio** al mecánico, y tienes unos 4 segundos antes de que explote. Planea la ruta antes de tomarlo.
-2. Busca el **destapacaños** en los baños portátiles del puesto de control.
+1. La misión primero te pide llevarle **sodio** al mecánico, pero explota a los pocos segundos de tomarlo: no llegarás aunque lo intentes. Es parte de la misión, no un error tuyo.
+2. Después te piden buscar el **destapacaños** en los baños portátiles del puesto de control.
 3. Asigna un mecánico al baño. Más trabajadores no lo destapan.
 
 ## Miami DLC (Miami Zero): los 15 logros

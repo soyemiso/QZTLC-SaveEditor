@@ -255,7 +255,7 @@ The matrix image shows all 8 with their icons: scanner with an arrow (bigger), s
 [b]The only thing that matters:[/b] do not let any wanted survivor go. Each one is an experiment, and you need to reach number 13 before day 15.
 
 ======================================================================
-SECCIÓN / SECTION 8  (2265 / 8000)
+SECCIÓN / SECTION 8  (2334 / 8000)
 TITLE: The yacht: 11 rooms before day 15
 ----------------------------------------------------------------------
 The yacht has 11 rooms and all of them must be repaired when day 15 ends. From day 2 you send healthy survivors to the yacht; at the end of each day they add repair points to the room you assigned them to.
@@ -292,8 +292,8 @@ Point totals come from the saves; some rooms may vary.
 Around day 6 the yacht's toilet clogs and the [b]Flush Hour[/b] quest starts.
 
 [olist]
-[*]The quest first asks you to bring [b]sodium[/b] to the mechanic, and you have about 4 seconds before it explodes. Plan the route before you pick it up.
-[*]Find the [b]plunger[/b] in the portable toilets at the checkpoint.
+[*]The quest first asks you to bring [b]sodium[/b] to the mechanic, but it explodes a few seconds after you pick it up: you will not make it no matter what. That is part of the quest, not your mistake.
+[*]Then you are asked to find the [b]plunger[/b] in the portable toilets at the checkpoint.
 [*]Assign a mechanic to the bathroom. More workers do not unclog it.
 [/olist]
 

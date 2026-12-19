@@ -226,8 +226,8 @@ Point totals come from the saves; some rooms may vary.
 
 Around day 6 the yacht's toilet clogs and the **Flush Hour** quest starts.
 
-1. The quest first asks you to bring **sodium** to the mechanic, and you have about 4 seconds before it explodes. Plan the route before you pick it up.
-2. Find the **plunger** in the portable toilets at the checkpoint.
+1. The quest first asks you to bring **sodium** to the mechanic, but it explodes a few seconds after you pick it up: you will not make it no matter what. That is part of the quest, not your mistake.
+2. Then you are asked to find the **plunger** in the portable toilets at the checkpoint.
 3. Assign a mechanic to the bathroom. More workers do not unclog it.
 
 ## Miami DLC (Miami Zero): the 15 achievements
